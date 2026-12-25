@@ -1,0 +1,41 @@
+MAP OK: PANELKA - The climb: 1881 brushes, 100 entities, 7430 detail quads
+PASS: atlas painted (non-zero texels)
+PASS: spawn: grounded on hall floor
+  jump: 1.83 m
+PASS: jump clears 1.5 m
+PASS: all 7 checkpoints stand on solid ground
+  hall to Magnit: 3 of 3 waypoints, 0 jumps, checkpoint 1
+PASS: on foot: hall -> bridge -> Magnit, no jumps
+  Magnit to Krasnoe: 5 of 5 waypoints, 0 jumps, checkpoint 3
+PASS: on foot: Magnit -> stairs -> gallery -> arch -> Krasnoe, no jumps
+  Krasnoe to Svetofor: 10 of 10 waypoints, 0 jumps, checkpoint 5
+PASS: on foot: Krasnoe -> shop roof -> scaffold -> roof -> Svetofor, no jumps
+PASS: boarded gate stops a walker
+  cart: x=98.28 boards=1 particles=45
+PASS: cart at speed breaks the boards and gets through
+PASS: gate -> platform -> train: won
+  aboard: x=124.5 y=34.5 z=-116.4
+PASS: the train leaves with the player aboard
+PASS: START begins a new run
+PASS: marker points at a near waypoint from every checkpoint
+PASS: crowbar in open air gives no boost
+PASS: crowbar on the floor: hop, sparks and dust
+  crowbar wall at x=-11.00: vx=7.50 vy=6.00
+PASS: crowbar on a wall bounces away and up
+  extinguisher: y=2.81 pressure=76 particles=97
+PASS: extinguisher lifts >2 m in 0.75 s, with a visible jet
+PASS: the jet's cloud clears
+PASS: pickup fires once, Y swaps back while standing on it
+PASS: dormant observer does not catch (hunt disabled)
+PASS: fall below kill height respawns
+PASS: thick-fog events dormant: density stays normal
+  map: 1881 boxes, 57859 quads, 61 lamps, 5 growth steps; signs 5 up, 0 down; longest edge 6.0 m
+PASS: map is within its limits
+PASS: shop signs hang the right way up
+PASS: textures are not stretched along the route
+  worst frame: 24461 static quads in 177 ranges, 2812 vertices in a chunk
+PASS: frames fit their buffers
+PASS: train stays in the picture when standing beside it
+  hands reach from 0.033 to 0.296 m ahead
+PASS: hands stay within 0.3 m of the eye
+checks: 28 passed, 0 failed

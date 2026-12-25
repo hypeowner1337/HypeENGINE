@@ -1,0 +1,71 @@
+{
+  "kind": "real editor EXE under Wine/Xvfb, not native Windows acceptance",
+  "checks": [
+    {
+      "name": "Ctrl+I accepts a prepared 64x64 PTX",
+      "pass": true
+    },
+    {
+      "name": "imported dependency is byte-identical to prepared library",
+      "pass": true
+    },
+    {
+      "name": "PTX import is one Undo without deleting dependency",
+      "pass": true
+    },
+    {
+      "name": "Redo restores same prepared asset binding",
+      "pass": true
+    },
+    {
+      "name": "Asset Browser folder enumerates prepared PTX library",
+      "pass": true
+    },
+    {
+      "name": "prepared PTX thumbnails support search",
+      "pass": true
+    },
+    {
+      "name": "browser imports second prepared material",
+      "pass": true
+    },
+    {
+      "name": "browser copies PTX without reconversion",
+      "pass": true
+    },
+    {
+      "name": "prepared material applied to selected brush",
+      "pass": true
+    },
+    {
+      "name": "ordinary PNG import still works alongside PTX",
+      "pass": true
+    },
+    {
+      "name": "PNG path uses same deterministic area conversion",
+      "pass": true
+    },
+    {
+      "name": "F5 validates map and all prepared assets",
+      "pass": true
+    },
+    {
+      "name": "F6 writes installed map",
+      "pass": true
+    },
+    {
+      "name": "F6 carries all exact PTX dependencies",
+      "pass": true
+    },
+    {
+      "name": "prepared library source remains untouched",
+      "pass": true
+    },
+    {
+      "name": "authoring map remains available after deployment",
+      "pass": true
+    }
+  ],
+  "passed": 16,
+  "failed": 0
+}

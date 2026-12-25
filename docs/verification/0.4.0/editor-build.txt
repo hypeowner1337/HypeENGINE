@@ -1,0 +1,33 @@
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /var/tmp/xbuild/panelka-editor-win
+[  3%] Building C object CMakeFiles/panelka_core.dir/src/game.c.obj
+[  6%] Building C object CMakeFiles/panelka_core.dir/src/atlas.c.obj
+[ 10%] Building C object CMakeFiles/panelka_core.dir/src/world.c.obj
+[ 13%] Building C object CMakeFiles/panelka_core.dir/src/map.c.obj
+[ 16%] Building C object CMakeFiles/panelka_core.dir/src/level_runtime.c.obj
+[ 20%] Building C object CMakeFiles/panelka_core.dir/src/assets.c.obj
+[ 23%] Building C object CMakeFiles/panelka_core.dir/src/items.c.obj
+[ 26%] Building C object CMakeFiles/panelka_core.dir/src/fx.c.obj
+[ 30%] Building C object CMakeFiles/panelka_core.dir/src/hud.c.obj
+[ 33%] Linking C static library libpanelka_core.a
+[ 43%] Built target panelka_core
+[ 46%] Building C object CMakeFiles/panelka-host.dir/src/host_main.c.obj
+[ 50%] Linking C executable maptool.exe
+[ 53%] Built target maptool
+[ 66%] Built target panelka_editor_model
+[ 70%] Building C object CMakeFiles/runtime-tests.dir/tests/runtime_tests.c.obj
+[ 73%] Linking C executable runtime-tests.exe
+[ 73%] Built target runtime-tests
+[ 76%] Building C object CMakeFiles/PanelkaEditor.dir/editor/win32_main.c.obj
+[ 80%] Linking C executable panelka-host.exe
+[ 80%] Built target panelka-host
+[ 83%] Linking C executable level-tests.exe
+[ 86%] Built target level-tests
+[ 90%] Building C object CMakeFiles/feature-tests.dir/tests/features_tests.c.obj
+[ 93%] Linking C executable feature-tests.exe
+[ 93%] Built target feature-tests
+[ 96%] Linking C executable PanelkaEditor.exe
+[100%] Built target PanelkaEditor
+Maps/assets: 0 missing files added; existing deployed files kept.
+WINDOWS EDITOR: release/PanelkaEditor.exe (no Xbox rebuild involved)

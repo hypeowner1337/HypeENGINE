@@ -1,0 +1,7 @@
+EDITOR READY: OpenGL 4.5 (Compatibility Profile) Mesa 25.0.7-2+deb13u1; Xbox backend remains XSDK
+EDITOR LIGHTING: Bake cancelled; old bake and document kept
+EDITOR SAVED: Z:\var\tmp\panelka-070-qa\gui-acceptance-5\cancel-stress.pmap
+EDITOR LIGHTING: Bake cancelled; old bake and document kept
+EDITOR SAVED: Z:\var\tmp\panelka-070-qa\gui-acceptance-5\cancel-stress.pmap
+EDITOR LIGHTING: Bake cancelled; old bake and document kept
+EDITOR SAVED: Z:\var\tmp\panelka-070-qa\gui-acceptance-5\cancel-stress.pmap

@@ -1,0 +1,77 @@
+PANELKA_MAP 3
+# Metres, Y up, yaw radians. See docs/MAP_FORMAT.md.
+name "Feature Yard - ramps, Hollow, terrain"
+objective "ПРОЙДИ УЧЕБНЫЙ ДВОР"
+environment 0.00600000005 -12 0
+sky "assets/yard_sky.ptx" 0
+texture 400 "Yard sandstone" "assets/yard_sandstone.ptx"
+texture 401 "Yard sand" "assets/yard_sand.ptx"
+texture 402 "1373151970_1236150464" "assets/tex7160.tmp.ptx"
+brush 1 "Courtyard / ground" -25 -0.5 -25 25 0 25 0 1 0 0 1 1 401 401 401 401 401 401 1 1 1 0
+brush 2 "Perimeter west" -25 0 -25 -24 6 25 0 1 0 0 1 2 400 400 400 400 400 400 1 1 1 0
+brush 3 "Perimeter east" 24 0 -25 25 6 25 0 1 0 0 1 3 400 400 400 400 400 400 1 1 1 0
+brush 4 "Perimeter north" -24 0 -25 24 6 -24 0 1 0 0 1 4 400 400 400 400 400 400 1 1 1 0
+brush 5 "Perimeter south" -24 0 24 24 3 25 0 1 0 0 1 5 400 400 400 400 400 400 1 1 1 0
+brush 6 "Central raised platform" -4 0 -4 4 2 4 0 1 0 0 1 6 400 400 400 400 400 400 1 1 1 0
+brush 7 "RAMP / uphill -Z / entrance" -3 0 4 3 2 12 0 1 0 0 1 7 400 400 400 400 400 400 1 1 1 4
+brush 8 "RAMP / uphill +Z" -3 0 -12 3 2 -4 0 1 0 0 1 8 400 400 400 400 400 400 1 1 1 3
+brush 9 "RAMP / uphill +X" -12 0 -3 -4 2 3 0 1 0 0 1 9 400 400 400 400 400 400 1 1 1 1
+brush 10 "RAMP / uphill -X" 4 0 -3 12 2 3 0 1 0 0 1 10 400 400 400 400 400 400 1 1 1 2
+brush 12 "Hollow HOLLOW shell / east" -10.3000002 0.300000012 -23 -10 4.69999981 -13 0 1 0 0 1 11 400 400 400 400 400 400 1 1 1 0
+brush 13 "Hollow HOLLOW shell / west" -22 0.300000012 -23 -21.7000008 4.69999981 -13 0 1 0 0 1 11 400 400 400 400 400 400 1 1 1 0
+brush 14 "Hollow HOLLOW shell / ceiling" -22 4.69999981 -23 -10 5 -13 0 1 0 0 1 11 400 400 400 400 400 400 1 1 1 0
+brush 15 "Hollow HOLLOW shell / floor" -22 0 -23 -10 0.300000012 -13 0 1 0 0 1 11 302 302 302 302 302 302 1 1 1 0
+brush 17 "Hollow HOLLOW shell / north" -21.7000008 0.300000012 -23 -10.3000002 4.69999981 -22.7000008 0 1 0 0 1 11 400 400 400 400 400 400 1 1 1 0
+brush 18 "Hollow / doorway left" -21.7000008 0.300000012 -13.3000002 -17.6000004 4.69999981 -13 0 1 0 0 1 18 400 400 400 400 400 400 1 1 1 0
+brush 19 "Hollow / doorway right" -14.3999996 0.300000012 -13.3000002 -10.3000002 4.69999981 -13 0 1 0 0 1 19 400 4 400 400 402 4 1 1 1 0
+brush 20 "Hollow / doorway lintel" -17.6000004 3.29999995 -13.3000002 -14.3999996 4.69999981 -13 0 1 0 0 1 20 400 400 400 400 400 400 1 1 1 0
+brush 21 "Hollow / doorstep" -17.6000004 -0.25 -14 -14.3999996 0.0500000119 -12 0 1 0 0 1 21 400 400 400 400 400 400 1 1 1 0
+brush 22 "Floor" 11.6999998 -0.300000012 -22.2999992 22.2999992 0 -11.6999998 0 1 0 0 1 22 400 400 400 400 400 400 1 1 1 0
+brush 23 "Ceiling" 11.6999998 5 -22.2999992 22.2999992 5.30000019 -11.6999998 0 1 0 0 1 23 400 400 400 400 400 400 1 1 1 0
+brush 24 "Wall west" 11.6999998 0 -22.2999992 12 5 -11.6999998 0 1 0 0 1 24 400 400 400 400 400 400 1 1 1 0
+brush 25 "Wall east" 22 0 -22.2999992 22.2999992 5 -11.6999998 0 1 0 0 1 25 400 400 400 400 400 400 1 1 1 0
+brush 26 "Wall north" 12 0 -22.2999992 22 5 -22 0 1 0 0 1 26 400 400 400 400 400 400 1 1 1 0
+brush 27 "Door left" 12 0 -12 16 5 -11.6999998 0 1 0 0 1 27 400 400 400 400 400 400 1 1 1 0
+brush 28 "Door right" 18 0 -12 22 5 -11.6999998 0 1 0 0 1 28 400 400 400 400 400 400 1 1 1 0
+brush 29 "Door lintel" 16 2.5 -12 18 5 -11.6999998 0 1 0 0 1 29 400 400 400 400 400 400 1 1 1 0
+brush 31 "Crate / cover 1" -20 0 10 -17 2.79999995 13 0 1 0 0 1 31 40 40 40 40 40 40 1 1 1 0
+brush 32 "Crate / cover 2" -17 0 11 -14 2 14 0 1 0 0 1 32 40 40 40 40 40 40 1 1 1 0
+brush 33 "Crate / cover 3" -19 2.79999995 10.5 -17 4.80000019 12.5 0 1 0 0 1 33 40 40 40 40 40 40 1 1 1 0
+brush 46 "Hollow Block / east" 0.25 0.25 -20.5 0.5 2.75 -16 0 1 0 0 1 45 40 40 40 40 40 40 1 1 1 0
+brush 47 "Hollow Block / west" -5 0.25 -20.5 -4.75 2.75 -16 0 1 0 0 1 45 40 40 40 40 40 40 1 1 1 0
+brush 48 "Hollow Block / ceiling" -5 2.75 -20.5 0.5 3 -16 0 1 0 0 1 45 40 40 40 40 40 40 1 1 1 0
+brush 49 "Hollow Block / floor" -5 0 -20.5 0.5 0.25 -16 0 1 0 0 1 45 40 40 40 40 40 40 1 1 1 0
+brush 50 "Hollow Block / south" -2.5 0.25 -16.25 0.25 2.75 -16 0 1 0 0 1 45 40 40 40 40 40 40 1 1 1 6
+brush 51 "Hollow Block / north" -4.75 0.25 -20.5 0.25 2.75 -20.25 0 1 0 0 1 45 40 40 40 40 40 40 1 1 1 0
+brush 61 "Ramp uphill -Z" -5.25 3 -20.5 1 4.25 -15.5 0 1 0 0 1 61 40 40 40 40 40 40 1 1 1 4
+convex 50
+polypoint 50 0 0.25 0.25 -16
+polypoint 50 1 0.25 0.25 -16.25
+polypoint 50 2 0.25 2.75 -16.25
+polypoint 50 3 0.25 2.75 -16
+polypoint 50 4 -2.5 2.75 -16
+polypoint 50 5 -2.5 2.75 -16.25
+polypoint 50 6 -2.5 0.25 -16.25
+polypoint 50 7 -2.5 0.25 -16
+polyface 50 0 40 4 0 1 2 3
+polyface 50 1 40 4 4 3 2 5
+polyface 50 2 40 4 6 1 0 7
+polyface 50 3 40 4 7 0 3 4
+polyface 50 4 40 4 1 6 5 2
+polyface 50 5 40 4 7 4 5 6
+uv 19 1 1 1 0 0 0
+uv 19 4 1.36666644 1.46666658 224.780518 -4.36363697 0
+uv 19 5 1 1 0 0 0
+spawn 34 "Player start / face ramp" 0 0 20 0
+checkpoint 35 "Top platform" 0 2 0 0
+light 36 "Daylight" 0 14 0 2 1.79999995 1.5 65 0 0 0
+light 37 "Hollow interior lamp" -16 3.79999995 -18 1.20000005 0.899999976 0.550000012 9 0 0 0
+pickup 38 "Original crowbar mechanics" -16 0 16 1
+pickup 39 "Original extinguisher mechanics" 17 0 -6 2
+waypoint 40 "Try the incline" 0 0.200000003 10 0 "ПОДНИМИСЬ ПО ПАНДУСУ"
+waypoint 41 "Top / checkpoint" 0 2 0 0 "ЧЕТЫРЕ НАПРАВЛЕНИЯ ПОДЪЁМА"
+waypoint 42 "Rounded displacement" 16 1.5 15 1 "ОКРУГЛЁННАЯ ПОВЕРХНОСТЬ: SUBDIVIDE"
+waypoint 43 "Exit marker" 20 0 -6 1 "HOLLOW: КОМНАТА СЛЕВА СЗАДИ"
+goal 44 "Finish" 20 0 -6 1
+light 62 "light" -1.75 2.5 -17.25 1 0.819999993 0.600000024 8 0 0 0
+end

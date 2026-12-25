@@ -1,0 +1,16 @@
+FAIL exact upper-tunnel entry 30 Hz: max-horizontal-step=18.3132629 m; end=(-31.6990013 -13.7444477 -32.9159966), grounded=0, deaths=0
+FAIL exact upper-tunnel entry 60 Hz: max-horizontal-step=18.3132629 m; end=(-31.6990013 -13.1211157 -33.1091232), grounded=0, deaths=0
+FAIL exact upper-tunnel entry 120 Hz: max-horizontal-step=18.311657 m; end=(-31.6990013 -13.0187531 -33.026001), grounded=0, deaths=0
+UNCOMMANDED: start=(-50.0000 0.0000 -50.0000), yaw=180, tick=86, horizontal=18.3132629 > 0.192000017; before=(-50 0.799999952 -34.8308907), after=(-31.6990013 0.775555491 -35.5009995), events=0
+UNCOMMANDED: start=(-49.0000 0.0000 -50.0000), yaw=180, tick=86, horizontal=17.3139706 > 0.192000017; before=(-49 0.799999952 -34.8308907), after=(-31.6990013 0.775555491 -35.5009995), events=0
+UNCOMMANDED: start=(-50.0000 0.0000 -49.0000), yaw=180, tick=81, horizontal=18.317194 > 0.192000017; before=(-50 0.799999952 -34.7308922), after=(-31.6990013 0.775555491 -35.5009995), events=0
+UNCOMMANDED: start=(-49.0000 0.0000 -49.0000), yaw=180, tick=81, horizontal=17.3181305 > 0.192000017; before=(-49 0.799999952 -34.7308922), after=(-31.6990013 0.775555491 -35.5009995), events=0
+UNCOMMANDED: start=(-50.0000 0.0000 -48.0000), yaw=180, tick=75, horizontal=18.3140049 > 0.192000017; before=(-50 0.799999952 -34.810894), after=(-31.6990013 0.775555491 -35.5009995), events=0
+UNCOMMANDED: start=(-49.0000 0.0000 -48.0000), yaw=180, tick=75, horizontal=17.3147564 > 0.192000017; before=(-49 0.799999952 -34.810894), after=(-31.6990013 0.775555491 -35.5009995), events=0
+UNCOMMANDED: start=(-50.0000 0.0000 -47.0000), yaw=180, tick=69, horizontal=18.3111649 > 0.192000017; before=(-50 0.799999952 -34.8908958), after=(-31.6990013 0.775555491 -35.5009995), events=0
+UNCOMMANDED: start=(-49.0000 0.0000 -47.0000), yaw=180, tick=69, horizontal=17.3117523 > 0.192000017; before=(-49 0.799999952 -34.8908958), after=(-31.6990013 0.775555491 -35.5009995), events=0
+UNCOMMANDED: start=(-50.0000 0.0000 -46.0000), yaw=180, tick=64, horizontal=18.3147697 > 0.192000017; before=(-50 0.799999952 -34.7908974), after=(-31.6990013 0.775555491 -35.5009995), events=0
+UNCOMMANDED: start=(-49.0000 0.0000 -46.0000), yaw=180, tick=64, horizontal=17.3155651 > 0.192000017; before=(-49 0.799999952 -34.7908974), after=(-31.6990013 0.775555491 -35.5009995), events=0
+UNCOMMANDED: start=(-49.0000 0.0000 -46.0000), yaw=225, tick=89, horizontal=19.2096539 > 0.192000017; before=(-50.8990021 0.799999952 -34.8921127), after=(-31.6990013 0.775555491 -35.5009995), events=0
+UNCOMMANDED: start=(-48.0000 0.0000 -46.0000), yaw=225, tick=89, horizontal=19.2096539 > 0.192000017; before=(-50.8990021 0.799999952 -34.8921127), after=(-31.6990013 0.775555491 -35.5009995), events=0
+FAIL upper-area sweep: 6984 supported trajectories, 467319 frames, 1768 uncommanded horizontal steps; max-step=22.7010479 m; 295 off-edge respawns, 16 unsupported starts excluded

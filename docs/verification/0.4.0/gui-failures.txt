@@ -1,0 +1,13 @@
+PASS: Corrupt image shows WIC error and leaves document and assets unchanged
+PASS: Subdivide at 17x17 refuses overflow without modifying the document
+PASS: GUI Smooth rounds current grid without changing its resolution
+PASS: Undo after Smooth restores exact saved sample data
+PASS: Remove sky is saved without deleting the imported file
+PASS: Undo restores panorama metadata and rotation exactly
+PASS: Save As refuses conflicting dependency without overwriting it or creating a map
+PASS: Failed Save As keeps original authoring path and data
+PASS: Open with missing dependencies is transactional and retains current scene
+PASS: Malformed/unsupported map Open does not replace the document or saved bytes
+PASS: F5 validates restored geometry AND referenced assets
+PASS: Reopening the F6-installed map resolves all of its copied dependencies
+GUI FAILURE/EDGE CHECKS: 12 passed

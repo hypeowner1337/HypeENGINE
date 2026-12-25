@@ -1,0 +1,19 @@
+Software-rendered core GameFrame; not Xbox/Xenia captures.
+Camera feet poses: [('seam', PosixPath('/var/tmp/panelka-051-qa/render-seam.pmap'), (6.4, 0, 2.2, 0, 0)), ('dust2-tunnels-entry', PosixPath('/home/user/de_dust2_cs16.pmap'), (-50, 0.8, -39, 180, 0)), ('dust2-t-spawn', PosixPath('/home/user/de_dust2_cs16.pmap'), (-18.4, 3.2, 20, 90, -4))]
+before seam: MAP OK: 0.5.1 synthetic Box-Convex seam QA: 3 brushes, 1 entities, 0 detail quads
+wrote /var/tmp/panelka-051-qa/renders/seam-before.ppm
+
+after seam: MAP OK: 0.5.1 synthetic Box-Convex seam QA: 3 brushes, 1 entities, 0 detail quads
+wrote /var/tmp/panelka-051-qa/renders/seam-after.ppm
+
+before dust2-tunnels-entry: MAP OK: de_dust2 - CS 1.6 / primitive test: 913 brushes, 12 entities, 681 detail quads
+wrote /var/tmp/panelka-051-qa/renders/dust2-tunnels-entry-before.ppm
+
+after dust2-tunnels-entry: MAP OK: de_dust2 - CS 1.6 / primitive test: 913 brushes, 12 entities, 681 detail quads
+wrote /var/tmp/panelka-051-qa/renders/dust2-tunnels-entry-after.ppm
+
+before dust2-t-spawn: MAP OK: de_dust2 - CS 1.6 / primitive test: 913 brushes, 12 entities, 681 detail quads
+wrote /var/tmp/panelka-051-qa/renders/dust2-t-spawn-before.ppm
+
+after dust2-t-spawn: MAP OK: de_dust2 - CS 1.6 / primitive test: 913 brushes, 12 entities, 681 detail quads
+wrote /var/tmp/panelka-051-qa/renders/dust2-t-spawn-after.ppm

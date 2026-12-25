@@ -1,0 +1,4 @@
+Runner command: ['/var/tmp/panelka-pc-tools/root/usr/lib/wine/wine64', '/home/user/panelka/release/PanelkaEditor.exe', '--validate', 'Z:\\home\\user\\de_dust2_cs16.pmap']
+Exit code: 0
+--- stdout/stderr ---
+WINDOWS MAP OK: de_dust2 - CS 1.6 / primitive test; 913 brushes; 12 entities; 21797 engine quads

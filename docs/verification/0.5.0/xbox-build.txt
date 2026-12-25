@@ -1,0 +1,21 @@
+powerpc-xsdk-elf-gcc (GCC) 15.3.0
+PREBUILT XSDK OK: /var/tmp/xbuild
+SDK/compiler/FFmpeg rebuild: NOT requested.
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /var/tmp/xbuild/panelka-bld
+[  5%] Building C object CMakeFiles/panelka.dir/src/poly.c.obj
+[ 11%] Building C object CMakeFiles/panelka.dir/src/texture_mapping.c.obj
+[ 17%] Linking C executable panelka
+xenia_scan: plan_area: 820a2a0c rldic r10,r4,24,8
+xenia_scan: plan_area: 820a2a1c rldic r9,r3,24,8
+xenia_scan: xsdk_display_open: 820a3e94 rldic r6,r4,24,24
+xenia_scan: xsdk_display_open: 820a3eb0 rldic r7,r31,24,24
+xenia_scan: _dtoa_r: 820af2e8 rldic r10,r9,32,1
+xenia_scan: 5 instructions Xenia skips; Xenia results through these functions are unreliable
+[100%] Built target panelka
+Maps/assets: 0 missing files added; existing deployed files kept.
+release/panelka.xex: XEX2 ok, size=811008 bytes, module_flags=0x00000001, sha256=3d2c60b87e396b0889105280c3262e3c11f8ab562888bc91ff60a2a2bf20ee8a
+check_xex: PASS
+3d2c60b87e396b0889105280c3262e3c11f8ab562888bc91ff60a2a2bf20ee8a  release/panelka.xex
+BUILT release/panelka.xex -- compiler/SDK/FFmpeg were NOT rebuilt.

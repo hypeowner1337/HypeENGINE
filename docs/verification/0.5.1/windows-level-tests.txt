@@ -1,0 +1,79 @@
+PASS: minimal map and optional empty route
+PASS: loaded IDs advance allocation
+PASS: version rejected
+PASS: failed load is transactional
+PASS: missing end rejected
+PASS: duplicate IDs rejected
+PASS: second spawn rejected
+PASS: missing spawn rejected
+PASS: unknown records rejected
+PASS: extra fields rejected
+PASS: trailing records rejected
+PASS: duplicate metadata rejected
+PASS: unterminated quote rejected
+PASS: invalid escape rejected
+PASS: NUL input rejected
+PASS: NaN rejected
+PASS: float overflow rejected
+PASS: ID overflow rejected
+PASS: negative IDs rejected
+PASS: out of world coordinates rejected
+PASS: invalid UTF-8 rejected
+PASS: UTF-8 BOM, CRLF and comment accepted
+PASS: escaped quoted UTF-8 text accepted
+PASS: CRLF and escapes roundtrip losslessly
+PASS: oversized lines rejected
+PASS: locale-independent decimal parser
+PASS: fraction syntax supported
+PASS: hex / infinity / comma rejected
+PASS: empty and malformed exponent rejected
+PASS: original map loads
+PASS: original map completely externalised
+PASS: full original geometry/entities/details bit-exact roundtrip
+PASS: deep clone preserves all fields
+PASS: zero subdivision rejected
+PASS: unknown material rejected
+PASS: degenerate brush rejected
+PASS: detail atlas bounds checked
+PASS: ID exhaustion fails without adding invalid objects
+PASS: huge tessellation rejected before meshing
+PASS: collision grid overflow rejected before allocation/fill
+PASS: new level has spawn and editable floor
+PASS: clean revision after save
+PASS: drag begins with undo snapshot
+PASS: drag updates derive from start, not previous event
+PASS: drag is exactly one dirty undo step
+PASS: undo restores saved revision
+PASS: redo restores transform
+PASS: cancel restores original geometry and revision
+PASS: no-op drag makes no history entry
+PASS: grid snaps both signs
+PASS: snap can be disabled
+PASS: scaling updates all three brush bounds
+PASS: duplicate has a stable unique ID
+PASS: duplicate can be deleted and restored
+PASS: unique spawn cannot be deleted or duplicated
+PASS: second spawn cannot be created
+PASS: room preset creates floor, ceiling, walls and actual doorway
+PASS: whole room is a single undoable operation
+PASS: corridor is genuinely open-ended
+PASS: undo/redo preserves immutable legacy detail buffer
+PASS: undo history is bounded
+PASS: new edit invalidates redo branch
+PASS: Ctrl-style multi-selection
+PASS: Ctrl toggles a selected object off
+PASS: checkpoint deletion remaps later waypoint legs
+PASS: checkpoint remap remains a valid map
+PASS: undo restores waypoint references
+PASS: checkpoint duplication preserves route references
+PASS: failed editor load preserves document and history
+PASS: orthographic projection centers origin
+PASS: top view north is screen up
+PASS: top ray points down Y
+PASS: orthographic screen-to-world plane
+PASS: ray intersects AABB
+PASS: parallel ray outside box misses
+PASS: perspective projection uses same -Z forward convention as game
+PASS: behind-camera points not pickable
+PASS: viewport picking returns stable object ID
+format/editor/view checks: 78 passed, 0 failed

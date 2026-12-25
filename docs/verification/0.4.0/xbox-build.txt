@@ -1,0 +1,29 @@
+powerpc-xsdk-elf-gcc (GCC) 15.3.0
+PREBUILT XSDK OK: /var/tmp/xbuild
+SDK/compiler/FFmpeg rebuild: NOT requested.
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /var/tmp/xbuild/panelka-bld
+[  6%] Building C object CMakeFiles/panelka.dir/src/game.c.obj
+[ 13%] Building C object CMakeFiles/panelka.dir/src/main_xsdk.c.obj
+[ 20%] Building C object CMakeFiles/panelka.dir/src/atlas.c.obj
+[ 26%] Building C object CMakeFiles/panelka.dir/src/world.c.obj
+[ 33%] Building C object CMakeFiles/panelka.dir/src/map.c.obj
+[ 40%] Building C object CMakeFiles/panelka.dir/src/level_runtime.c.obj
+[ 46%] Building C object CMakeFiles/panelka.dir/src/assets.c.obj
+[ 53%] Building C object CMakeFiles/panelka.dir/src/items.c.obj
+[ 60%] Building C object CMakeFiles/panelka.dir/src/fx.c.obj
+[ 66%] Building C object CMakeFiles/panelka.dir/src/hud.c.obj
+[ 73%] Linking C executable panelka
+xenia_scan: plan_area: 8209c15c rldic r10,r4,24,8
+xenia_scan: plan_area: 8209c16c rldic r9,r3,24,8
+xenia_scan: xsdk_display_open: 8209d5e4 rldic r6,r4,24,24
+xenia_scan: xsdk_display_open: 8209d600 rldic r7,r31,24,24
+xenia_scan: _dtoa_r: 820a8a38 rldic r10,r9,32,1
+xenia_scan: 5 instructions Xenia skips; Xenia results through these functions are unreliable
+[100%] Built target panelka
+Maps/assets: 0 missing files added; existing deployed files kept.
+release/panelka.xex: XEX2 ok, size=782336 bytes, module_flags=0x00000001, sha256=0ae63cea6ba8e35e65d27e8dc153ba7ec711203fe7099e54cb1673cee76f197d
+check_xex: PASS
+0ae63cea6ba8e35e65d27e8dc153ba7ec711203fe7099e54cb1673cee76f197d  release/panelka.xex
+BUILT release/panelka.xex -- compiler/SDK/FFmpeg were NOT rebuilt.

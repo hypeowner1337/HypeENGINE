@@ -1,0 +1,134 @@
+PASS: Ramp uphill +X: analytical mid-height and slope normal
+PASS: wedge has five real faces, collapsed sixth omitted
+PASS: picking hits the ramp plane, not the AABB lid
+PASS: empty space above low ramp end is not solid
+PASS: low ramp end has solid volume below its surface
+PASS: ramp runtime fixture loads
+PASS: Ramp uphill +X: real player walks UP the incline
+PASS: Ramp uphill +X: ascent is continuous, without airborne stair hops
+PASS: Ramp uphill +X: walks DOWN, stays grounded and does not climb a ghost AABB
+PASS: jump/fall lands on actual sloped footprint
+PASS: original jump works from and back onto a ramp
+PASS: high end remains a wall, not a step through the ramp
+PASS: raised ramp/ceiling fixture loads
+PASS: ramp underside blocks the player's head at the actual base
+PASS: Ramp uphill -X: analytical mid-height and slope normal
+PASS: wedge has five real faces, collapsed sixth omitted
+PASS: picking hits the ramp plane, not the AABB lid
+PASS: empty space above low ramp end is not solid
+PASS: low ramp end has solid volume below its surface
+PASS: ramp runtime fixture loads
+PASS: Ramp uphill -X: real player walks UP the incline
+PASS: Ramp uphill -X: ascent is continuous, without airborne stair hops
+PASS: Ramp uphill -X: walks DOWN, stays grounded and does not climb a ghost AABB
+PASS: jump/fall lands on actual sloped footprint
+PASS: original jump works from and back onto a ramp
+PASS: high end remains a wall, not a step through the ramp
+PASS: raised ramp/ceiling fixture loads
+PASS: ramp underside blocks the player's head at the actual base
+PASS: Ramp uphill +Z: analytical mid-height and slope normal
+PASS: wedge has five real faces, collapsed sixth omitted
+PASS: picking hits the ramp plane, not the AABB lid
+PASS: empty space above low ramp end is not solid
+PASS: low ramp end has solid volume below its surface
+PASS: ramp runtime fixture loads
+PASS: Ramp uphill +Z: real player walks UP the incline
+PASS: Ramp uphill +Z: ascent is continuous, without airborne stair hops
+PASS: Ramp uphill +Z: walks DOWN, stays grounded and does not climb a ghost AABB
+PASS: jump/fall lands on actual sloped footprint
+PASS: original jump works from and back onto a ramp
+PASS: high end remains a wall, not a step through the ramp
+PASS: raised ramp/ceiling fixture loads
+PASS: ramp underside blocks the player's head at the actual base
+PASS: Ramp uphill -Z: analytical mid-height and slope normal
+PASS: wedge has five real faces, collapsed sixth omitted
+PASS: picking hits the ramp plane, not the AABB lid
+PASS: empty space above low ramp end is not solid
+PASS: low ramp end has solid volume below its surface
+PASS: ramp runtime fixture loads
+PASS: Ramp uphill -Z: real player walks UP the incline
+PASS: Ramp uphill -Z: ascent is continuous, without airborne stair hops
+PASS: Ramp uphill -Z: walks DOWN, stays grounded and does not climb a ghost AABB
+PASS: jump/fall lands on actual sloped footprint
+PASS: original jump works from and back onto a ramp
+PASS: high end remains a wall, not a step through the ramp
+PASS: raised ramp/ceiling fixture loads
+PASS: ramp underside blocks the player's head at the actual base
+PASS: hollow source is a normal authored block
+PASS: Make Hollow replaces selected source with six independent walls
+PASS: six walls have exact shell volume, no overlapping corner solids
+PASS: hollow result passes shared engine validation
+PASS: hollow interior is actually empty in the game collision grid
+PASS: Make Hollow is exactly one Undo, restoring original stable ID
+PASS: Make Hollow Redo restores all six wall selections
+PASS: negative thickness creates walls outward
+PASS: outward hollow preserves original interior dimensions
+PASS: invalid wall thickness cannot partially replace the map
+PASS: Hollow refuses non-box shapes instead of faking a hollow AABB
+PASS: new blocks cannot reference an unregistered imported material
+PASS: new ramps cannot reference an unregistered imported material
+PASS: Create displacement makes a real separate 5x5 height grid
+PASS: vertex drag is snapshot-relative and can raise beyond old brush top
+PASS: Subdivide actually doubles and smooths the vertex grid
+PASS: Subdivide rounds a sculpted peak instead of just changing lighting
+PASS: Subdivide locks the outer boundary
+PASS: displacement has top grid, skirts and bottom, not a box lid
+PASS: 361 ray picks match collision triangle heights, including cell diagonals
+PASS: displacement fixture passes schema and runtime load
+PASS: real player lands on subdivided triangles, with full-footprint support
+PASS: world_floor and world_blocked use displacement shape, not bounding box
+PASS: player walks over the rounded displacement and across its floor seam
+PASS: second Subdivide reaches 17x17
+PASS: subdivision is bounded, not silently truncated
+PASS: same-resolution Smooth is available at maximum grid size
+PASS: Undo/Redo owns and restores displacement samples exactly
+PASS: displacement duplication deep-copies samples to a new brush ID
+PASS: deleting displacement removes its grid; undo restores both
+PASS: shape conversion removes old grid transactionally
+PASS: PMAP2 displacement roundtrip saves
+PASS: PMAP2 displacement samples are bit-exact after reload
+PASS: portable PTX writer prepares a console tile
+PASS: portable PTX reader reconstructs ARGB independently of CPU endianness
+PASS: PTX bytes have explicit LE dimensions and RGBA pixel order
+PASS: wrong image dimensions rejected before allocation
+PASS: truncated prepared texture rejected
+PASS: portable panorama write
+PASS: map, custom tile and panorama load together
+PASS: imported texture lands in its dedicated non-HUD atlas slot
+PASS: all 32 custom texture slots stay inside reserved atlas region
+PASS: panorama and its rotation reach the runtime
+PASS: panorama has a separate unlit sky render pass
+PASS: missing asset rejects load rather than quietly showing a wrong texture
+PASS: asset failure keeps previous mesh, texture, panorama and player
+PASS: metadata roundtrip preserves imported asset references and sky yaw
+PASS: PMAP2 texture/sky fields reload losslessly
+PASS: asset paths cannot escape the map folder or address a device/URL
+PASS: asset resolution uses MAP parent, not working directory
+PASS: last-good world with assets, boards and a pickup loads
+PASS: over-budget moving mesh is rejected AFTER schema validation
+PASS: failed mesh load restores the exact last-good vertex/index data
+PASS: failed mesh load preserves broken boards, pickup rearming and train offset
+PASS: failed mesh load preserves player, map identity, atlas and sky ownership
+PASS: embedded fallback clears custom assets explicitly
+PASS: future PMAP versions are rejected
+PASS: PMAP1 remains readable
+PASS: PMAP2 top displacement cannot omit its height grid
+PASS: missing displacement height rows are rejected
+PASS: duplicate displacement rows are rejected
+PASS: duplicate sky metadata rejected
+PASS: in-game catalogue enumerates .pmap, ignores folders and other extensions
+PASS: catalogue always labels the embedded campaign separately
+PASS: catalogue ordering is deterministic
+PASS: missing map directory leaves an explicit embedded entry
+PASS: map menu pauses simulation and movement
+PASS: map selector is rendered in shared Xbox HUD
+PASS: A emits exactly one selected-map load request
+PASS: failed selection keeps menu open and old map identity
+PASS: embedded campaign is an intentional empty-path request
+PASS: successful map switch closes menu and resets source label
+PASS: START opens selector during a run
+PASS: B resumes without changing map
+PASS: menu X preserves original checkpoint-respawn/item/death semantics
+PASS: full catalogue keeps the same first 31 filenames, plus embedded fallback
+PASS: catalogue cap does not depend on directory creation/enumeration order
+feature checks: 133 passed, 0 failed

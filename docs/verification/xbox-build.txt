@@ -1,0 +1,32 @@
+-- The C compiler identification is GNU 15.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /var/tmp/xbuild/xsdk-gcc/bin/powerpc-xsdk-elf-gcc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Configuring done (0.3s)
+-- Generating done (0.0s)
+-- Build files have been written to: /var/tmp/xbuild/panelka-bld
+[  8%] Generating panelka_shaders.h
+[ 16%] Building C object CMakeFiles/panelka.dir/src/main_xsdk.c.obj
+[ 25%] Building C object CMakeFiles/panelka.dir/src/game.c.obj
+[ 33%] Building C object CMakeFiles/panelka.dir/src/atlas.c.obj
+[ 41%] Building C object CMakeFiles/panelka.dir/src/world.c.obj
+[ 50%] Building C object CMakeFiles/panelka.dir/src/map.c.obj
+[ 58%] Building C object CMakeFiles/panelka.dir/src/level.c.obj
+[ 66%] Building C object CMakeFiles/panelka.dir/src/level_runtime.c.obj
+[ 75%] Building C object CMakeFiles/panelka.dir/src/items.c.obj
+[ 83%] Building C object CMakeFiles/panelka.dir/src/fx.c.obj
+[ 91%] Building C object CMakeFiles/panelka.dir/src/hud.c.obj
+[100%] Linking C executable panelka
+xenia_scan: plan_area: 82094c5c rldic r10,r4,24,8
+xenia_scan: plan_area: 82094c6c rldic r9,r3,24,8
+xenia_scan: xsdk_display_open: 820960e4 rldic r6,r4,24,24
+xenia_scan: xsdk_display_open: 82096100 rldic r7,r31,24,24
+xenia_scan: _dtoa_r: 820a1538 rldic r10,r9,32,1
+xenia_scan: 5 instructions Xenia skips; Xenia results through these functions are unreliable
+[100%] Built target panelka
+release/panelka.xex: XEX2 ok, size=745472 bytes, module_flags=0x00000001, sha256=b33a1e169913db3c9ec936071bcca43d013bf55f1bf88969d719a1720b83a416
+check_xex: PASS
+b33a1e169913db3c9ec936071bcca43d013bf55f1bf88969d719a1720b83a416  release/panelka.xex
+BUILT release/panelka.xex

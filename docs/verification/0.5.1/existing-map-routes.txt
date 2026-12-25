@@ -1,0 +1,5 @@
+T-long-A.route: WALK PASS: 309/309 points, 42.7s, jumps=0, deaths=0, end 28.450 2.400 -61.647 grounded=1
+T-mid-CT.route: WALK PASS: 200/200 points, 29.4s, jumps=0, deaths=0, end 6.391 -3.200 -56.057 grounded=1
+T-short-A.route: WALK PASS: 243/243 points, 33.8s, jumps=0, deaths=0, end 28.575 2.400 -61.641 grounded=1
+T-tunnels-B.route: WALK PASS: 241/241 points, 35.1s, jumps=0, deaths=0, end -39.900 0.000 -65.063 grounded=1
+Coverage note: the historical T-tunnels-B route bypasses upper tunnels. Upper-tunnel entry is checked separately by dust2_check.c at 30/60/120 Hz and the reduced floor fixture.

@@ -1,0 +1,95 @@
+{
+  "kind": "real EXE GUI under Wine/Xvfb, not native Windows acceptance",
+  "checks": [
+    {
+      "name": "folder queues the entire 45-file batch",
+      "pass": true
+    },
+    {
+      "name": "selected texture has actual 64x64 preview metadata",
+      "pass": true
+    },
+    {
+      "name": "all native controls fit a 1110x720 window",
+      "pass": true
+    },
+    {
+      "name": "nearest mode is reflected in preview",
+      "pass": true
+    },
+    {
+      "name": "area mode is reflected in preview",
+      "pass": true
+    },
+    {
+      "name": "worker completes good files and reports one bad file",
+      "pass": true
+    },
+    {
+      "name": "native result cells updated",
+      "pass": true
+    },
+    {
+      "name": "per-file WIC error is visible in selectable detail",
+      "pass": true
+    },
+    {
+      "name": "GUI writes CSV for every queued input",
+      "pass": true
+    },
+    {
+      "name": "report button enabled after completed batch",
+      "pass": true
+    },
+    {
+      "name": "repeat batch reuses outputs instead of overwriting",
+      "pass": true
+    },
+    {
+      "name": "GUI creates separate second report",
+      "pass": true
+    },
+    {
+      "name": "Clear queue does not delete converted files",
+      "pass": true
+    },
+    {
+      "name": "recursive checkbox adds the nested file",
+      "pass": true
+    },
+    {
+      "name": "Add files uses the real multi-select file dialog",
+      "pass": true
+    },
+    {
+      "name": "multi-select dialog adds both files in one action",
+      "pass": true
+    },
+    {
+      "name": "queue mutation disabled while worker is running",
+      "pass": true
+    },
+    {
+      "name": "Cancel is responsive at a file boundary",
+      "pass": true
+    },
+    {
+      "name": "cancelled queue gets a complete per-file report",
+      "pass": true
+    },
+    {
+      "name": "no half-written PTX files after cancellation",
+      "pass": true
+    },
+    {
+      "name": "input images remain unchanged",
+      "pass": true
+    },
+    {
+      "name": "Close during conversion safely joins worker and exits",
+      "pass": true
+    }
+  ],
+  "passed": 22,
+  "failed": 0
+}

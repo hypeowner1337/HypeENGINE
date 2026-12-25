@@ -1,0 +1,45 @@
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /var/tmp/panelka-070-qa/host
+[ 41%] Built target panelka_core
+[ 46%] Built target maptool
+[ 51%] Built target panelka-host
+[ 64%] Built target panelka_editor_model
+[ 69%] Built target runtime-tests
+[ 74%] Built target hotfix-tests
+[ 76%] Building C object CMakeFiles/presentation-tests.dir/tests/presentation_tests.c.o
+[ 82%] Built target lighting-tests
+[ 87%] Built target level-tests
+[ 92%] Built target solid-tests
+[ 97%] Built target feature-tests
+[100%] Linking C executable presentation-tests
+[100%] Built target presentation-tests
+Internal ctest changing into directory: /var/tmp/panelka-070-qa/host
+Test project /var/tmp/panelka-070-qa/host
+      Start  1: sun-lightmap-bake-and-editor
+ 1/11 Test  #1: sun-lightmap-bake-and-editor .........   Passed    0.24 sec
+      Start  2: debug-hud-and-retro-shader
+ 2/11 Test  #2: debug-hud-and-retro-shader ...........   Passed    0.19 sec
+      Start  3: authored-seams-and-floor-collision
+ 3/11 Test  #3: authored-seams-and-floor-collision ...   Passed    0.09 sec
+      Start  4: convex-uv-editor
+ 4/11 Test  #4: convex-uv-editor .....................   Passed    0.24 sec
+      Start  5: engine-features
+ 5/11 Test  #5: engine-features ......................   Passed    0.58 sec
+      Start  6: format-and-editor
+ 6/11 Test  #6: format-and-editor ....................   Passed    0.12 sec
+      Start  7: external-runtime
+ 7/11 Test  #7: external-runtime .....................   Passed    0.34 sec
+      Start  8: feature-yard-runtime
+ 8/11 Test  #8: feature-yard-runtime .................   Passed    0.03 sec
+      Start  9: tool-yard-runtime
+ 9/11 Test  #9: tool-yard-runtime ....................   Passed    0.05 sec
+      Start 10: original-gameplay
+10/11 Test #10: original-gameplay ....................   Passed    0.30 sec
+      Start 11: external-climb-gameplay
+11/11 Test #11: external-climb-gameplay ..............   Passed    0.34 sec
+
+100% tests passed, 0 tests failed out of 11
+
+Total Test time (real) =   2.51 sec
+HOST BUILD OK: /var/tmp/panelka-070-qa/host/panelka-host

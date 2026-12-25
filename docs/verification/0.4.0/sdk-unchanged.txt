@@ -1,0 +1,9 @@
+PANELKA 0.4.0 — owner-provided SDK integrity after final Xbox build
+Archive: xsdk-toolchain.tar.zst; 88661873 bytes; 3584 tar entries
+SHA256 bb2fdd0096559b4d0cd03c89fc5b62c4e12a1c28ccf2b8743fc73fbe3c465ea8
+Read-only stream comparison. SDK/compiler/FFmpeg were not rebuilt.
+
+a8bc025871cb09f778f770d357d95af8c94bb2df8a13c5fce6e7c12f43cfb265  xsdk-gcc/bin/powerpc-xsdk-elf-gcc-15.3.0  UNCHANGED (archive == installed)
+2f3bdf4be84e578496168f461f5bf60594c9d24a5b4f25cb7ef0c6685368d3a0  xsdk-gcc/bin/glslang  UNCHANGED (archive == installed)
+b3be2560fb47c9baf7575517f0f542046e652b1a6fa8be1f990c6166262e6756  xsdk/build/host/libxsc.so  UNCHANGED (archive == installed)
+bd56dd14a13698df3c057ec30e412bf3faf568f60b0ae9dc629f88c86ededd3a  xsdk/build/libxsdk.a  UNCHANGED (archive == installed)

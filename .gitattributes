@@ -1,0 +1,12 @@
+# Linux scripts must remain runnable after checkout/extraction on Windows.
+*.sh text eol=lf
+*.py text eol=lf
+*.cmake text eol=lf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+*.pmap text eol=lf
+*.xex binary
+*.exe binary
+*.tar.zst binary
+*.png binary
+*.ptx binary

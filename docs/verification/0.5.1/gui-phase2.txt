@@ -1,0 +1,29 @@
+PASS: bad image folder keeps previous thumbnails and reports the path error
+PASS: folder thumbnail browser reads PNGs, skips corrupt files and does not recurse
+PASS: folder-image search selects the requested thumbnail
+PASS: saved map exists: gui-assets.pmap
+PASS: folder import registers one portable map-relative texture and changes only the selected face
+PASS: folder import writes console-ready PTX and leaves source PNGs unchanged
+PASS: folder-imported result loads in the real shared runtime
+PASS: actionable rejection: Invalid UV
+PASS: invalid UV Inspector input does not change saved geometry
+PASS: actionable rejection: Bevel needs
+PASS: invalid Bevel is atomic in the GUI
+PASS: actionable rejection: Cylinder rejected
+PASS: invalid Cylinder is atomic in the GUI
+PASS: actionable rejection: Angle / snap step
+PASS: zero Rotate step is not silently replaced with a stale value
+PASS: negative numeric Rotate angle applies real geometry
+PASS: numeric Rotate Undo restores original textured primitive
+PASS: actionable rejection: Radius must
+PASS: invalid radius cannot start a partial sculpt stroke
+PASS: radius brush strength is read from the visible field
+PASS: original H shortcut performs single-point Y editing
+PASS: original Shift-wide point sculpt still affects a patch
+PASS: visible Smooth radius mode reduces the selected peak
+PASS: Flatten radius mode persists a valid changed surface
+PASS: Cutaway toggle never modifies geometry or runtime flags
+PASS: PMAP3 asset/sculpt save-reload is exact through the editor
+PASS: reloaded folder-imported sculpt passes F5
+PASS: reloaded GUI result passes shared game loading
+PHASE 2 COMPLETE

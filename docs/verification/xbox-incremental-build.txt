@@ -1,0 +1,15 @@
+powerpc-xsdk-elf-gcc (GCC) 15.3.0
+PREBUILT XSDK OK: /var/tmp/xbuild
+SDK/compiler/FFmpeg rebuild: NOT requested.
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /var/tmp/xbuild/panelka-bld
+[100%] Built target panelka
+release/panelka.xex: XEX2 ok, size=745472 bytes, module_flags=0x00000001, sha256=b33a1e169913db3c9ec936071bcca43d013bf55f1bf88969d719a1720b83a416
+check_xex: PASS
+b33a1e169913db3c9ec936071bcca43d013bf55f1bf88969d719a1720b83a416  release/panelka.xex
+BUILT release/panelka.xex -- compiler/SDK/FFmpeg were NOT rebuilt.
+
+real	0m0.329s
+user	0m0.132s
+sys	0m0.117s

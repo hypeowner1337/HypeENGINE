@@ -1,0 +1,12 @@
+test_net_framework_zip_assemblies_are_explicitly_loaded_first (__main__.AssemblyLoadingTests.test_net_framework_zip_assemblies_are_explicitly_loaded_first) ... ok
+test_current_sources_maps_and_new_assets_included (__main__.ExportTests.test_current_sources_maps_and_new_assets_included) ... ok
+test_default_export_folder (__main__.ExportTests.test_default_export_folder) ... ok
+test_existing_output_is_not_overwritten (__main__.ExportTests.test_existing_output_is_not_overwritten) ... ok
+test_existing_partial_is_not_deleted (__main__.ExportTests.test_existing_partial_is_not_deleted) ... ok
+test_sdk_caches_secrets_and_links_excluded (__main__.ExportTests.test_sdk_caches_secrets_and_links_excluded) ... ok
+test_wrong_folder_fails_without_output (__main__.ExportTests.test_wrong_folder_fails_without_output) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 5.028s
+
+OK

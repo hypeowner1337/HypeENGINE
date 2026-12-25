@@ -1,0 +1,15 @@
+CASE waiting: no backend sample: 1072 appended vertices; bounds right=512 bottom=296; panel=(56,174)-(512,296)
+PASS: waiting: no backend sample: glyphs/shadows fit the virtual 1280x720 HUD panel
+PASS: waiting: no backend sample: all appended geometry uses raw HUD shading
+wrote /var/tmp/panelka-060-qa/debug-waiting.ppm
+CASE synthetic ordinary sample: 1504 appended vertices; bounds right=512 bottom=296; panel=(56,174)-(512,296)
+PASS: synthetic ordinary sample: glyphs/shadows fit the virtual 1280x720 HUD panel
+PASS: synthetic ordinary sample: all appended geometry uses raw HUD shading
+wrote /var/tmp/panelka-060-qa/debug-SYNTHETIC.ppm
+CASE synthetic slow frame (not physics-clamped): 1552 appended vertices; bounds right=512 bottom=296; panel=(56,174)-(512,296)
+PASS: synthetic slow frame (not physics-clamped): glyphs/shadows fit the virtual 1280x720 HUD panel
+PASS: synthetic slow frame (not physics-clamped): all appended geometry uses raw HUD shading
+CASE synthetic large CPU fields and uint32 counts: 1696 appended vertices; bounds right=512 bottom=296; panel=(56,174)-(512,296)
+PASS: synthetic large CPU fields and uint32 counts: glyphs/shadows fit the virtual 1280x720 HUD panel
+PASS: synthetic large CPU fields and uint32 counts: all appended geometry uses raw HUD shading
+HUD FIT: 8 passed, 0 failed. Software/synthetic; NOT hardware performance evidence.

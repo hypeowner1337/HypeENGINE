@@ -1,0 +1,206 @@
+Windows x64 executable tests through Wine 10 (not a real Windows or Xbox run)
+wine: failed to open L"C:\\windows\\system32\\winedevice.exe": c0000135
+wine: failed to open L"C:\\windows\\system32\\winedevice.exe": c0000135
+wine: failed to open L"C:\\windows\\system32\\winedevice.exe": c0000135
+wine: failed to open L"C:\\windows\\system32\\winedevice.exe": c0000135
+wine: failed to open L"C:\\windows\\system32\\winedevice.exe": c0000135
+wine: failed to open L"C:\\windows\\system32\\winedevice.exe": c0000135
+PASS: minimal map and optional empty route
+PASS: loaded IDs advance allocation
+PASS: version rejected
+PASS: failed load is transactional
+PASS: missing end rejected
+PASS: duplicate IDs rejected
+PASS: second spawn rejected
+PASS: missing spawn rejected
+PASS: unknown records rejected
+PASS: extra fields rejected
+PASS: trailing records rejected
+PASS: duplicate metadata rejected
+PASS: unterminated quote rejected
+PASS: invalid escape rejected
+PASS: NUL input rejected
+PASS: NaN rejected
+PASS: float overflow rejected
+PASS: ID overflow rejected
+PASS: negative IDs rejected
+PASS: out of world coordinates rejected
+PASS: invalid UTF-8 rejected
+PASS: UTF-8 BOM, CRLF and comment accepted
+PASS: escaped quoted UTF-8 text accepted
+PASS: CRLF and escapes roundtrip losslessly
+PASS: oversized lines rejected
+PASS: locale-independent decimal parser
+PASS: fraction syntax supported
+PASS: hex / infinity / comma rejected
+PASS: empty and malformed exponent rejected
+PASS: original map loads
+PASS: original map completely externalised
+PASS: full original geometry/entities/details bit-exact roundtrip
+PASS: deep clone preserves all fields
+PASS: zero subdivision rejected
+PASS: unknown material rejected
+PASS: degenerate brush rejected
+PASS: detail atlas bounds checked
+PASS: ID exhaustion fails without adding invalid objects
+PASS: huge tessellation rejected before meshing
+PASS: collision grid overflow rejected before allocation/fill
+PASS: new level has spawn and editable floor
+PASS: clean revision after save
+PASS: drag begins with undo snapshot
+PASS: drag updates derive from start, not previous event
+PASS: drag is exactly one dirty undo step
+PASS: undo restores saved revision
+PASS: redo restores transform
+PASS: cancel restores original geometry and revision
+PASS: no-op drag makes no history entry
+PASS: grid snaps both signs
+PASS: snap can be disabled
+PASS: scaling updates all three brush bounds
+PASS: duplicate has a stable unique ID
+PASS: duplicate can be deleted and restored
+PASS: unique spawn cannot be deleted or duplicated
+PASS: second spawn cannot be created
+PASS: room preset creates floor, ceiling, walls and actual doorway
+PASS: whole room is a single undoable operation
+PASS: corridor is genuinely open-ended
+PASS: undo/redo preserves immutable legacy detail buffer
+PASS: undo history is bounded
+PASS: new edit invalidates redo branch
+PASS: Ctrl-style multi-selection
+PASS: Ctrl toggles a selected object off
+PASS: checkpoint deletion remaps later waypoint legs
+PASS: checkpoint remap remains a valid map
+PASS: undo restores waypoint references
+PASS: checkpoint duplication preserves route references
+PASS: failed editor load preserves document and history
+PASS: orthographic projection centers origin
+PASS: top view north is screen up
+PASS: top ray points down Y
+PASS: orthographic screen-to-world plane
+PASS: ray intersects AABB
+PASS: parallel ray outside box misses
+PASS: perspective projection uses same -Z forward convention as game
+PASS: behind-camera points not pickable
+PASS: viewport picking returns stable object ID
+format/editor/view checks: 78 passed, 0 failed
+PASS: workshop loads through public game API
+PASS: external spawn is grounded
+PASS: external environment applies
+PASS: original jump physics works on authored geometry
+PASS: authored pickup uses original item system
+PASS: reset respects external spawn
+PASS: authored checkpoint advances
+PASS: generic authored exit completes the level
+PASS: generic finish does not invoke hardcoded train ride
+PASS: empty-route fixture saves
+PASS: map with no route and no goal loads
+PASS: custom kill plane replaces legacy -10 threshold
+PASS: spawn remains checkpoint zero even if written after checkpoint entity
+PASS: empty route is safe for physics, HUD and marker
+PASS: custom kill plane respawns at authored start
+PASS: missing map reports failure instead of success
+PASS: failed parse keeps previous live map and player
+PASS: over-mesh fixture passes structural validation
+PASS: engine rejects mesh overflow instead of clipping or overrunning
+PASS: budget failure rebuilds last good map
+PASS: rollback world is still renderable
+PASS: repeated external load
+PASS: repeated external load
+PASS: repeated external load
+PASS: repeated external load
+PASS: repeated external load
+PASS: repeated external load
+PASS: embedded fallback restores complete original map
+runtime checks: 28 passed, 0 failed
+PASS: atlas painted (non-zero texels)
+PASS: spawn: grounded on hall floor
+  jump: 1.83 m
+PASS: jump clears 1.5 m
+PASS: all 7 checkpoints stand on solid ground
+  hall to Magnit: 3 of 3 waypoints, 0 jumps, checkpoint 1
+PASS: on foot: hall -> bridge -> Magnit, no jumps
+  Magnit to Krasnoe: 5 of 5 waypoints, 0 jumps, checkpoint 3
+PASS: on foot: Magnit -> stairs -> gallery -> arch -> Krasnoe, no jumps
+  Krasnoe to Svetofor: 10 of 10 waypoints, 0 jumps, checkpoint 5
+PASS: on foot: Krasnoe -> shop roof -> scaffold -> roof -> Svetofor, no jumps
+PASS: boarded gate stops a walker
+  cart: x=98.28 boards=1 particles=45
+PASS: cart at speed breaks the boards and gets through
+PASS: gate -> platform -> train: won
+  aboard: x=124.5 y=34.5 z=-116.4
+PASS: the train leaves with the player aboard
+PASS: START begins a new run
+PASS: marker points at a near waypoint from every checkpoint
+PASS: crowbar in open air gives no boost
+PASS: crowbar on the floor: hop, sparks and dust
+  crowbar wall at x=-11.00: vx=7.50 vy=6.00
+PASS: crowbar on a wall bounces away and up
+  extinguisher: y=2.81 pressure=76 particles=97
+PASS: extinguisher lifts >2 m in 0.75 s, with a visible jet
+PASS: the jet's cloud clears
+PASS: pickup fires once, Y swaps back while standing on it
+PASS: dormant observer does not catch (hunt disabled)
+PASS: fall below kill height respawns
+PASS: thick-fog events dormant: density stays normal
+  map: 1881 boxes, 51340 quads, 61 lamps, 5 growth steps; signs 5 up, 0 down; longest edge 6.0 m
+PASS: map is within its limits
+PASS: shop signs hang the right way up
+PASS: textures are not stretched along the route
+  worst frame: 21943 static quads in 171 ranges, 2812 vertices in a chunk
+PASS: frames fit their buffers
+PASS: train stays in the picture when standing beside it
+  hands reach from 0.033 to 0.296 m ahead
+PASS: hands stay within 0.3 m of the eye
+checks: 28 passed, 0 failed
+MAP OK: PANELKA - The climb: 1881 brushes, 100 entities, 7430 detail quads
+PASS: atlas painted (non-zero texels)
+PASS: spawn: grounded on hall floor
+  jump: 1.83 m
+PASS: jump clears 1.5 m
+PASS: all 7 checkpoints stand on solid ground
+  hall to Magnit: 3 of 3 waypoints, 0 jumps, checkpoint 1
+PASS: on foot: hall -> bridge -> Magnit, no jumps
+  Magnit to Krasnoe: 5 of 5 waypoints, 0 jumps, checkpoint 3
+PASS: on foot: Magnit -> stairs -> gallery -> arch -> Krasnoe, no jumps
+  Krasnoe to Svetofor: 10 of 10 waypoints, 0 jumps, checkpoint 5
+PASS: on foot: Krasnoe -> shop roof -> scaffold -> roof -> Svetofor, no jumps
+PASS: boarded gate stops a walker
+  cart: x=98.28 boards=1 particles=45
+PASS: cart at speed breaks the boards and gets through
+PASS: gate -> platform -> train: won
+  aboard: x=124.5 y=34.5 z=-116.4
+PASS: the train leaves with the player aboard
+PASS: START begins a new run
+PASS: marker points at a near waypoint from every checkpoint
+PASS: crowbar in open air gives no boost
+PASS: crowbar on the floor: hop, sparks and dust
+  crowbar wall at x=-11.00: vx=7.50 vy=6.00
+PASS: crowbar on a wall bounces away and up
+  extinguisher: y=2.81 pressure=76 particles=97
+PASS: extinguisher lifts >2 m in 0.75 s, with a visible jet
+PASS: the jet's cloud clears
+PASS: pickup fires once, Y swaps back while standing on it
+PASS: dormant observer does not catch (hunt disabled)
+PASS: fall below kill height respawns
+PASS: thick-fog events dormant: density stays normal
+  map: 1881 boxes, 51340 quads, 61 lamps, 5 growth steps; signs 5 up, 0 down; longest edge 6.0 m
+PASS: map is within its limits
+PASS: shop signs hang the right way up
+PASS: textures are not stretched along the route
+  worst frame: 21943 static quads in 171 ranges, 2812 vertices in a chunk
+PASS: frames fit their buffers
+PASS: train stays in the picture when standing beside it
+  hands reach from 0.033 to 0.296 m ahead
+PASS: hands stay within 0.3 m of the eye
+checks: 28 passed, 0 failed
+WINDOWS MAP OK: PANELKA - The climb; 1881 brushes; 100 entities; 51340 engine quads; roundtrip saved
+PASS: Windows full original-map roundtrip byte-identical
+	DLL Name: COMCTL32.dll
+	DLL Name: comdlg32.dll
+	DLL Name: GDI32.dll
+	DLL Name: KERNEL32.dll
+	DLL Name: msvcrt.dll
+	DLL Name: OPENGL32.dll
+	DLL Name: SHELL32.dll
+	DLL Name: USER32.dll

@@ -1,0 +1,24 @@
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /var/tmp/xbuild/hostbuild
+[ 47%] Built target panelka_core
+[ 66%] Built target panelka-host
+[ 66%] Built target maptool
+[ 90%] Built target runtime-tests
+[ 90%] Built target panelka_editor_model
+[100%] Built target level-tests
+Internal ctest changing into directory: /var/tmp/xbuild/hostbuild
+Test project /var/tmp/xbuild/hostbuild
+    Start 1: format-and-editor
+1/4 Test #1: format-and-editor ................   Passed    0.14 sec
+    Start 2: external-runtime
+2/4 Test #2: external-runtime .................   Passed    0.39 sec
+    Start 3: original-gameplay
+3/4 Test #3: original-gameplay ................   Passed    0.28 sec
+    Start 4: external-climb-gameplay
+4/4 Test #4: external-climb-gameplay ..........   Passed    0.36 sec
+
+100% tests passed, 0 tests failed out of 4
+
+Total Test time (real) =   1.18 sec
+HOST BUILD OK: /var/tmp/xbuild/hostbuild/panelka-host

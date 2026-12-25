@@ -1,0 +1,82 @@
+-- The C compiler identification is GNU 14.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Configuring done (0.7s)
+-- Generating done (0.1s)
+-- Build files have been written to: /var/tmp/xbuild/panelka-060-asan
+[  2%] Building C object CMakeFiles/panelka_core.dir/src/game.c.o
+[  5%] Building C object CMakeFiles/panelka_core.dir/src/atlas.c.o
+[  8%] Building C object CMakeFiles/panelka_core.dir/src/world.c.o
+[ 11%] Building C object CMakeFiles/panelka_core.dir/src/map.c.o
+[ 13%] Building C object CMakeFiles/panelka_core.dir/src/level.c.o
+[ 16%] Building C object CMakeFiles/panelka_core.dir/src/level_runtime.c.o
+[ 19%] Building C object CMakeFiles/panelka_core.dir/src/geometry.c.o
+[ 22%] Building C object CMakeFiles/panelka_core.dir/src/poly.c.o
+[ 25%] Building C object CMakeFiles/panelka_core.dir/src/texture_mapping.c.o
+[ 27%] Building C object CMakeFiles/panelka_core.dir/src/assets.c.o
+[ 30%] Building C object CMakeFiles/panelka_core.dir/src/catalog.c.o
+[ 33%] Building C object CMakeFiles/panelka_core.dir/src/items.c.o
+[ 36%] Building C object CMakeFiles/panelka_core.dir/src/fx.c.o
+[ 38%] Building C object CMakeFiles/panelka_core.dir/src/hud.c.o
+[ 41%] Linking C static library libpanelka_core.a
+[ 41%] Built target panelka_core
+[ 44%] Building C object CMakeFiles/maptool.dir/tools/maptool.c.o
+[ 47%] Building C object CMakeFiles/panelka-host.dir/src/host_main.c.o
+[ 50%] Linking C executable maptool
+[ 50%] Built target maptool
+[ 52%] Building C object CMakeFiles/panelka_editor_model.dir/editor/model.c.o
+[ 55%] Building C object CMakeFiles/panelka_editor_model.dir/editor/view.c.o
+[ 58%] Linking C executable panelka-host
+[ 58%] Built target panelka-host
+[ 61%] Building C object CMakeFiles/runtime-tests.dir/tests/runtime_tests.c.o
+[ 63%] Linking C executable runtime-tests
+[ 63%] Built target runtime-tests
+[ 66%] Building C object CMakeFiles/panelka_editor_model.dir/editor/geometry_tools.c.o
+[ 69%] Building C object CMakeFiles/panelka_editor_model.dir/editor/solid_tools.c.o
+[ 72%] Building C object CMakeFiles/presentation-tests.dir/tests/presentation_tests.c.o
+[ 75%] Linking C static library libpanelka_editor_model.a
+[ 75%] Built target panelka_editor_model
+[ 77%] Building C object CMakeFiles/hotfix-tests.dir/tests/hotfix_tests.c.o
+[ 80%] Linking C executable hotfix-tests
+[ 80%] Built target hotfix-tests
+[ 83%] Building C object CMakeFiles/level-tests.dir/tests/level_tests.c.o
+[ 86%] Linking C executable level-tests
+[ 86%] Built target level-tests
+[ 88%] Building C object CMakeFiles/solid-tests.dir/tests/solid_tests.c.o
+[ 91%] Linking C executable presentation-tests
+[ 91%] Built target presentation-tests
+[ 94%] Building C object CMakeFiles/feature-tests.dir/tests/features_tests.c.o
+[ 97%] Linking C executable solid-tests
+[ 97%] Built target solid-tests
+[100%] Linking C executable feature-tests
+[100%] Built target feature-tests
+Internal ctest changing into directory: /var/tmp/xbuild/panelka-060-asan
+Test project /var/tmp/xbuild/panelka-060-asan
+      Start  1: debug-hud-and-retro-shader
+ 1/10 Test  #1: debug-hud-and-retro-shader ...........   Passed    0.89 sec
+      Start  2: authored-seams-and-floor-collision
+ 2/10 Test  #2: authored-seams-and-floor-collision ...   Passed    0.12 sec
+      Start  3: convex-uv-editor
+ 3/10 Test  #3: convex-uv-editor .....................   Passed    0.92 sec
+      Start  4: engine-features
+ 4/10 Test  #4: engine-features ......................   Passed    1.73 sec
+      Start  5: format-and-editor
+ 5/10 Test  #5: format-and-editor ....................   Passed    0.26 sec
+      Start  6: external-runtime
+ 6/10 Test  #6: external-runtime .....................   Passed    1.09 sec
+      Start  7: feature-yard-runtime
+ 7/10 Test  #7: feature-yard-runtime .................   Passed    0.10 sec
+      Start  8: tool-yard-runtime
+ 8/10 Test  #8: tool-yard-runtime ....................   Passed    0.19 sec
+      Start  9: original-gameplay
+ 9/10 Test  #9: original-gameplay ....................   Passed    1.24 sec
+      Start 10: external-climb-gameplay
+10/10 Test #10: external-climb-gameplay ..............   Passed    1.38 sec
+
+100% tests passed, 0 tests failed out of 10
+
+Total Test time (real) =   7.95 sec
+HOST BUILD OK: /var/tmp/xbuild/panelka-060-asan/panelka-host

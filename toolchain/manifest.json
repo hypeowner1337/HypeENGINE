@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "archive": "xsdk-toolchain.tar.zst",
+  "sha256": "bb2fdd0096559b4d0cd03c89fc5b62c4e12a1c28ccf2b8743fc73fbe3c465ea8",
+  "bytes": 88661873,
+  "host": "Linux x86_64",
+  "target": "Xbox 360 / powerpc-xsdk-elf",
+  "compiler": "GCC 15.3.0",
+  "install_root": "/var/tmp/xbuild",
+  "provenance": "Existing toolchain archive supplied by the project owner; reused without rebuilding."
+}

@@ -1,0 +1,27 @@
+PANELKA 0.5.0 final artifact integrity
+release/PanelkaEditor.exe 1095014 bytes
+release/panelka.xex 811008 bytes
+e66c1ed9c3eca26aa727c226264fa56cdab55fb930d295925674f8a673f43bdd  release/PanelkaEditor.exe
+3d2c60b87e396b0889105280c3262e3c11f8ab562888bc91ff60a2a2bf20ee8a  release/panelka.xex
+1bfd1479230579fa1f6e74526511260a02601f6e5dc7467a1febb2f9e0cf41f5  levels/feature_yard.pmap
+fdadafb28cab7e90db1e9aa50534d91cf4337ff46002ce70231ab89c33ef0d57  levels/start.pmap
+5aa3d67ec1bbc049fe5c6acc52f0823601436a14f269faae693361cc28de9e27  levels/tool_yard.pmap
+c1c445262f4d95c93b0d347044f35d1cac847f5c436cb32d6d049bc74aeb92a6  levels/workshop.pmap
+release/panelka.xex: XEX2 ok, size=811008 bytes, module_flags=0x00000001, sha256=3d2c60b87e396b0889105280c3262e3c11f8ab562888bc91ff60a2a2bf20ee8a
+check_xex: PASS
+Windows editor PE imports (system DLLs only):
+	DLL Name: COMCTL32.dll
+	DLL Name: comdlg32.dll
+	DLL Name: GDI32.dll
+	DLL Name: KERNEL32.dll
+	DLL Name: msvcrt.dll
+	DLL Name: ole32.dll
+	DLL Name: OPENGL32.dll
+	DLL Name: SHELL32.dll
+	DLL Name: USER32.dll
+PASS: deployed editor == tested Windows build
+PASS: all 9 pre-existing levels files unchanged from 0.4 HEAD
+PASS: all 9 pre-existing release/levels files unchanged from 0.4 HEAD
+PASS: all source/deployed map and asset files identical
+PASS: src/panel.vert unchanged
+PASS: src/panel.frag unchanged

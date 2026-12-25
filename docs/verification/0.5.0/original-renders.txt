@@ -1,0 +1,38 @@
+wrote /var/tmp/panelka-05-render-final/embedded/01-hall.ppm
+wrote /var/tmp/panelka-05-render-final/embedded/02-hall-flash.ppm
+wrote /var/tmp/panelka-05-render-final/embedded/03-hall-stairs.ppm
+wrote /var/tmp/panelka-05-render-final/embedded/04-magnit-bridge.ppm
+wrote /var/tmp/panelka-05-render-final/embedded/05-magnit-terrace.ppm
+wrote /var/tmp/panelka-05-render-final/embedded/06-krasnoe-arch.ppm
+wrote /var/tmp/panelka-05-render-final/embedded/07-krasnoe-yard.ppm
+wrote /var/tmp/panelka-05-render-final/embedded/08-scaffold.ppm
+wrote /var/tmp/panelka-05-render-final/embedded/09-east-roof.ppm
+wrote /var/tmp/panelka-05-render-final/embedded/10-svetofor.ppm
+wrote /var/tmp/panelka-05-render-final/embedded/11-platform-train.ppm
+wrote /var/tmp/panelka-05-render-final/embedded/12-jet.ppm
+MAP OK: PANELKA - The climb: 1881 brushes, 100 entities, 7430 detail quads
+wrote /var/tmp/panelka-05-render-final/external/01-hall.ppm
+wrote /var/tmp/panelka-05-render-final/external/02-hall-flash.ppm
+wrote /var/tmp/panelka-05-render-final/external/03-hall-stairs.ppm
+wrote /var/tmp/panelka-05-render-final/external/04-magnit-bridge.ppm
+wrote /var/tmp/panelka-05-render-final/external/05-magnit-terrace.ppm
+wrote /var/tmp/panelka-05-render-final/external/06-krasnoe-arch.ppm
+wrote /var/tmp/panelka-05-render-final/external/07-krasnoe-yard.ppm
+wrote /var/tmp/panelka-05-render-final/external/08-scaffold.ppm
+wrote /var/tmp/panelka-05-render-final/external/09-east-roof.ppm
+wrote /var/tmp/panelka-05-render-final/external/10-svetofor.ppm
+wrote /var/tmp/panelka-05-render-final/external/11-platform-train.ppm
+wrote /var/tmp/panelka-05-render-final/external/12-jet.ppm
+01-hall.ppm: 489 intentional source pixels; 0 different elsewhere
+02-hall-flash.ppm: 489 intentional source pixels; 0 different elsewhere
+03-hall-stairs.ppm: 489 intentional source pixels; 0 different elsewhere
+04-magnit-bridge.ppm: 489 intentional source pixels; 0 different elsewhere
+05-magnit-terrace.ppm: 489 intentional source pixels; 0 different elsewhere
+06-krasnoe-arch.ppm: 489 intentional source pixels; 0 different elsewhere
+07-krasnoe-yard.ppm: 489 intentional source pixels; 0 different elsewhere
+08-scaffold.ppm: 489 intentional source pixels; 0 different elsewhere
+09-east-roof.ppm: 489 intentional source pixels; 0 different elsewhere
+10-svetofor.ppm: 489 intentional source pixels; 0 different elsewhere
+11-platform-train.ppm: 489 intentional source pixels; 0 different elsewhere
+12-jet.ppm: 489 intentional source pixels; 0 different elsewhere
+PASS: 12/12 pairs equal outside source badge x[640,1230), y[124,165).

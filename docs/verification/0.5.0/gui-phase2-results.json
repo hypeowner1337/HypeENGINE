@@ -1,0 +1,114 @@
+[
+  {
+    "label": "bad image folder keeps previous thumbnails and reports the path error",
+    "passed": true
+  },
+  {
+    "label": "folder thumbnail browser reads PNGs, skips corrupt files and does not recurse",
+    "passed": true
+  },
+  {
+    "label": "folder-image search selects the requested thumbnail",
+    "passed": true
+  },
+  {
+    "label": "saved map exists: gui-assets.pmap",
+    "passed": true
+  },
+  {
+    "label": "folder import registers one portable map-relative texture and changes only the selected face",
+    "passed": true
+  },
+  {
+    "label": "folder import writes console-ready PTX and leaves source PNGs unchanged",
+    "passed": true
+  },
+  {
+    "label": "folder-imported result loads in the real shared runtime",
+    "passed": true
+  },
+  {
+    "label": "actionable rejection: Invalid UV",
+    "passed": true
+  },
+  {
+    "label": "invalid UV Inspector input does not change saved geometry",
+    "passed": true
+  },
+  {
+    "label": "actionable rejection: Bevel needs",
+    "passed": true
+  },
+  {
+    "label": "invalid Bevel is atomic in the GUI",
+    "passed": true
+  },
+  {
+    "label": "actionable rejection: Cylinder rejected",
+    "passed": true
+  },
+  {
+    "label": "invalid Cylinder is atomic in the GUI",
+    "passed": true
+  },
+  {
+    "label": "actionable rejection: Angle / snap step",
+    "passed": true
+  },
+  {
+    "label": "zero Rotate step is not silently replaced with a stale value",
+    "passed": true
+  },
+  {
+    "label": "negative numeric Rotate angle applies real geometry",
+    "passed": true
+  },
+  {
+    "label": "numeric Rotate Undo restores original textured primitive",
+    "passed": true
+  },
+  {
+    "label": "actionable rejection: Radius must",
+    "passed": true
+  },
+  {
+    "label": "invalid radius cannot start a partial sculpt stroke",
+    "passed": true
+  },
+  {
+    "label": "radius brush strength is read from the visible field",
+    "passed": true
+  },
+  {
+    "label": "original H shortcut performs single-point Y editing",
+    "passed": true
+  },
+  {
+    "label": "original Shift-wide point sculpt still affects a patch",
+    "passed": true
+  },
+  {
+    "label": "visible Smooth radius mode reduces the selected peak",
+    "passed": true
+  },
+  {
+    "label": "Flatten radius mode persists a valid changed surface",
+    "passed": true
+  },
+  {
+    "label": "Cutaway toggle never modifies geometry or runtime flags",
+    "passed": true
+  },
+  {
+    "label": "PMAP3 asset/sculpt save-reload is exact through the editor",
+    "passed": true
+  },
+  {
+    "label": "reloaded folder-imported sculpt passes F5",
+    "passed": true
+  },
+  {
+    "label": "reloaded GUI result passes shared game loading",
+    "passed": true
+  }
+]

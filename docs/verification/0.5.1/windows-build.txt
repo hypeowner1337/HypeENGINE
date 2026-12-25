@@ -1,0 +1,26 @@
+-- Configuring done (0.0s)
+-- Generating done (0.1s)
+-- Build files have been written to: /var/tmp/xbuild/panelka-editor-win
+[  2%] Building C object CMakeFiles/panelka_core.dir/src/world.c.obj
+[  5%] Linking C static library libpanelka_core.a
+[ 39%] Built target panelka_core
+[ 42%] Linking C executable maptool.exe
+[ 44%] Linking C executable panelka-host.exe
+[ 47%] Built target maptool
+[ 60%] Built target panelka_editor_model
+[ 63%] Built target panelka-host
+[ 65%] Linking C executable runtime-tests.exe
+[ 68%] Building C object CMakeFiles/hotfix-tests.dir/tests/hotfix_tests.c.obj
+[ 71%] Built target runtime-tests
+[ 73%] Linking C executable PanelkaEditor.exe
+[ 76%] Linking C executable hotfix-tests.exe
+[ 84%] Built target PanelkaEditor
+[ 86%] Linking C executable level-tests.exe
+[ 86%] Built target hotfix-tests
+[ 89%] Linking C executable solid-tests.exe
+[ 92%] Built target level-tests
+[ 94%] Linking C executable feature-tests.exe
+[ 97%] Built target solid-tests
+[100%] Built target feature-tests
+Maps/assets: 0 missing files added; existing deployed files kept.
+WINDOWS EDITOR: release/PanelkaEditor.exe (no Xbox rebuild involved)

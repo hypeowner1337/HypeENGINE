@@ -1,0 +1,75 @@
+PANELKA 0.7.0 — Xbox360 / Windows authoring tools
+================================================
+
+ОБНОВЛЕНИЕ0.5.0/0.5.1/0.6.0
+Закрыть оба PC EXE и title/Xenia. Сохранить прежние binaries/свой source fork.
+PANELKA-0.7.0-update-over-0.5.x-0.6.x.zip распаковать ПРЯМО В КОРЕНЬ проекта с заменой,
+без второго вложенного каталога. Hotfix0.5.1 включён. Maps/assets/SDK/settings
+не входят; старые карты не регенерировать/не пересохранять.
+Только новая отдельная сцена examples/lighting_lab.pmap, вне levels/. Подробно UPDATE-0.7.0-RU.txt.
+
+ГОТОВЫЕ ФАЙЛЫ НЕ ТРЕБУЮТ WSL/SDK/SETUP
+  START_EDITOR.cmd        -> release/PanelkaEditor.exe
+  START_TEXTURE_TOOL.cmd  -> release/PanelkaTexture.exe
+  release/panelka.xex     -> игра0.7.0 / прежний TitleID0x50414E4C
+SDK нужен только для rebuild игры; используется готовый owner GCC15.3/XSDK.
+Проблема optional WSL components на облегчённой Windows этим update не решалась.
+
+0. НОВОЕ ОСВЕЩЕНИЕ: SUN / AMBIENT / BAKE
+Ctrl+O -> examples/lighting_lab.pmap -> Ctrl+Shift+S своей копии.
+Lighting -> Add / select Sun. Справа Sun RGB/intensity и Ambient RGB/intensity;
+«Направить / Point At…» -> клик карты. Стрелка показывает ход лучей, позиция
+entity только ручка. Lighting -> Bake static lighting… -> progress/Cancel.
+После bake тени видны внутри Editor; Ctrl+S сохраняет atlas ВНУТРИ PMAP4.
+F5 validation, F6 install map+assets; START -> имя установленной карты -> A.
+Geometry/light edits: STALE / REBAKE REQUIRED, Undo возвращает прежний bake.
+XEX0.5/0.6 PMAP4 не читают: ОБНОВИТЬ EDITOR И XEX, полностью restart title.
+Без Sun прежнее освещение. Это direct light + ambient/AO, НЕ multi-bounce GI.
+Gameplay/cart/playtest отложены. docs/LIGHTING.md — точный workflow и лимиты.
+
+1. ТЕКСТУРЫ ПАКЕТОМ
+Texture Tool: Input folder / Queue folder или Add files multiselect -> выбрать
+файл для preview -> Output folder -> Convert queue. Есть recursive subfolders,
+Area/Nearest, Cancel, per-file errors и автоматический UTF-8 CSV report.
+Ни исходные images, ни другой existing output не заменяются. Identical = Reused.
+Output opaque64x64 PTX1. Library может быть больше32, но карта всё ещё32 slots.
+
+Editor Ctrl+I -> ready PTX либо Asset Browser -> Folder/Open с PTX library ->
+Import/Apply. Готовый PTX копируется побайтно, без повторной конвертации.
+Undo не удаляет dependency files. Save As/F6 переносят их как прежде.
+Подробности/CLI/лимиты: docs/TEXTURE_TOOL.md.
+
+2. EDITOR
+Сохраните свою копию карты. Встроенные примеры: levels/feature_yard.pmap и
+levels/tool_yard.pmap рядом с EXE, прежний Workshop/start сохранены.
+W/E/B Move/Scale/Block; R Rotate, Shift+R Ramp, Shift+X Clip, Shift+V Vertex,
+Shift+A Face/UV, Ctrl+H Hollow; Cylinder/box-all-edge Bevel в Geometry.
+H — Point Edit, Shift шире; V Subdivide. Radius Brush — дополнительный Y-only
+heightfield инструмент, не скульптинг стен/навесов. C Cutaway defaultOFF.
+Ctrl+S Save, Ctrl+Shift+S Save As, Ctrl+Z/Y Undo/Redo. F5 validation,
+F6 install map + dependencies; это НЕ play-in-editor и не запуск Xenia.
+Полное руководство: docs/EDITOR.md.
+
+3. ИГРА
+Реально запускаемый panelka.xex и ВСЯ папка levels/ должны лежать рядом.
+После замены XEX полностью закрыть и снова запустить title/эмулятор. Свои PMAP
+переносить с assets/ по относительным путям; не переименовывать Workshop в start.
+START — chooser/pause, вверх-вниз выбрать, A load, B back, Y rescan, X checkpoint.
+Back — quit. Debug defaultON, L3+R3 toggle. FPS/frame/CPU/draws/triangles/world
+quads — метрики backend предыдущего submitted frame; CPU scopes НЕ GPU timing.
+
+Fixed PS1-inspired RGB555 +4x4 dither у opaque world; HUD/raw/FX не изменяются.
+Нет graphics menu, fog tuning/diagnostic modes/affine UV/jitter. PTX остаётся8-bit;
+converter/editor preview не эмуляция Xenos/PS1.
+
+4. РАЗРАБОТКА/ПЕРЕДАЧА
+BUILD_XBOX.cmd использует готовый SDK, не пересобирает GCC/SDK/FFmpeg.
+PC rebuild с существующим MinGW/CMake: editor/build_windows.cmd, собираются ОБА
+Windows EXE. Linux команды — docs/BUILD.md. Staging только missing-only.
+PACK_FOR_AGENT.cmd -> свежий exports/ ZIP; запрос NEXT_SESSION_RU.txt.
+External maps/assets и SDK передаются отдельно; exporter не полный backup.
+
+Проверено здесь: host/sanitizer11/11, WindowsEXEs/Wine12commands/591checks,
+lighting GUI40, current Texture CLI29, Xbox build/check.26protected unchanged.
+Native Windows10/Xbox/new XEX in Xenia/FPS не проверены.
+Details/hashes/logs: docs/STATUS.md, docs/verification/0.7.0/RESULTS.md.

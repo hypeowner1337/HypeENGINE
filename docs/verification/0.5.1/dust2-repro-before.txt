@@ -1,0 +1,3 @@
+FAIL exact upper-tunnel entry 30 Hz: max-horizontal-step=18.3132629 m; end=(-31.6990013 -13.7444477 -32.9159966), grounded=0, deaths=0
+FAIL exact upper-tunnel entry 60 Hz: max-horizontal-step=18.3132629 m; end=(-31.6990013 -13.1211157 -33.1091232), grounded=0, deaths=0
+FAIL exact upper-tunnel entry 120 Hz: max-horizontal-step=18.311657 m; end=(-31.6990013 -13.0187531 -33.026001), grounded=0, deaths=0

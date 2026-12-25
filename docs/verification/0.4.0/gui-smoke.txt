@@ -1,0 +1,23 @@
+PASS: GUI Make Hollow writes six separate shell walls
+PASS: GUI save keeps a backup of original solid map
+PASS: GUI Undo restores original solid stable ID
+PASS: GUI Redo restores hollow shell
+PASS: GUI Ramp command persists a real -Z wedge
+PASS: Inspector changes uphill direction to +X
+PASS: GUI Create Displacement persists 5x5 grid
+PASS: Real pointer drag sculpts a displacement vertex
+PASS: GUI Subdivide changes grid to 9x9
+PASS: GUI second Subdivide changes grid to 17x17
+PASS: GUI subdivision Undo restores 9x9
+PASS: GUI subdivision Redo restores 17x17
+PASS: Native WIC PNG import creates custom material record
+PASS: Imported tile is console-ready PTX1 64x64
+PASS: Imported material applied to selected displacement
+PASS: GUI sky import persists a relative panorama path
+PASS: Sky is console-ready PTX1 1024x512
+PASS: Sky rotation is persisted in radians
+PASS: Save As copies referenced texture and sky dependencies
+PASS: Save As does not move/delete original authored assets
+PASS: F6 installs current map and all dependencies
+PASS: F6 retains the authoring document path
+GUI CHECKS: 22 passed

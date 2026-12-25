@@ -1,0 +1,110 @@
+КАК ПРОДОЛЖАТЬ PANELKA 0.7.0 В НОВОЙ СЕССИИ
+
+АКТУАЛЬНО0.7.0 — LIGHTING ONLY
+Sun/arrow + Sun RGB/intensity + Ambient RGB/intensity, Point At click, Bake
+progress/Cancel/Undo, реальный baked preview в editor, inline PMAP4 + XEX.
+Это direct Sun/point visibility + local ambient/AO, НЕ multi-bounce GI.
+GameVertex56B/lightUV48/TEXCOORD2, old normal36/TEXCOORD1. Runtime-only XEX
+не включает offline baker. Actual input+topology freshness; stale/mismatch
+не использует старые тени. Worker locks global mesher/render до join.
+Новый отдельный examples/lighting_lab.pmap — сначала Save As. Не регенерировать
+levels/Dust2/assets. Gameplay/cart/playtest отложены. F5/F6 не PIE.
+
+Root overlay0.7.0 поверх0.5.x/0.6.x, UPDATE-0.7.0-RU.txt и .sha256. Matching
+бинарники/QA: docs/STATUS.md и verification/0.7.0. Host/sanitizers11/11,
+WindowsWine591/12commands, lighting GUI40, CLI29.26protected unchanged.
+Native Windows/Xbox/Xenia/FPS не проверены,5rldic warnings. SDK готовый:
+НЕ rebuild GCC/SDK/FFmpeg, WSL отложен, для готовых файлов не нужен.
+
+ДАЛЕЕ — СОХРАНЁННОЕ ОСНОВАНИЕ0.6.0; ЕГО PINS/QA ИСТОРИЧЕСКИЕ
+
+==========================================
+
+АКТУАЛЬНО0.6.0: standalone PanelkaTexture.exe (START_TEXTURE_TOOL.cmd), batch
+queue/preview/Area-Nearest/worker/Cancel/CSV. Ready PTX в Ctrl+I/Asset Browser
+копируется побайтно, не reconvert. Library>32 допустима, map slots32 неизменны.
+XEX debug defaultON, L3+R3 edge, Back quit сохранён: measured submitted cadence,
+CPU scopes, actual indexed draw calls/triangles/world quads. НЕ GPU timings.
+Fixed opaque-world RGB555 + ordered4x4, HUD/raw/FX preserved, PTX8-bit unchanged.
+Нет affine UV/jitter, graphics menu, fog-density work или новых diagnostics.
+Карта Dust2 и authored maps/assets/SDK не менялись. Поставка — cumulative root
+UPDATE0.6.0 поверх0.5.0/0.5.1, current hashes/факты в docs/STATUS.md и
+verification/0.6.0. Старые HOTFIX0.5.1 hashes/logs — исторические.
+Host/sanitizer10/10, Wine520, CLI29, converter GUI22, editor PTX GUI16.
+Xbox/Xenia/native Windows execution/FPS не проверены. Владелец отложил local WSL
+(оба optional features unknown на облегчённой Windows); разработка здесь разрешена.
+Не чинить Windows/пересобирать SDK как prerequisite без новой просьбы.
+
+Новый чат не получает автоматически историю и ваши локальные изменения.
+Нужен АКТУАЛЬНЫЙ проект, не только PanelkaEditor.exe / panelka.xex.
+
+1. Сохранить карты и исходники. В корне запустить PACK_FOR_AGENT.cmd.
+2. Прикрепить свежий exports/PANELKA-for-agent-ДАТА.zip, не старый downloaded ZIP.
+3. Карты/assets вне проекта приложить отдельно.
+4. Скопировать текст ниже, заменив ЗАДАЧА конкретным изменением.
+
+Готовый SDK в лёгкий экспорт не входит. Для Xbox build передать существующий
+toolchain/xsdk-toolchain.tar.zst отдельно или оригинальную ссылку владельца:
+https://drive.google.com/file/d/1aF8IuIC-2aMVAfBK5G_7XaJiaLBOiWm3/view?usp=sharing
+SHA256 bb2fdd0096559b4d0cd03c89fc5b62c4e12a1c28ccf2b8743fc73fbe3c465ea8
+Это готовый Linux x86_64 GCC15.3/XSDK, не запрос генерировать другой SDK.
+
+----- СКОПИРОВАТЬ В НОВЫЙ ЧАТ -----
+Продолжаем PANELKA из приложенного актуального проекта. Сначала прочитай
+AGENTS.md, docs/STATUS.md, docs/ARCHITECTURE.md, docs/MAP_FORMAT.md,
+docs/EDITOR.md и docs/NEXT_SESSION.md. Источник состояния — эти файлы и код.
+
+ЗАДАЧА: [конкретное изменение и ожидаемая проверка].
+
+Игра остаётся C/XSDK/Xenos для Xbox360 Freeboot, Win32/OpenGL/WIC — только
+PC authoring tools. Не заменяй движок/backend, не пересобирай GCC/SDK/
+FFmpeg автоматически. Используй готовый тулчейн. Если чего-то не хватает,
+объясни, что именно, вместо долгого rebuild инфраструктуры.
+
+Любую geometry/entity feature реализуй сквозным образом: версия формата,
+parser/validator/ownership, editor model/history/properties/picking/preview,
+shared runtime rendering/collision/gameplay и tests. Не делай только OpenGL
+имитацию с прежним AABB в игре. Сохрани старые карты, authored maps/assets
+не затирай; build staging должен оставаться missing-only.
+
+H Point Edit / Shift-wide / V Subdivide должны остаться. Radius Sculpt —
+Y-heightfield над XZ, не скрытая замена walls/overhang editing. Для большого
+нового scope сначала согласуй границы. Не обещай полный Hammer без реализации.
+
+Проверь host/sanitizers, Windows build, Xbox build готовым SDK по доступности.
+Разделяй compilation, host/Wine, Xenia и реальную консоль. Обнови docs/STATUS,
+формат/архитектуру/editor/build/handoff и binaries; явно укажи непроверенные среды.
+Верни небольшой root overlay с matching code/docs/tests/binaries, не полный
+replacement-проект. Не заменяй release/levels/start.pmap при сборке кода.
+----- КОНЕЦ ТЕКСТА -----
+
+ИСТОРИЧЕСКИЙ HOTFIX0.5.1 (включён в0.6.0): PMAP Box render bounds без snap/grow, консервативное culling,
+точная высота пола/контакт/bounded horizontal correction. Исправлен реальный
+18.3м выброс в верхних туннелях без изменения de_dust2_cs16.pmap. Старая
+T-tunnels-B.route обходила верхние туннели; новый repro отдельно30/60/120Гц.
+Тогдашняя поставка — небольшой ZIP поверх корня0.5.0; maps/assets/SDK/settings
+не включены. Логи: docs/verification/0.5.1/RESULTS.md.
+
+СОХРАНЁННЫЙ ЗАВЕРШЁННЫЙ ЭТАП0.5:
+PMAP1/2/3 read / writer3, shared convex rendering/picking/collision,
+Rotate/Clip/Vertex, Cylinder/Bevel, Face material/UV/Fit/World, thumbnail/search/
+folder Asset Browser, Radius Raise/Smooth/Flatten и Eye/Lock/VisGroups editor-only.
+Прежние ramps/Hollow/Subdivide/import/sky/SaveAs/F6/START chooser сохранены.
+R теперь Rotate, Shift+R Ramp, Shift+X Clip, Shift+V Vertex, Shift+A Face.
+Tool Yard — новая demo, прежние source/deployed maps/assets/shaders не менялись.
+
+Границы: только convex world solids для новых shape tools; Bevel ВСЕ рёбра box;
+Sculpt Y-only5x5..17x17 без Sew/overhang. Нет arbitrary model/concave CSG/PIE.
+Custom textures32 opaque64x64, one1024x512 equirectangular sky. Не реализовывать
+снова уже законченные инструменты; дальше — smoke владельца или новая задача.
+
+ИСТОРИЧЕСКИЕ ПРОВЕРКИ0.5.1: host9/9, sanitizers9/9, Windows/Wine446portable checks,
+78recorded GUI checks (включая save-exists),12 embedded-original baseline→hotfix
+frames equal. Новый suite32/32;6984 supported trajectories без horizontal jumps,
+обычные падения/respawns считаются отдельно, это не полное прохождение карты.
+XEX build/check готовым GCC15.3/XSDK PASS. Реальная Xbox360, этот XEX в Xenia,
+native Windows10/PS5.1/WSL first-run ещё не подтверждены. Hashes/logs — STATUS.
+
+PACK_FOR_AGENT — перенос проекта, НЕ full backup. Не включает SDK/caches/logs/
+ZIP/.env/private-key file types и local settings; произвольные секреты внутри
+обычных исходников не распознаёт. Свой рабочий каталог и SDK храните отдельно.

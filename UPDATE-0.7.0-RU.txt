@@ -1,0 +1,62 @@
+PANELKA 0.7.0 — SUN / AMBIENT / STATIC LIGHTMAPS
+=============================================
+Cumulative root overlay поверх0.5.0 /0.5.1 /0.6.0.
+Номер поставки: source/CMake0.7.0, XEX0.7.0.0, прежний TitleID0x50414E4C.
+
+УСТАНОВКА
+1. Закрыть Editor, Texture Tool и title/Xenia. Сохранить прежние binaries и
+   собственный source fork. Свои единственные карты/assets всегда держать в backup.
+2. PANELKA-0.7.0-update-over-0.5.x-0.6.x.zip распаковать ПРЯМО В КОРЕНЬ проекта
+   с заменой совпадающих source/docs/binaries, без второй вложенной папки.
+3. Если игра живёт отдельно, перенести release/panelka.xex именно туда, откуда
+   он реально запускается. Полностью перезапустить title после замены XEX.
+   Старый XEX0.5/0.6 НЕ читает новые PMAP4: обновить и Editor, и XEX.
+4. Для готовых EXE/XEX НЕ запускать SETUP/BUILD и не чинить WSL ради этого update.
+   Готовый owner SDK используется только для rebuild; GCC/SDK/FFmpeg не rebuild.
+
+СОСТАВ И СОХРАННОСТЬ
+- Matching release/PanelkaEditor.exe, PanelkaTexture.exe и panelka.xex;
+  source/tests/docs/launchers, полный SHA manifest UPDATE-0.7.0.sha256.
+- Только одна НОВАЯ карта examples/lighting_lab.pmap, независимая от старых maps.
+  Нет levels/, texture/sky assets, SDK или личных settings. Existing maps/assets
+  не заменяются/не регенерируются. Dust2 out of scope и в update не входит.
+- Сохранены hotfix0.5.1, отдельный batch Texture Tool, ready PTX import,
+  XEX debug/RGB555, H Point Edit/Shift-wide/V Subdivide и geometry/editor tools.
+- Это НЕ полный проект: для новой папки нужна база0.5.0; архив не удаляет файлы.
+  Historical .sha256 старых обновлений не соответствуют изменённому0.7 дереву.
+
+ПЕРВАЯ ПРОВЕРКА НА НОВОЙ СЦЕНЕ
+START_EDITOR.cmd -> Ctrl+O -> examples/lighting_lab.pmap -> Ctrl+Shift+S ->
+своя копия. В ней уже сохранены Sun/направление/Ambient и текущий bake с тенями.
+
+Lighting -> Add / select Sun. Справа Sun RGB/intensity и отдельные Ambient
+RGB/intensity. Apply или Enter. «Направить / Point At…» -> клик карты.
+Положение Sun — только ручка стрелки, не физический источник с затуханием.
+Lighting -> Bake static lighting… -> progress/Cancel -> baked preview в editor.
+Ctrl+S сохраняет atlas/charts ВНУТРИ PMAP4. Bake сам файл не сохраняет.
+F5 проверяет geometry/lighting; F6 сохраняет и ставит карту+обычные assets в
+выбранный levels/ рядом с XEX. Отдельного lightmap-файла нет.
+В игре START -> имя этой карты -> A; Y обновляет список.
+
+Правки geometry/light/Ambient/luxel scale дают STALE / REBAKE REQUIRED.
+Старый bake хранится для Undo, но не применяется как актуальный. При mismatch
+emitted mesh также нужен rebake. Runtime fallback — unshadowed Sun, не ложные
+старые тени. F6 предупреждает; Cancel сохраняет прежний bake. Без Sun прежнее
+vertex lighting; старые карты не надо пересохранять/массово мигрировать.
+Ambient/local AO — НЕ radiosity/multi-bounce GI; dynamic shadow maps нет.
+F5/F6 не запускают игру: gameplay/cart/playtest отложены, embedded PIE не добавлен.
+
+ПРОВЕРКИ И ГРАНИЦЫ
+Host11/11; ASan+UBSan11/11; WindowsEXEs/Wine12commands/591checks;
+lighting GUI40/40; current Texture CLI29/29; staging4/toolset17/exporter7/packager7.
+26protected files и original Dust2 SHA без изменений. Xbox compile/check PASS,
+готовый SDK не менялся.5прежних skipped-rldic warnings остаются.
+Новый XEX на Xbox/Xenia, native Windows10 и hardware FPS НЕ проверены здесь.
+Все visual captures Wine/software, не Xbox. Числа budgets не гарантируют FPS.
+
+РУКОВОДСТВО / MATCHING PINS / REPRO
+  docs/LIGHTING.md
+  docs/EDITOR.md
+  docs/STATUS.md
+  docs/verification/0.7.0/RESULTS.md
+  docs/verification/0.7.0/harness/README.md

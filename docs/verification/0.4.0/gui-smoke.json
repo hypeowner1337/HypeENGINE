@@ -1,0 +1,29 @@
+{
+  "checks": [
+    "GUI Make Hollow writes six separate shell walls",
+    "GUI save keeps a backup of original solid map",
+    "GUI Undo restores original solid stable ID",
+    "GUI Redo restores hollow shell",
+    "GUI Ramp command persists a real -Z wedge",
+    "Inspector changes uphill direction to +X",
+    "GUI Create Displacement persists 5x5 grid",
+    "Real pointer drag sculpts a displacement vertex",
+    "GUI Subdivide changes grid to 9x9",
+    "GUI second Subdivide changes grid to 17x17",
+    "GUI subdivision Undo restores 9x9",
+    "GUI subdivision Redo restores 17x17",
+    "Native WIC PNG import creates custom material record",
+    "Imported tile is console-ready PTX1 64x64",
+    "Imported material applied to selected displacement",
+    "GUI sky import persists a relative panorama path",
+    "Sky is console-ready PTX1 1024x512",
+    "Sky rotation is persisted in radians",
+    "Save As copies referenced texture and sky dependencies",
+    "Save As does not move/delete original authored assets",
+    "F6 installs current map and all dependencies",
+    "F6 retains the authoring document path"
+  ],
+  "source": "/var/tmp/panelka-feature-qa/final-verified/map-source/gui.pmap",
+  "save_as": "/var/tmp/panelka-feature-qa/final-verified/save-as/renamed.pmap",
+  "deployed": "/var/tmp/panelka-feature-qa/final-verified/deployed/gui-installed.pmap"
+}

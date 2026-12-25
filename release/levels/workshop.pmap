@@ -1,0 +1,60 @@
+PANELKA_MAP 3
+# Metres, Y up, yaw radians. See docs/MAP_FORMAT.md.
+name "Workshop 01 - Blockout"
+objective "ДОЙДИ ДО ДАЛЬНЕГО ЗАЛА"
+environment 0.0179999992 -12 0
+brush 1 "Arrival - floor" -7.25 -0.25 4.75 7.25 0 19.25 0 1 0 0 1 1 32 32 32 32 32 32 1 1 1 0
+brush 2 "Arrival - ceiling" -7.25 4.5 4.75 7.25 4.75 19.25 0 1 0 0 1 2 1 1 1 1 1 1 1 1 1 0
+brush 3 "Arrival - west wall" -7.25 0 4.75 -7 4.5 19.25 0 1 0 0 1 3 3 3 3 3 3 3 0.800000012 0.870000005 0.899999976 0
+brush 4 "Arrival - east wall" 7 0 4.75 7.25 4.5 19.25 0 1 0 0 1 4 3 3 3 3 3 3 0.800000012 0.870000005 0.899999976 0
+brush 5 "Arrival - south wall" -7 0 19 7 4.5 19.25 0 1 0 0 1 5 2 2 2 2 2 2 1 1 1 0
+brush 6 "Arrival - door west" -7 0 4.75 -1.75 4.5 5 0 1 0 0 1 6 3 3 3 3 3 3 0.699999988 0.819999993 0.839999974 0
+brush 7 "Arrival - door east" 1.75 0 4.75 7 4.5 5 0 1 0 0 1 7 3 3 3 3 3 3 0.699999988 0.819999993 0.839999974 0
+brush 8 "Arrival - door header" -1.75 3.25 4.75 1.75 4.5 5 0 1 0 0 1 8 53 53 53 53 53 53 1 1 1 0
+brush 9 "Corridor - floor" -2 -0.25 -6.25 2 0 5 0 1 0 0 1 9 37 37 37 37 37 37 1 1 1 0
+brush 10 "Corridor - ceiling" -2 3.25 -6.25 2 3.5 5 0 1 0 0 1 10 1 1 1 1 1 1 1 1 1 0
+brush 11 "Corridor - west wall" -2 0 -6.25 -1.75 3.25 5 0 1 0 0 1 11 52 52 52 52 52 52 0.850000024 0.899999976 1 0
+brush 12 "Corridor - east wall" 1.75 0 -6.25 2 3.25 5 0 1 0 0 1 12 52 52 52 52 52 52 0.850000024 0.899999976 1 0
+brush 13 "Main hall - floor" -8.25 -0.25 -20.25 8.25 0 -6 0 1 0 0 1 13 34 34 34 34 34 34 1 1 1 0
+brush 14 "Main hall - ceiling" -8.25 5 -20.25 8.25 5.25 -6 0 1 0 0 1 14 1 1 1 1 1 1 1 1 1 0
+brush 15 "Main hall - west wall" -8.25 0 -20.25 -8 5 -6 0 1 0 0 1 15 0 0 0 0 0 0 1 1 1 0
+brush 16 "Main hall - north wall" -8 0 -20.25 8 5 -20 0 1 0 0 1 16 0 0 0 0 0 0 1 1 1 0
+brush 17 "Main hall - entry west" -8 0 -6.25 -1.75 5 -6 0 1 0 0 1 17 0 0 0 0 0 0 1 1 1 0
+brush 18 "Main hall - entry east" 1.75 0 -6.25 8 5 -6 0 1 0 0 1 18 0 0 0 0 0 0 1 1 1 0
+brush 19 "Main hall - entry header" -1.75 3.25 -6.25 1.75 5 -6 0 1 0 0 1 19 53 53 53 53 53 53 1 1 1 0
+brush 20 "Main hall - east south" 8 0 -12 8.25 5 -6 0 1 0 0 1 20 0 0 0 0 0 0 1 1 1 0
+brush 21 "Main hall - east north" 8 0 -20.25 8.25 5 -15 0 1 0 0 1 21 0 0 0 0 0 0 1 1 1 0
+brush 22 "Main hall - side header" 8 3 -15 8.25 5 -12 0 1 0 0 1 22 53 53 53 53 53 53 1 1 1 0
+brush 23 "Structural column" -4.8499999 0 -15.8500004 -4.1500001 5 -15.1499996 0 1 0 0 1 23 52 52 52 52 52 52 0.899999976 1 1 0
+brush 24 "Column plinth" -5.1500001 0 -16.1499996 -3.8499999 0.349999994 -14.8500004 0 1 0 0 1 24 2 2 2 2 2 2 1 1 1 0
+brush 25 "Structural column" 4.1500001 0 -15.8500004 4.8499999 5 -15.1499996 0 1 0 0 1 25 52 52 52 52 52 52 0.899999976 1 1 0
+brush 26 "Column plinth" 3.8499999 0 -16.1499996 5.1500001 0.349999994 -14.8500004 0 1 0 0 1 26 2 2 2 2 2 2 1 1 1 0
+brush 27 "Side room - floor" 8.25 -0.25 -18.25 16.25 0 -9.75 0 1 0 0 1 27 40 40 40 40 40 40 1 1 1 0
+brush 28 "Side room - ceiling" 8.25 3.75 -18.25 16.25 4 -9.75 0 1 0 0 1 28 1 1 1 1 1 1 1 1 1 0
+brush 29 "Side room - east wall" 16 0 -18.25 16.25 3.75 -9.75 0 1 0 0 1 29 4 4 4 4 4 4 1 1 1 0
+brush 30 "Side room - north wall" 8.25 0 -18.25 16 3.75 -18 0 1 0 0 1 30 4 4 4 4 4 4 1 1 1 0
+brush 31 "Side room - south wall" 8.25 0 -10 16 3.75 -9.75 0 1 0 0 1 31 4 4 4 4 4 4 1 1 1 0
+brush 32 "Side room - boarded doorway" 8.22000027 0.0500000007 -14.9499998 8.39999962 2.8499999 -12.0500002 1 1 0 0 1 32 40 40 40 40 40 40 0.850000024 0.75999999 0.620000005 0
+brush 33 "Practice step 1" -6 0 -13 -3 0.25 -12 0 1 0 0 1 33 2 2 2 2 2 2 1 1 1 0
+brush 34 "Practice step 2" -6 0 -14 -3 0.5 -13 0 1 0 0 1 34 2 2 2 2 2 2 1 1 1 0
+brush 35 "Practice step 3" -6 0 -15 -3 0.75 -14 0 1 0 0 1 35 2 2 2 2 2 2 1 1 1 0
+brush 36 "Practice platform" -6 0 -17 -3 0.75 -15 0 1 0 0 1 36 2 2 2 2 2 2 1 1 1 0
+brush 37 "Tool pedestal" 3.0999999 0 13.1999998 4.30000019 0.550000012 14.3999996 0 1 0 0 1 37 53 53 53 53 53 53 1 1 1 0
+brush 38 "Tool pedestal 2" -5.19999981 0 9.39999962 -4 0.550000012 10.6000004 0 1 0 0 1 38 52 52 52 52 52 52 1 1 1 0
+spawn 39 "Player start" 0 0 14 0
+checkpoint 40 "Main hall checkpoint" 0 0 -9 0
+pickup 41 "Crowbar" 3.70000005 1.10000002 13.8000002 1
+pickup 42 "Extinguisher" -4.5999999 1.10000002 10 2
+pickup 43 "Cart for side doorway" 3.5 1 -11 3
+light 44 "Point light 1" -3 3.70000005 13 1 0.800000012 0.5 11 0 0 0
+light 45 "Point light 2" 3 3.70000005 8 0.5 0.75 1 9 0 0 0
+light 46 "Point light 3" 0 2.79999995 0 0.600000024 0.899999976 1 7 0 0 0
+light 47 "Point light 4" -4 4 -12 1 0.75 0.400000006 12 0 0 0
+light 48 "Point light 5" 4 4 -16 0.600000024 0.800000012 1 10 0 0 0
+light 49 "Point light 6" 12 3 -14 1 0.550000012 0.300000012 9 0 0 0
+waypoint 50 "Route 1" 0 0 6 0 "ПРОЙДИ В КОРИДОР"
+waypoint 51 "Route 2" 0 0 -3 0 "ВПЕРЁД, В БОЛЬШОЙ ЗАЛ"
+waypoint 52 "Route 3" 0 0 -8 0 "КОНТРОЛЬНАЯ ТОЧКА"
+waypoint 53 "Route 4" 0 0 -16.7999992 1 "ДОЙДИ ДО ДАЛЬНЕЙ СТЕНЫ"
+goal 54 "Workshop exit" 0 0 -17.5 1
+end

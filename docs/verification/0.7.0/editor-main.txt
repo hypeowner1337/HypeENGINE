@@ -1,0 +1,18 @@
+EDITOR READY: OpenGL 4.5 (Compatibility Profile) Mesa 25.0.7-2+deb13u1; Xbox backend remains XSDK
+EDITOR SAVED: Z:\var\tmp\panelka-070-qa\gui-acceptance-5\
+EDITOR SAVED: Z:\var\tmp\panelka-070-qa\gui-acceptance-5\
+EDITOR SAVED: Z:\var\tmp\panelka-070-qa\gui-acceptance-5\
+EDITOR SAVED: Z:\var\tmp\panelka-070-qa\gui-acceptance-5\
+EDITOR SAVED: Z:\var\tmp\panelka-070-qa\gui-acceptance-5\
+EDITOR SAVED: Z:\var\tmp\panelka-070-qa\gui-acceptance-5\
+EDITOR LIGHTING: Baked 203 quads, 32x2048 lightmap, 0.25 MiB; Sun + shadowed lamps + ambient/AO
+EDITOR SAVED: Z:\var\tmp\panelka-070-qa\gui-acceptance-5\
+EDITOR SAVED: Z:\var\tmp\panelka-070-qa\gui-acceptance-5\
+EDITOR SAVED: Z:\var\tmp\panelka-070-qa\gui-acceptance-5\
+EDITOR SAVED: Z:\var\tmp\panelka-070-qa\gui-acceptance-5\
+EDITOR SAVED: Z:\var\tmp\panelka-070-qa\gui-acceptance-5\
+EDITOR SAVED: Z:\var\tmp\panelka-070-qa\gui-acceptance-5\
+EDITOR SAVED: Z:\var\tmp\panelka-070-qa\gui-acceptance-5\
+EDITOR SAVED: Z:\var\tmp\panelka-070-qa\gui-acceptance-5\saved-as\light_copy.pmap
+EDITOR SAVED: Z:\var\tmp\panelka-070-qa\gui-acceptance-5\saved-as\light_copy.pmap
+EDITOR DEPLOYED: Z:\var\tmp\panelka-070-qa\gui-acceptance-5\installed\light_lab.pmap

@@ -1,0 +1,17 @@
+Original-map visual regression, 2026-12-24
+Host software renderer; NOT Xbox hardware screenshots.
+Embedded builder vs levels/start.pmap; 1280x720 PPM files.
+All 12 files matched byte-for-byte (including image header).
+
+a80bf47d5bd6cea4722ad3b16add25a9551599f0808b41a990940d61b8b6e4d6  01-hall.ppm
+277f0eff9108064dc9cdc42cfe3b9ff0d588999b7bba91c49914e1859a339413  02-hall-flash.ppm
+46ea26691c92a14775d18dbb6a2ddc4186730812d09ed5d4ee4a399cc57f273b  03-hall-stairs.ppm
+4b9a81ee2b0942917c9c97c69820636a75ce3825ebfe507f5acb530073655eb0  04-magnit-bridge.ppm
+1b64d99d6db5453a205d3dae66be869b0f3533a7c9d46434afcd5c9f4c68f9d2  05-magnit-terrace.ppm
+618a9ac91529a9965b6c13598aee1e7f44babbb94966b5850516075aff097cd4  06-krasnoe-arch.ppm
+c92a20a3c8219d7c072369dbba116d3ebbd49d69de06efd85153eb657a1eb1ff  07-krasnoe-yard.ppm
+0b6c4ab8b8122da18695fb3f8fb993efdffa7cd1a0fbea870a8dbeaac2e99ee8  08-scaffold.ppm
+392490d5b88dc25a01eea33a201f5ffb8d07b13164d5c9420d2a3511a47c459a  09-east-roof.ppm
+42c0496ae36661fcc86d24b5c17eff39535ea08ad20153dc78b390a50746808f  10-svetofor.ppm
+2040a02d6883e5ee2c0e30b8a1efb11796eb6a4b7c85f2a38c8f504c4ee81506  11-platform-train.ppm
+6eadcc773f53f0bbcd4f11c4e5357a639e0c5bc681c8d6e01092ca0beaec8967  12-jet.ppm

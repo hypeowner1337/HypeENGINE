@@ -1,0 +1,5 @@
+Final GUI run: release/PanelkaEditor.exe
+Process release-editor-verification-53c91d42, Wine10/Mesa
+Both real-pointer GUI phases passed (50 + 28 recorded checks).
+WM_CLOSE after the final saved fixture; process exited normally with exit code 0.
+No real Xbox/native Windows10 execution is claimed.

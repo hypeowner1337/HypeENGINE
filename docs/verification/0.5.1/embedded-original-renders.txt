@@ -1,0 +1,14 @@
+Baseline 0.5.0 vs 0.5.1 EMBEDDED original campaign. Full-frame pixel equality (no masked areas).
+01-hall.ppm: 0 changed pixels
+02-hall-flash.ppm: 0 changed pixels
+03-hall-stairs.ppm: 0 changed pixels
+04-magnit-bridge.ppm: 0 changed pixels
+05-magnit-terrace.ppm: 0 changed pixels
+06-krasnoe-arch.ppm: 0 changed pixels
+07-krasnoe-yard.ppm: 0 changed pixels
+08-scaffold.ppm: 0 changed pixels
+09-east-roof.ppm: 0 changed pixels
+10-svetofor.ppm: 0 changed pixels
+11-platform-train.ppm: 0 changed pixels
+12-jet.ppm: 0 changed pixels
+PASS: 12/12 embedded original renders remain byte-identical as images.

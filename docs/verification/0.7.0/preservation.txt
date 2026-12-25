@@ -1,0 +1,58 @@
+Read-only comparison to the pre-lighting snapshot. No regeneration/staging.
+
+PASS: /home/user/panelka/levels/feature_yard.pmap
+  1bfd1479230579fa1f6e74526511260a02601f6e5dc7467a1febb2f9e0cf41f5
+PASS: /home/user/panelka/levels/start.pmap
+  fdadafb28cab7e90db1e9aa50534d91cf4337ff46002ce70231ab89c33ef0d57
+PASS: /home/user/panelka/levels/tool_yard.pmap
+  5aa3d67ec1bbc049fe5c6acc52f0823601436a14f269faae693361cc28de9e27
+PASS: /home/user/panelka/levels/workshop.pmap
+  c1c445262f4d95c93b0d347044f35d1cac847f5c436cb32d6d049bc74aeb92a6
+PASS: /home/user/panelka/levels/assets/README.txt
+  1e30b1462dfa1cf9fddd77e133d9c4be250083843bdbe4c1a0502a9baaaf24c8
+PASS: /home/user/panelka/levels/assets/yard_sand.png
+  dfb4ad61a1f4c84f0f7f6bba2a28810ba96dd10f436745c182703a328ba8de3b
+PASS: /home/user/panelka/levels/assets/yard_sand.ptx
+  5f7a93562362ab0adf89487d3b79ad031c0117553b73d459c04270757e16afcc
+PASS: /home/user/panelka/levels/assets/yard_sandstone.png
+  c502a1ad0ec26a750b06c4b27a53d2acbbee8f9e8ffd917971e396f46e8f6e60
+PASS: /home/user/panelka/levels/assets/yard_sandstone.ptx
+  718c70ec04adcf4aec651dbff27255c8eb08b72c2fd3926d4aa80fcb887eff56
+PASS: /home/user/panelka/levels/assets/yard_sky.ptx
+  317eaa9ce7bc059b8da8af3e8e9c125cd8fa74ab1d662b770519d22d4eb5662e
+PASS: /home/user/panelka/release/levels/feature_yard.pmap
+  1bfd1479230579fa1f6e74526511260a02601f6e5dc7467a1febb2f9e0cf41f5
+PASS: /home/user/panelka/release/levels/start.pmap
+  fdadafb28cab7e90db1e9aa50534d91cf4337ff46002ce70231ab89c33ef0d57
+PASS: /home/user/panelka/release/levels/tool_yard.pmap
+  5aa3d67ec1bbc049fe5c6acc52f0823601436a14f269faae693361cc28de9e27
+PASS: /home/user/panelka/release/levels/workshop.pmap
+  c1c445262f4d95c93b0d347044f35d1cac847f5c436cb32d6d049bc74aeb92a6
+PASS: /home/user/panelka/release/levels/assets/README.txt
+  1e30b1462dfa1cf9fddd77e133d9c4be250083843bdbe4c1a0502a9baaaf24c8
+PASS: /home/user/panelka/release/levels/assets/yard_sand.png
+  dfb4ad61a1f4c84f0f7f6bba2a28810ba96dd10f436745c182703a328ba8de3b
+PASS: /home/user/panelka/release/levels/assets/yard_sand.ptx
+  5f7a93562362ab0adf89487d3b79ad031c0117553b73d459c04270757e16afcc
+PASS: /home/user/panelka/release/levels/assets/yard_sandstone.png
+  c502a1ad0ec26a750b06c4b27a53d2acbbee8f9e8ffd917971e396f46e8f6e60
+PASS: /home/user/panelka/release/levels/assets/yard_sandstone.ptx
+  718c70ec04adcf4aec651dbff27255c8eb08b72c2fd3926d4aa80fcb887eff56
+PASS: /home/user/panelka/release/levels/assets/yard_sky.ptx
+  317eaa9ce7bc059b8da8af3e8e9c125cd8fa74ab1d662b770519d22d4eb5662e
+PASS: /home/user/toolchain/xsdk-toolchain.tar.zst
+  bb2fdd0096559b4d0cd03c89fc5b62c4e12a1c28ccf2b8743fc73fbe3c465ea8
+PASS: /home/user/PANELKA-0.6.0-update-over-0.5.x.zip
+  792dea06ddea555c2e2a7defdf4e46ba02aa0401597faa5d4a3cecaab57aa05b
+PASS: /var/tmp/xbuild/xsdk-gcc/bin/powerpc-xsdk-elf-gcc
+  a8bc025871cb09f778f770d357d95af8c94bb2df8a13c5fce6e7c12f43cfb265
+PASS: /var/tmp/xbuild/xsdk-gcc/bin/glslang
+  2f3bdf4be84e578496168f461f5bf60594c9d24a5b4f25cb7ef0c6685368d3a0
+PASS: /var/tmp/xbuild/xsdk/build/host/libxsc.so
+  b3be2560fb47c9baf7575517f0f542046e652b1a6fa8be1f990c6166262e6756
+PASS: /var/tmp/xbuild/xsdk/build/libxsdk.a
+  bd56dd14a13698df3c057ec30e412bf3faf568f60b0ae9dc629f88c86ededd3a
+
+RESULT: 26/26 protected snapshot files unchanged.
+PASS: separately supplied original Dust2 unchanged (read-only SHA check, not a new runtime/playtest run).
+SDK/compiler/FFmpeg were NOT rebuilt.

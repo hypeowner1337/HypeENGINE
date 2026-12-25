@@ -1,0 +1,33 @@
+FAIL: box top returns stored upper bound bit-exactly (line 41)
+FAIL: box footprint top returns the same exact upper bound (line 42)
+FAIL: standing on reported box top is not body penetration (line 44)
+FAIL: one-ULP contact at a flat floor is not treated as a wall (line 46)
+FAIL: ramp high endpoint preserves stored height without cancellation (line 50)
+FAIL: PMAP box mesh has no render-only snap or growth (line 66)
+FAIL: Box and Convex share the exact same top plane (line 83)
+FAIL: Box and Convex keep their shared off-grid edge (line 84)
+FAIL: occlusion cannot erase a panel with exposed border strips (line 94)
+FAIL: a brush with skipped faces cannot occlude a visible authored panel (line 103)
+FAIL: floor seam -X at 30 Hz: bounded, grounded, progress, no deaths (line 138)
+FAIL: floor seam -X at 60 Hz: bounded, grounded, progress, no deaths (line 138)
+FAIL: floor seam -X at 120 Hz: bounded, grounded, progress, no deaths (line 138)
+FAIL: floor seam +X at 30 Hz: bounded, grounded, progress, no deaths (line 138)
+FAIL: floor seam +X at 60 Hz: bounded, grounded, progress, no deaths (line 138)
+FAIL: floor seam +X at 120 Hz: bounded, grounded, progress, no deaths (line 138)
+FAIL: floor seam -Z at 30 Hz: bounded, grounded, progress, no deaths (line 138)
+FAIL: floor seam -Z at 60 Hz: bounded, grounded, progress, no deaths (line 138)
+FAIL: floor seam -Z at 120 Hz: bounded, grounded, progress, no deaths (line 138)
+FAIL: floor seam +Z at 30 Hz: bounded, grounded, progress, no deaths (line 138)
+FAIL: floor seam +Z at 60 Hz: bounded, grounded, progress, no deaths (line 138)
+FAIL: floor seam +Z at 120 Hz: bounded, grounded, progress, no deaths (line 138)
+FAIL: pre-existing overlap cannot eject player to a remote box edge (line 147)
+FAIL: small initial floor penetration recovers to exact support height (line 149)
+PASS: actual flat-floor penetration is still solid
+PASS: off-grid authored box builds
+PASS: mixed Box/Convex seam fixture is valid
+PASS: reduced large-floor seam loads
+PASS: reduced large-floor seam loads
+PASS: reduced large-floor seam loads
+PASS: reduced large-floor seam loads
+PASS: small initial penetration fixture loads
+hotfix checks: 8 passed, 24 failed

@@ -1,0 +1,16 @@
+[  3%] Building C object CMakeFiles/panelka_core.dir/src/hud.c.o
+[  7%] Building C object CMakeFiles/panelka_core.dir/src/game.c.o
+[ 11%] Linking C static library libpanelka_core.a
+[ 48%] Built target panelka_core
+[ 51%] Linking C executable maptool
+[ 55%] Linking C executable panelka-host
+[ 59%] Built target maptool
+[ 62%] Built target panelka-host
+[ 77%] Built target panelka_editor_model
+[ 81%] Linking C executable runtime-tests
+[ 85%] Linking C executable level-tests
+[ 88%] Built target runtime-tests
+[ 92%] Built target level-tests
+[ 96%] Building C object CMakeFiles/feature-tests.dir/tests/features_tests.c.o
+[100%] Linking C executable feature-tests
+[100%] Built target feature-tests

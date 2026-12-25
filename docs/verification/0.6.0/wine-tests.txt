@@ -1,0 +1,564 @@
+===== presentation-tests =====
+PASS: debug visible by default in title core
+PASS: no invented performance sample before backend submits
+PASS: null/NaN/nonpositive frame samples rejected
+PASS: invalid CPU metrics rejected
+PASS: slow frame interval is not physics-clamped to 50ms
+PASS: backend CPU metrics and counts retained exactly
+PASS: bad sample cannot replace last good one
+PASS: debug toggle also works with map menu paused
+PASS: debug toggle does not unpause simulation
+PASS: no edge means no repeated toggle
+PASS: second debug edge restores overlay
+PASS: debug only adds HUD, not world/decal/hand/FX geometry
+PASS: overlay is actual bounded HUD geometry
+PASS: debug glyphs use unquantized HUD sentinel
+PASS: overlay build preserves authored fog density
+PASS: RGB555 mirror remains in range
+PASS: RGB555 has exactly 32 levels/channel
+PASS: ordered pattern repeats every 4 pixels
+PASS: negative pixel coordinates use same periodic cell
+PASS: dither changes neighbouring midtone levels
+PASS: black/white endpoints preserved
+PASS: HUD/raw shade unchanged and not dithered
+PASS: opaque lit-world shade is RGB555 after lighting/fog
+PASS: flashlight remains before world quantization
+PASS: decal/smoke premultiplied alpha is preserved
+PASS: additive glow retains zero output alpha
+PASS: observer silhouette branch stays unchanged
+PRESENTATION: 27 passed, 0 failed
+===== hotfix-tests =====
+PASS: box top returns stored upper bound bit-exactly
+PASS: box footprint top returns the same exact upper bound
+PASS: standing on reported box top is not body penetration
+PASS: one-ULP contact at a flat floor is not treated as a wall
+PASS: actual flat-floor penetration is still solid
+PASS: ramp high endpoint preserves stored height without cancellation
+PASS: off-grid authored box builds
+PASS: PMAP box mesh has no render-only snap or growth
+PASS: mixed Box/Convex seam fixture is valid
+PASS: Box and Convex share the exact same top plane
+PASS: Box and Convex keep their shared off-grid edge
+PASS: occlusion cannot erase a panel with exposed border strips
+PASS: a brush with skipped faces cannot occlude a visible authored panel
+PASS: reduced large-floor seam loads
+PASS: floor seam -X at 30 Hz: bounded, grounded, progress, no deaths
+PASS: floor seam -X at 60 Hz: bounded, grounded, progress, no deaths
+PASS: floor seam -X at 120 Hz: bounded, grounded, progress, no deaths
+PASS: reduced large-floor seam loads
+PASS: floor seam +X at 30 Hz: bounded, grounded, progress, no deaths
+PASS: floor seam +X at 60 Hz: bounded, grounded, progress, no deaths
+PASS: floor seam +X at 120 Hz: bounded, grounded, progress, no deaths
+PASS: reduced large-floor seam loads
+PASS: floor seam -Z at 30 Hz: bounded, grounded, progress, no deaths
+PASS: floor seam -Z at 60 Hz: bounded, grounded, progress, no deaths
+PASS: floor seam -Z at 120 Hz: bounded, grounded, progress, no deaths
+PASS: reduced large-floor seam loads
+PASS: floor seam +Z at 30 Hz: bounded, grounded, progress, no deaths
+PASS: floor seam +Z at 60 Hz: bounded, grounded, progress, no deaths
+PASS: floor seam +Z at 120 Hz: bounded, grounded, progress, no deaths
+PASS: small initial penetration fixture loads
+PASS: pre-existing overlap cannot eject player to a remote box edge
+PASS: small initial floor penetration recovers to exact support height
+hotfix checks: 32 passed, 0 failed
+===== solid-tests =====
+PASS: box/ramp converts to outward closed convex
+PASS: converted solid preserves real volume
+PASS: convex ray hits actual surface
+PASS: box/ramp converts to outward closed convex
+PASS: converted solid preserves real volume
+PASS: convex ray hits actual surface
+PASS: box/ramp converts to outward closed convex
+PASS: converted solid preserves real volume
+PASS: convex ray hits actual surface
+PASS: box/ramp converts to outward closed convex
+PASS: converted solid preserves real volume
+PASS: convex ray hits actual surface
+PASS: box/ramp converts to outward closed convex
+PASS: converted solid preserves real volume
+PASS: convex ray hits actual surface
+PASS: oblique Clip closes both resulting solids
+PASS: Clip conserves volume without an overlapping AABB
+PASS: empty clip is rejected
+PASS: zero normal is rejected
+PASS: Cylinder: 3..32 sides on all XYZ axes are real valid solids
+PASS: cylinder corner of former AABB is empty
+PASS: cylinder centre remains solid
+PASS: cylinder footprint top is exact
+PASS: no phantom top outside cylinder
+PASS: Bevel: chamfer and rounded all-edge segments produce closed geometry
+PASS: Bevel refuses a radius consuming the solid
+PASS: vertex hull rebuild supports custom convex architecture
+PASS: interior/concave vertex is rejected instead of silently disappearing
+PASS: out-of-range face index is rejected
+PASS: Cylinder model transaction
+PASS: cylinder engine mesh is not six box faces
+PASS: in-game collision leaves cylinder AABB corners empty
+PASS: Rotate begins with real Undo snapshot
+PASS: Rotate updates shared vertices on arbitrary axis
+PASS: Rotate is snapshot-relative, not cumulative
+PASS: one Rotate drag is one Undo
+PASS: Rotate Redo restores actual slanted geometry
+PASS: Clip splits one brush into two selected convex solids
+PASS: split volumes conserve cylinder volume
+PASS: Clip has one atomic Undo and Redo
+PASS: nonintersecting Clip leaves map/history unchanged
+PASS: convex duplicate deep-copies all geometry
+PASS: convex delete removes owned geometry
+PASS: Vertex Edit converts a box and moves a vertex
+PASS: Vertex Edit Undo restores original primitive and ownership
+PASS: invalid vertex move does not change live brush
+PASS: Bevel is an atomic tool with actual shape
+PASS: Bevel Undo restores box
+PASS: Face Edit assigns only the chosen face and UV mapping
+PASS: rotated UVs split safely at atlas repeat boundaries
+PASS: Fit maps one face into one tile
+PASS: Align to World restores shared metre-based planar mapping
+PASS: zero texture scale is rejected atomically
+PASS: editor Lock is undoable and deselects the object
+PASS: editor Lock never changes runtime solid/hidden flags
+PASS: editor eye hides object without game invisibility
+PASS: PMAP3 roundtrip persists convex, UV and editor state
+PASS: PMAP3 loads through shared parser
+PASS: PMAP3 brush/UV/editor data is exact
+PASS: PMAP3 polygon data roundtrips exactly
+PASS: radius brush raises several existing surface vertices
+PASS: radius stroke is relative to initial snapshot
+PASS: radius is in metres with smooth falloff and unaffected boundary
+PASS: entire brush stroke is one Undo
+PASS: brush Smooth operates on selected heightfield patch
+PASS: brush Flatten approaches a visible target height
+PASS: flattened centre has expected Y
+PASS: point editing and Subdivide still work after radius sculpt
+PASS: multi-object Rotate has a valid initial preview
+PASS: later-object Rotate rejection rolls back every preview change
+PASS: zero-angle preview restores primitive ownership, not a fake convex box
+PASS: zero-net Rotate adds no Undo or dirty revision
+PASS: Rotate cancel restores all solids and selections
+PASS: later-object Bevel failure restores earlier converted box
+PASS: later-object Clip failure restores both source solids and ID allocator
+PASS: nonfinite Rotate inputs never change live geometry
+PASS: nonfinite Clip normal is rejected before history mutation
+PASS: PMAP3 malformed-test source serialises
+PASS: PMAP3 rejects NaN coordinates transactionally
+PASS: PMAP3 rejects out-of-world vertices transactionally
+PASS: PMAP3 rejects skipped/duplicate point numbering
+PASS: PMAP3 bounds point indices before array access
+PASS: PMAP3 rejects missing vertex records
+PASS: PMAP3 bounds face indices before array access
+PASS: PMAP3 rejects oversized polygon counts
+PASS: PMAP3 rejects polygon vertex index overflow
+PASS: PMAP3 rejects inward polygon winding
+PASS: PMAP3 rejects self-crossing face outlines
+PASS: PMAP3 rejects open solids with a missing face
+PASS: PMAP3 rejects orphan convex ownership
+PASS: PMAP3 rejects duplicate convex ownership
+PASS: PMAP3 rejects zero UV scale
+PASS: PMAP3 rejects unbounded UV offsets
+PASS: PMAP3 rejects nonfinite UV angles
+PASS: PMAP3 rejects UVs on nonexistent faces
+PASS: PMAP3 rejects duplicate UV records
+PASS: PMAP3 rejects unknown editor flag bits
+PASS: PMAP3 rejects orphan editor flags
+PASS: PMAP3 rejects duplicate editor flag records
+PASS: legacy PMAP2 cannot silently accept convex records
+PASS: future PMAP versions are rejected, not guessed
+PASS: PMAP3 validator rejects stale AABB even for a valid closed polyhedron
+PASS: displaced top UVs share stable X/Z axes across all triangle normals
+PASS: Fit on a sculpted face uses the entire stable planar footprint
+PASS: all Cylinder side counts preserve requested real XYZ bounds
+PASS: convex crowbar probe returns the real oblique side normal
+PASS: convex contact probe does not invent an AABB-corner wall
+PASS: Clip rejects NaN planes without changing its source
+PASS: Clip rejects infinite distances
+PASS: PMAP3 rotated-ramp fixture loads through public game API
+PASS: 1681 point-floor probes on an oblique convex plane are stable
+PASS: real player ascends a Y-rotated convex ramp continuously
+  convex descent: progress=-5.425003 y=0.246201 grounded=1 airborne=0 pos=(-4.6982,2.7125)
+PASS: real player descends a convex incline without a ghost AABB
+PASS: player landing matches the real convex footprint top
+PASS: jump returns to the same slanted convex surface
+PASS: convex ramp high side remains solid, not a climbable AABB
+PASS: UV budget fixture is structurally valid
+PASS: runtime rejects pathological UV tessellation instead of truncating the mesh
+PASS: UV mesh-budget rollback keeps previous convex ownership and player state
+SOLID TESTS: 119 passed, 0 failed
+===== feature-tests =====
+PASS: Ramp uphill +X: analytical mid-height and slope normal
+PASS: wedge has five real faces, collapsed sixth omitted
+PASS: picking hits the ramp plane, not the AABB lid
+PASS: empty space above low ramp end is not solid
+PASS: low ramp end has solid volume below its surface
+PASS: ramp runtime fixture loads
+PASS: Ramp uphill +X: real player walks UP the incline
+PASS: Ramp uphill +X: ascent is continuous, without airborne stair hops
+PASS: Ramp uphill +X: walks DOWN, stays grounded and does not climb a ghost AABB
+PASS: jump/fall lands on actual sloped footprint
+PASS: original jump works from and back onto a ramp
+PASS: high end remains a wall, not a step through the ramp
+PASS: raised ramp/ceiling fixture loads
+PASS: ramp underside blocks the player's head at the actual base
+PASS: Ramp uphill -X: analytical mid-height and slope normal
+PASS: wedge has five real faces, collapsed sixth omitted
+PASS: picking hits the ramp plane, not the AABB lid
+PASS: empty space above low ramp end is not solid
+PASS: low ramp end has solid volume below its surface
+PASS: ramp runtime fixture loads
+PASS: Ramp uphill -X: real player walks UP the incline
+PASS: Ramp uphill -X: ascent is continuous, without airborne stair hops
+PASS: Ramp uphill -X: walks DOWN, stays grounded and does not climb a ghost AABB
+PASS: jump/fall lands on actual sloped footprint
+PASS: original jump works from and back onto a ramp
+PASS: high end remains a wall, not a step through the ramp
+PASS: raised ramp/ceiling fixture loads
+PASS: ramp underside blocks the player's head at the actual base
+PASS: Ramp uphill +Z: analytical mid-height and slope normal
+PASS: wedge has five real faces, collapsed sixth omitted
+PASS: picking hits the ramp plane, not the AABB lid
+PASS: empty space above low ramp end is not solid
+PASS: low ramp end has solid volume below its surface
+PASS: ramp runtime fixture loads
+PASS: Ramp uphill +Z: real player walks UP the incline
+PASS: Ramp uphill +Z: ascent is continuous, without airborne stair hops
+PASS: Ramp uphill +Z: walks DOWN, stays grounded and does not climb a ghost AABB
+PASS: jump/fall lands on actual sloped footprint
+PASS: original jump works from and back onto a ramp
+PASS: high end remains a wall, not a step through the ramp
+PASS: raised ramp/ceiling fixture loads
+PASS: ramp underside blocks the player's head at the actual base
+PASS: Ramp uphill -Z: analytical mid-height and slope normal
+PASS: wedge has five real faces, collapsed sixth omitted
+PASS: picking hits the ramp plane, not the AABB lid
+PASS: empty space above low ramp end is not solid
+PASS: low ramp end has solid volume below its surface
+PASS: ramp runtime fixture loads
+PASS: Ramp uphill -Z: real player walks UP the incline
+PASS: Ramp uphill -Z: ascent is continuous, without airborne stair hops
+PASS: Ramp uphill -Z: walks DOWN, stays grounded and does not climb a ghost AABB
+PASS: jump/fall lands on actual sloped footprint
+PASS: original jump works from and back onto a ramp
+PASS: high end remains a wall, not a step through the ramp
+PASS: raised ramp/ceiling fixture loads
+PASS: ramp underside blocks the player's head at the actual base
+PASS: hollow source is a normal authored block
+PASS: Make Hollow replaces selected source with six independent walls
+PASS: six walls have exact shell volume, no overlapping corner solids
+PASS: hollow result passes shared engine validation
+PASS: hollow interior is actually empty in the game collision grid
+PASS: Make Hollow is exactly one Undo, restoring original stable ID
+PASS: Make Hollow Redo restores all six wall selections
+PASS: negative thickness creates walls outward
+PASS: outward hollow preserves original interior dimensions
+PASS: invalid wall thickness cannot partially replace the map
+PASS: Hollow refuses non-box shapes instead of faking a hollow AABB
+PASS: new blocks cannot reference an unregistered imported material
+PASS: new ramps cannot reference an unregistered imported material
+PASS: Create displacement makes a real separate 5x5 height grid
+PASS: vertex drag is snapshot-relative and can raise beyond old brush top
+PASS: Subdivide actually doubles and smooths the vertex grid
+PASS: Subdivide rounds a sculpted peak instead of just changing lighting
+PASS: Subdivide locks the outer boundary
+PASS: displacement has top grid, skirts and bottom, not a box lid
+PASS: 361 ray picks match collision triangle heights, including cell diagonals
+PASS: displacement fixture passes schema and runtime load
+PASS: real player lands on subdivided triangles, with full-footprint support
+PASS: world_floor and world_blocked use displacement shape, not bounding box
+PASS: player walks over the rounded displacement and across its floor seam
+PASS: second Subdivide reaches 17x17
+PASS: subdivision is bounded, not silently truncated
+PASS: same-resolution Smooth is available at maximum grid size
+PASS: Undo/Redo owns and restores displacement samples exactly
+PASS: displacement duplication deep-copies samples to a new brush ID
+PASS: deleting displacement removes its grid; undo restores both
+PASS: shape conversion removes old grid transactionally
+PASS: PMAP2 displacement roundtrip saves
+PASS: PMAP2 displacement samples are bit-exact after reload
+PASS: portable PTX writer prepares a console tile
+PASS: portable PTX reader reconstructs ARGB independently of CPU endianness
+PASS: PTX bytes have explicit LE dimensions and RGBA pixel order
+PASS: wrong image dimensions rejected before allocation
+PASS: truncated prepared texture rejected
+PASS: portable panorama write
+PASS: map, custom tile and panorama load together
+PASS: imported texture lands in its dedicated non-HUD atlas slot
+PASS: all 32 custom texture slots stay inside reserved atlas region
+PASS: panorama and its rotation reach the runtime
+PASS: panorama has a separate unlit sky render pass
+PASS: missing asset rejects load rather than quietly showing a wrong texture
+PASS: asset failure keeps previous mesh, texture, panorama and player
+PASS: metadata roundtrip preserves imported asset references and sky yaw
+PASS: PMAP2 texture/sky fields reload losslessly
+PASS: asset paths cannot escape the map folder or address a device/URL
+PASS: asset resolution uses MAP parent, not working directory
+PASS: last-good world with assets, boards and a pickup loads
+PASS: over-budget moving mesh is rejected AFTER schema validation
+PASS: failed mesh load restores the exact last-good vertex/index data
+PASS: failed mesh load preserves broken boards, pickup rearming and train offset
+PASS: failed mesh load preserves player, map identity, atlas and sky ownership
+PASS: embedded fallback clears custom assets explicitly
+PASS: future PMAP versions are rejected
+PASS: PMAP1 remains readable
+PASS: PMAP2 top displacement cannot omit its height grid
+PASS: missing displacement height rows are rejected
+PASS: duplicate displacement rows are rejected
+PASS: duplicate sky metadata rejected
+PASS: in-game catalogue enumerates .pmap, ignores folders and other extensions
+PASS: catalogue always labels the embedded campaign separately
+PASS: catalogue ordering is deterministic
+PASS: missing map directory leaves an explicit embedded entry
+PASS: map menu pauses simulation and movement
+PASS: map selector is rendered in shared Xbox HUD
+PASS: A emits exactly one selected-map load request
+PASS: failed selection keeps menu open and old map identity
+PASS: embedded campaign is an intentional empty-path request
+PASS: successful map switch closes menu and resets source label
+PASS: START opens selector during a run
+PASS: B resumes without changing map
+PASS: menu X preserves original checkpoint-respawn/item/death semantics
+PASS: full catalogue keeps the same first 31 filenames, plus embedded fallback
+PASS: catalogue cap does not depend on directory creation/enumeration order
+feature checks: 133 passed, 0 failed
+===== texture-tests =====
+PASS: BMP fixture created (line 58)
+PASS: single image -> opaque PTX (line 59)
+PASS: runtime reader accepts converter PTX (line 60)
+PASS: red/green channels and top-first rows preserved (line 61)
+PASS: source bytes unchanged (line 62)
+PASS: identical existing output reused (line 63)
+PASS: different existing output refused (line 65)
+PASS: refusal preserves target bytes (line 67)
+PASS: wrong output extension rejected (line 68)
+PASS: missing output parent is an error, no partial target (line 69)
+PASS: missing input reported (line 70)
+PASS: bad WIC file reported (line 71)
+PASS: both resizing modes decode (line 74)
+PASS: nearest and area previews are genuinely different (line 75)
+PASS: preview pixels match written PTX exactly (line 78)
+PASS: prepared PTX registers map-relative dependency (line 88)
+PASS: editor import copies PTX byte-for-byte, no re-encoding (line 89)
+PASS: PTX folder thumbnail decoded (line 90)
+PASS: unsupported thumbnail size rejected (line 91)
+PASS: truncated PTX rejected (line 93)
+PASS: editor also rejects truncated PTX (line 94)
+PASS: wrong PTX dimensions not resized silently (line 96)
+PASS: wrong PTX magic rejected (line 97)
+PASS: oversized PTX rejected (line 99)
+PASS: sky PTX fixture (line 103)
+PASS: world converter refuses sky PTX (line 104)
+PASS: world editor import refuses sky dimensions (line 105)
+PASS: prepared sky can be copied through sky importer (line 106)
+PASS: nested fixture directory (line 110)
+PASS: nested Unicode BMP fixture (line 113)
+PASS: nonrecursive folder queue (line 114)
+PASS: recursive queue adds nested Unicode file (line 117)
+PASS: duplicate source is not added twice (line 118)
+PASS: relative traversal rejected (line 119)
+PASS: supported mixed case extension and unsupported rejection (line 120)
+PASS: output root prepared (line 121)
+PASS: batch continues after per-file decode error (line 124)
+PASS: recursive relative subfolders preserved (line 125)
+PASS: repeat batch reuses all good outputs (line 127)
+PASS: automatic UTF-8 CSV report saved (line 129)
+PASS: second report uses unique filename (line 130)
+PASS: report has BOM, successes, error and Unicode (line 132)
+PASS: prior report not changed (line 133)
+PASS: formula-safe report generated (line 135)
+PASS: CSV escapes quotes and spreadsheet formulas (line 137)
+PASS: different basename collision is explicit, not replacement (line 140)
+PASS: free resets queue ownership (line 142)
+TEXTURES: 47 passed, 0 failed
+===== level-tests =====
+PASS: minimal map and optional empty route
+PASS: loaded IDs advance allocation
+PASS: version rejected
+PASS: failed load is transactional
+PASS: missing end rejected
+PASS: duplicate IDs rejected
+PASS: second spawn rejected
+PASS: missing spawn rejected
+PASS: unknown records rejected
+PASS: extra fields rejected
+PASS: trailing records rejected
+PASS: duplicate metadata rejected
+PASS: unterminated quote rejected
+PASS: invalid escape rejected
+PASS: NUL input rejected
+PASS: NaN rejected
+PASS: float overflow rejected
+PASS: ID overflow rejected
+PASS: negative IDs rejected
+PASS: out of world coordinates rejected
+PASS: invalid UTF-8 rejected
+PASS: UTF-8 BOM, CRLF and comment accepted
+PASS: escaped quoted UTF-8 text accepted
+PASS: CRLF and escapes roundtrip losslessly
+PASS: oversized lines rejected
+PASS: locale-independent decimal parser
+PASS: fraction syntax supported
+PASS: hex / infinity / comma rejected
+PASS: empty and malformed exponent rejected
+PASS: original map loads
+PASS: original map completely externalised
+PASS: full original geometry/entities/details bit-exact roundtrip
+PASS: deep clone preserves all fields
+PASS: zero subdivision rejected
+PASS: unknown material rejected
+PASS: degenerate brush rejected
+PASS: detail atlas bounds checked
+PASS: ID exhaustion fails without adding invalid objects
+PASS: huge tessellation rejected before meshing
+PASS: collision grid overflow rejected before allocation/fill
+PASS: new level has spawn and editable floor
+PASS: clean revision after save
+PASS: drag begins with undo snapshot
+PASS: drag updates derive from start, not previous event
+PASS: drag is exactly one dirty undo step
+PASS: undo restores saved revision
+PASS: redo restores transform
+PASS: cancel restores original geometry and revision
+PASS: no-op drag makes no history entry
+PASS: grid snaps both signs
+PASS: snap can be disabled
+PASS: scaling updates all three brush bounds
+PASS: duplicate has a stable unique ID
+PASS: duplicate can be deleted and restored
+PASS: unique spawn cannot be deleted or duplicated
+PASS: second spawn cannot be created
+PASS: room preset creates floor, ceiling, walls and actual doorway
+PASS: whole room is a single undoable operation
+PASS: corridor is genuinely open-ended
+PASS: undo/redo preserves immutable legacy detail buffer
+PASS: undo history is bounded
+PASS: new edit invalidates redo branch
+PASS: Ctrl-style multi-selection
+PASS: Ctrl toggles a selected object off
+PASS: checkpoint deletion remaps later waypoint legs
+PASS: checkpoint remap remains a valid map
+PASS: undo restores waypoint references
+PASS: checkpoint duplication preserves route references
+PASS: failed editor load preserves document and history
+PASS: orthographic projection centers origin
+PASS: top view north is screen up
+PASS: top ray points down Y
+PASS: orthographic screen-to-world plane
+PASS: ray intersects AABB
+PASS: parallel ray outside box misses
+PASS: perspective projection uses same -Z forward convention as game
+PASS: behind-camera points not pickable
+PASS: viewport picking returns stable object ID
+format/editor/view checks: 78 passed, 0 failed
+===== runtime-tests =====
+PASS: workshop loads through public game API
+PASS: external spawn is grounded
+PASS: external environment applies
+PASS: original jump physics works on authored geometry
+PASS: authored pickup uses original item system
+PASS: reset respects external spawn
+PASS: authored checkpoint advances
+PASS: generic authored exit completes the level
+PASS: generic finish does not invoke hardcoded train ride
+PASS: empty-route fixture saves
+PASS: map with no route and no goal loads
+PASS: custom kill plane replaces legacy -10 threshold
+PASS: spawn remains checkpoint zero even if written after checkpoint entity
+PASS: empty route is safe for physics, HUD and marker
+PASS: custom kill plane respawns at authored start
+PASS: missing map reports failure instead of success
+PASS: failed parse keeps previous live map and player
+PASS: over-mesh fixture passes structural validation
+PASS: engine rejects mesh overflow instead of clipping or overrunning
+PASS: budget failure rebuilds last good map
+PASS: rollback world is still renderable
+PASS: repeated external load
+PASS: repeated external load
+PASS: repeated external load
+PASS: repeated external load
+PASS: repeated external load
+PASS: repeated external load
+PASS: embedded fallback restores complete original map
+runtime checks: 28 passed, 0 failed
+===== gameplay embedded =====
+PASS: atlas painted (non-zero texels)
+PASS: spawn: grounded on hall floor
+  jump: 1.83 m
+PASS: jump clears 1.5 m
+PASS: all 7 checkpoints stand on solid ground
+  hall to Magnit: 3 of 3 waypoints, 0 jumps, checkpoint 1
+PASS: on foot: hall -> bridge -> Magnit, no jumps
+  Magnit to Krasnoe: 5 of 5 waypoints, 0 jumps, checkpoint 3
+PASS: on foot: Magnit -> stairs -> gallery -> arch -> Krasnoe, no jumps
+  Krasnoe to Svetofor: 10 of 10 waypoints, 0 jumps, checkpoint 5
+PASS: on foot: Krasnoe -> shop roof -> scaffold -> roof -> Svetofor, no jumps
+PASS: boarded gate stops a walker
+  cart: x=98.28 boards=1 particles=45
+PASS: cart at speed breaks the boards and gets through
+PASS: gate -> platform -> train: won
+  aboard: x=124.5 y=34.5 z=-116.4
+PASS: the train leaves with the player aboard
+PASS: START begins a new run
+PASS: marker points at a near waypoint from every checkpoint
+PASS: crowbar in open air gives no boost
+PASS: crowbar on the floor: hop, sparks and dust
+  crowbar wall at x=-11.00: vx=7.50 vy=6.00
+PASS: crowbar on a wall bounces away and up
+  extinguisher: y=2.81 pressure=76 particles=97
+PASS: extinguisher lifts >2 m in 0.75 s, with a visible jet
+PASS: the jet's cloud clears
+PASS: pickup fires once, Y swaps back while standing on it
+PASS: dormant observer does not catch (hunt disabled)
+PASS: fall below kill height respawns
+PASS: thick-fog events dormant: density stays normal
+  map: 1881 boxes, 51340 quads, 61 lamps, 5 growth steps; signs 5 up, 0 down; longest edge 6.0 m
+PASS: map is within its limits
+PASS: shop signs hang the right way up
+PASS: textures are not stretched along the route
+  worst frame: 21943 static quads in 171 ranges, 3284 vertices in a chunk
+PASS: frames fit their buffers
+PASS: train stays in the picture when standing beside it
+  hands reach from 0.033 to 0.296 m ahead
+PASS: hands stay within 0.3 m of the eye
+checks: 28 passed, 0 failed
+===== gameplay PMAP =====
+MAP OK: PANELKA - The climb: 1881 brushes, 100 entities, 7430 detail quads
+PASS: atlas painted (non-zero texels)
+PASS: spawn: grounded on hall floor
+  jump: 1.83 m
+PASS: jump clears 1.5 m
+PASS: all 7 checkpoints stand on solid ground
+  hall to Magnit: 3 of 3 waypoints, 0 jumps, checkpoint 1
+PASS: on foot: hall -> bridge -> Magnit, no jumps
+  Magnit to Krasnoe: 5 of 5 waypoints, 0 jumps, checkpoint 3
+PASS: on foot: Magnit -> stairs -> gallery -> arch -> Krasnoe, no jumps
+  Krasnoe to Svetofor: 10 of 10 waypoints, 0 jumps, checkpoint 5
+PASS: on foot: Krasnoe -> shop roof -> scaffold -> roof -> Svetofor, no jumps
+PASS: boarded gate stops a walker
+  cart: x=98.28 boards=1 particles=45
+PASS: cart at speed breaks the boards and gets through
+PASS: gate -> platform -> train: won
+  aboard: x=124.5 y=34.5 z=-116.4
+PASS: the train leaves with the player aboard
+PASS: START begins a new run
+PASS: marker points at a near waypoint from every checkpoint
+PASS: crowbar in open air gives no boost
+PASS: crowbar on the floor: hop, sparks and dust
+  crowbar wall at x=-11.00: vx=7.50 vy=6.00
+PASS: crowbar on a wall bounces away and up
+  extinguisher: y=2.81 pressure=76 particles=97
+PASS: extinguisher lifts >2 m in 0.75 s, with a visible jet
+PASS: the jet's cloud clears
+PASS: pickup fires once, Y swaps back while standing on it
+PASS: dormant observer does not catch (hunt disabled)
+PASS: fall below kill height respawns
+PASS: thick-fog events dormant: density stays normal
+  map: 1881 boxes, 57859 quads, 61 lamps, 5 growth steps; signs 5 up, 0 down; longest edge 6.0 m
+PASS: map is within its limits
+PASS: shop signs hang the right way up
+PASS: textures are not stretched along the route
+  worst frame: 24461 static quads in 177 ranges, 3236 vertices in a chunk
+PASS: frames fit their buffers
+PASS: train stays in the picture when standing beside it
+  hands reach from 0.033 to 0.296 m ahead
+PASS: hands stay within 0.3 m of the eye
+checks: 28 passed, 0 failed
+===== FINAL EDITOR DUST2 VALIDATION =====
+WINDOWS MAP OK: de_dust2 - CS 1.6 / primitive test; 913 brushes; 12 entities; 21797 engine quads

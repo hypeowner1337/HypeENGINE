@@ -1,0 +1,28 @@
+PASS: debug visible by default in title core
+PASS: no invented performance sample before backend submits
+PASS: null/NaN/nonpositive frame samples rejected
+PASS: invalid CPU metrics rejected
+PASS: slow frame interval is not physics-clamped to 50ms
+PASS: backend CPU metrics and counts retained exactly
+PASS: bad sample cannot replace last good one
+PASS: debug toggle also works with map menu paused
+PASS: debug toggle does not unpause simulation
+PASS: no edge means no repeated toggle
+PASS: second debug edge restores overlay
+PASS: debug only adds HUD, not world/decal/hand/FX geometry
+PASS: overlay is actual bounded HUD geometry
+PASS: debug glyphs use unquantized HUD sentinel
+PASS: overlay build preserves authored fog density
+PASS: RGB555 mirror remains in range
+PASS: RGB555 has exactly 32 levels/channel
+PASS: ordered pattern repeats every 4 pixels
+PASS: negative pixel coordinates use same periodic cell
+PASS: dither changes neighbouring midtone levels
+PASS: black/white endpoints preserved
+PASS: HUD/raw shade unchanged and not dithered
+PASS: opaque lit-world shade is RGB555 after lighting/fog
+PASS: flashlight remains before world quantization
+PASS: decal/smoke premultiplied alpha is preserved
+PASS: additive glow retains zero output alpha
+PASS: observer silhouette branch stays unchanged
+PRESENTATION: 27 passed, 0 failed

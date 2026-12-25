@@ -1,0 +1,13 @@
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /var/tmp/xbuild/panelka-editor-win
+[ 43%] Built target panelka_core
+[ 52%] Built target maptool
+[ 60%] Built target panelka-host
+[ 73%] Built target panelka_editor_model
+[ 82%] Built target runtime-tests
+[ 86%] Building C object CMakeFiles/PanelkaEditor.dir/editor/win32_main.c.obj
+[ 95%] Built target level-tests
+[100%] Linking C executable PanelkaEditor.exe
+[100%] Built target PanelkaEditor
+WINDOWS EDITOR: release/PanelkaEditor.exe (no Xbox rebuild involved)

@@ -1,0 +1,27 @@
+PASS: folder queues the entire 45-file batch
+PASS: selected texture has actual 64x64 preview metadata
+PASS: all native controls fit a 1110x720 window
+PASS: nearest mode is reflected in preview
+PASS: area mode is reflected in preview
+PASS: worker completes good files and reports one bad file
+PASS: native result cells updated
+PASS: per-file WIC error is visible in selectable detail
+PASS: GUI writes CSV for every queued input
+PASS: report button enabled after completed batch
+PASS: repeat batch reuses outputs instead of overwriting
+PASS: GUI creates separate second report
+PASS: Clear queue does not delete converted files
+PASS: recursive checkbox adds the nested file
+PASS: Add files uses the real multi-select file dialog
+PASS: multi-select dialog adds both files in one action
+PASS: queue mutation disabled while worker is running
+PASS: Cancel is responsive at a file boundary
+PASS: cancelled queue gets a complete per-file report
+PASS: no half-written PTX files after cancellation
+PASS: input images remain unchanged
+PASS: Close during conversion safely joins worker and exits
+{
+  "kind": "real EXE GUI under Wine/Xvfb, not native Windows acceptance",
+  "passed": 22,
+  "failed": 0
+}

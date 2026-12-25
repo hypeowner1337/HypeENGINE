@@ -1,0 +1,51 @@
+PASS: Scene selection populates Inspector
+PASS: saved map exists: gui-authored.pmap
+PASS: real pointer Rotate writes convex vertices
+PASS: saved map exists: gui-authored.pmap
+PASS: pointer Rotate is one Undo
+PASS: saved map exists: gui-authored.pmap
+PASS: pointer Rotate Redo restores geometry
+PASS: saved map exists: gui-authored.pmap
+PASS: 2D pointer Clip creates two real closed solids
+PASS: saved map exists: gui-authored.pmap
+PASS: whole Clip is one Undo
+PASS: saved map exists: gui-authored.pmap
+PASS: pointer edge edit writes custom convex bounds
+PASS: saved map exists: gui-authored.pmap
+PASS: invalid interior edge drag is rejected atomically
+PASS: Face Edit shows the UV Inspector
+PASS: saved map exists: gui-authored.pmap
+PASS: Face UV values persist from the real Inspector
+PASS: thumbnail browser contains map materials
+PASS: Asset Browser search filters thumbnails
+PASS: saved map exists: gui-authored.pmap
+PASS: browser applies material to one face only
+PASS: saved map exists: gui-authored.pmap
+PASS: Fit calculates persisted face scale
+PASS: saved map exists: gui-authored.pmap
+PASS: Align to World resets explicit mapping
+PASS: Cylinder has a visible parameter dialog
+PASS: saved map exists: gui-authored.pmap
+PASS: Cylinder GUI creates 12 real sides and two caps
+PASS: saved map exists: gui-authored.pmap
+PASS: Bevel GUI creates all-edge rounded solid
+PASS: saved map exists: gui-authored.pmap
+PASS: Bevel is one Undo in the GUI
+PASS: saved map exists: gui-authored.pmap
+PASS: Scene eye is saved separately from runtime hidden
+PASS: locked object cannot be selected for editing
+PASS: saved map exists: gui-authored.pmap
+PASS: Scene lock uses editor flag, not game collision
+PASS: VisGroups hides brush rows but leaves entities
+PASS: saved map exists: gui-authored.pmap
+PASS: VisGroups does not export game-hidden flags
+PASS: saved map exists: gui-authored.pmap
+PASS: radius brush modifies an existing heightfield
+PASS: visible-radius brush moves multiple vertices
+PASS: saved map exists: gui-authored.pmap
+PASS: whole radius drag is one Undo
+PASS: saved map exists: gui-authored.pmap
+PASS: original Subdivide is still accessible
+PASS: shared F5 validates the complete GUI-authored result
+PASS: GUI-authored PMAP3 loads in host runtime
+PHASE 1 COMPLETE

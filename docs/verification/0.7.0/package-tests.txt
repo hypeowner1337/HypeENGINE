@@ -1,0 +1,12 @@
+test_baseline_cannot_be_the_output_even_with_overwrite (__main__.UpdatePackageTests.test_baseline_cannot_be_the_output_even_with_overwrite) ... ok
+test_changed_only_root_payload_and_complete_manifest (__main__.UpdatePackageTests.test_changed_only_root_payload_and_complete_manifest) ... ok
+test_existing_output_refused_without_explicit_overwrite (__main__.UpdatePackageTests.test_existing_output_refused_without_explicit_overwrite) ... ok
+test_foreign_partial_is_never_deleted (__main__.UpdatePackageTests.test_foreign_partial_is_never_deleted) ... ok
+test_maps_assets_settings_keys_and_caches_excluded (__main__.UpdatePackageTests.test_maps_assets_settings_keys_and_caches_excluded) ... ok
+test_missing_ready_binary_stops_without_package (__main__.UpdatePackageTests.test_missing_ready_binary_stops_without_package) ... ok
+test_only_explicit_new_lighting_example_is_packaged (__main__.UpdatePackageTests.test_only_explicit_new_lighting_example_is_packaged) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.024s
+
+OK

@@ -1,0 +1,8 @@
+PANELKA_MAP 2
+name "GUI feature QA"
+objective "TEST"
+environment 0.008 -10 0
+brush 2 "Starter floor" -10 -0.25 -10 10 0 10 0 1 0 0 1 0 32 32 32 32 32 32 1 1 1 0
+brush 3 "Editable test box" -4 0 -4 4 4 4 0 1 0 0 1 0 4 4 4 4 4 4 1 1 1 0
+spawn 1 "Player" 0 0 8 0
+end

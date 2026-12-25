@@ -1,0 +1,21 @@
+PASS: Ctrl+I accepts a prepared 64x64 PTX
+PASS: imported dependency is byte-identical to prepared library
+PASS: PTX import is one Undo without deleting dependency
+PASS: Redo restores same prepared asset binding
+PASS: Asset Browser folder enumerates prepared PTX library
+PASS: prepared PTX thumbnails support search
+PASS: browser imports second prepared material
+PASS: browser copies PTX without reconversion
+PASS: prepared material applied to selected brush
+PASS: ordinary PNG import still works alongside PTX
+PASS: PNG path uses same deterministic area conversion
+PASS: F5 validates map and all prepared assets
+PASS: F6 writes installed map
+PASS: F6 carries all exact PTX dependencies
+PASS: prepared library source remains untouched
+PASS: authoring map remains available after deployment
+{
+  "kind": "real editor EXE under Wine/Xvfb, not native Windows acceptance",
+  "passed": 16,
+  "failed": 0
+}

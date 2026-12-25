@@ -1,0 +1,168 @@
+{
+  "kind": "real Windows EXE under Wine/Xvfb; NOT native Windows or Xbox acceptance",
+  "editor_sha256": "057350f04c671cfc32241ea14943ef24ea39746934a8904b6a42126586396232",
+  "checks": [
+    {
+      "name": "Linux-authored inline bake loads in the real Windows editor",
+      "pass": true
+    },
+    {
+      "name": "all Sun/Ambient fields and buttons fit a 1120x720 window",
+      "pass": true
+    },
+    {
+      "name": "Apply without edits preserves exact direction/colour and current bake",
+      "pass": true
+    },
+    {
+      "name": "Sun anchor movement does not invalidate directional lighting",
+      "pass": true
+    },
+    {
+      "name": "Sun anchor edit is one Undo",
+      "pass": true
+    },
+    {
+      "name": "Sun RGB/intensity and Ambient edits are saved",
+      "pass": true
+    },
+    {
+      "name": "light edits mark stale and keep the old inline payload for Undo",
+      "pass": true
+    },
+    {
+      "name": "Undo restores the current bake without rebaking",
+      "pass": true
+    },
+    {
+      "name": "Redo restores stale state",
+      "pass": true
+    },
+    {
+      "name": "Windows worker publishes a fresh current static lightmap",
+      "pass": true
+    },
+    {
+      "name": "a successful bake is one Undo with its old stale payload intact",
+      "pass": true
+    },
+    {
+      "name": "Redo republishes the same immutable bake without recomputation",
+      "pass": true
+    },
+    {
+      "name": "baked preview changes actual scene pixels, not just a status label",
+      "pass": true
+    },
+    {
+      "name": "Point At map click sets a normalized Sun travel vector",
+      "pass": true
+    },
+    {
+      "name": "Point At is one Undo and restores baked state",
+      "pass": true
+    },
+    {
+      "name": "Escape cancels Point At without a light edit",
+      "pass": true
+    },
+    {
+      "name": "Add/select Sun never creates a second directional entity",
+      "pass": true
+    },
+    {
+      "name": "F5 validates the shared engine and reports current lighting",
+      "pass": true
+    },
+    {
+      "name": "Save As keeps all baked pixels inside the new PMAP",
+      "pass": true
+    },
+    {
+      "name": "F6 installs exactly the current bake with no extra lightmap dependency",
+      "pass": true
+    },
+    {
+      "name": "editor exits normally with no active bake",
+      "pass": true
+    },
+    {
+      "name": "reopened installed PMAP retains edited Sun and its current baked atlas",
+      "pass": true
+    },
+    {
+      "name": "geometry nudge marks old lighting stale without deleting its pixels",
+      "pass": true
+    },
+    {
+      "name": "geometry Undo restores current lighting in a reopened document",
+      "pass": true
+    },
+    {
+      "name": "editor exits normally with no active bake",
+      "pass": true
+    },
+    {
+      "name": "F5 explicitly rejects input-current but mesh-mismatched bake even with preview off",
+      "pass": true
+    },
+    {
+      "name": "F6 warns before deploying an old atlas with mismatched mesh",
+      "pass": true
+    },
+    {
+      "name": "rebaking repairs the topology identity and restores current state",
+      "pass": true
+    },
+    {
+      "name": "editor exits normally with no active bake",
+      "pass": true
+    },
+    {
+      "name": "bake 1: progress stays responsive and document is locked",
+      "pass": true
+    },
+    {
+      "name": "bake 1: Cancel/close joins worker and preserves old bake/entities",
+      "pass": true
+    },
+    {
+      "name": "bake 2: progress stays responsive and document is locked",
+      "pass": true
+    },
+    {
+      "name": "bake 2: Cancel/close joins worker and preserves old bake/entities",
+      "pass": true
+    },
+    {
+      "name": "bake 3: progress stays responsive and document is locked",
+      "pass": true
+    },
+    {
+      "name": "bake 3: Cancel/close joins worker and preserves old bake/entities",
+      "pass": true
+    },
+    {
+      "name": "editor exits normally with no active bake",
+      "pass": true
+    },
+    {
+      "name": "adding first Sun upgrades only this newly saved fixture to PMAP4",
+      "pass": true
+    },
+    {
+      "name": "first bake in an originally PMAP3 scene is current after save",
+      "pass": true
+    },
+    {
+      "name": "editor exits normally with no active bake",
+      "pass": true
+    },
+    {
+      "name": "original independent example remains byte-identical",
+      "pass": true
+    }
+  ],
+  "passed": 40,
+  "failed": 0
+}

@@ -1,0 +1,18 @@
+Internal ctest changing into directory: /var/tmp/xbuild/hostbuild
+Test project /var/tmp/xbuild/hostbuild
+    Start 1: engine-features
+1/6 Test #1: engine-features ..................   Passed    0.68 sec
+    Start 2: format-and-editor
+2/6 Test #2: format-and-editor ................   Passed    0.15 sec
+    Start 3: external-runtime
+3/6 Test #3: external-runtime .................   Passed    0.40 sec
+    Start 4: feature-yard-runtime
+4/6 Test #4: feature-yard-runtime .............   Passed    0.04 sec
+    Start 5: original-gameplay
+5/6 Test #5: original-gameplay ................   Passed    0.39 sec
+    Start 6: external-climb-gameplay
+6/6 Test #6: external-climb-gameplay ..........   Passed    0.36 sec
+
+100% tests passed, 0 tests failed out of 6
+
+Total Test time (real) =   2.02 sec

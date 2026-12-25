@@ -1,0 +1,44 @@
+PANELKA 0.4.0: current embedded original vs current external PMAP1 original.
+This is not a comparison against an old executable or a hardware capture.
+Mask: x in [640,1230), y in [124,165); intentional current-source HUD badge only.
+
+01-hall.ppm: PASS; 489 differing pixels inside badge; 0 outside
+02-hall-flash.ppm: PASS; 489 differing pixels inside badge; 0 outside
+03-hall-stairs.ppm: PASS; 489 differing pixels inside badge; 0 outside
+04-magnit-bridge.ppm: PASS; 489 differing pixels inside badge; 0 outside
+05-magnit-terrace.ppm: PASS; 489 differing pixels inside badge; 0 outside
+06-krasnoe-arch.ppm: PASS; 489 differing pixels inside badge; 0 outside
+07-krasnoe-yard.ppm: PASS; 489 differing pixels inside badge; 0 outside
+08-scaffold.ppm: PASS; 489 differing pixels inside badge; 0 outside
+09-east-roof.ppm: PASS; 489 differing pixels inside badge; 0 outside
+10-svetofor.ppm: PASS; 489 differing pixels inside badge; 0 outside
+11-platform-train.ppm: PASS; 489 differing pixels inside badge; 0 outside
+12-jet.ppm: PASS; 489 differing pixels inside badge; 0 outside
+
+Pixel-identical outside source badge: 12 / 12.
+
+SHA256 of original PPM files (temporary QA renders, reproducible with host shots):
+7e00a4f743c8eba0ae3a37dcadbcf70aede9b0de628a735aef95faf7e9b00e6f  original-embedded/01-hall.ppm
+b0d3de0b6046ef4ffcf200f8fe4c6173a60f492bfb7bd1f294a93b9f1e8026e0  original-embedded/02-hall-flash.ppm
+a27e745d5c7f467abd45c7eb2e7db89e3e008fea14cfda5cbdced67b7d4154e4  original-embedded/03-hall-stairs.ppm
+9ce6355c07e6e5da4e04263f13fb1c80dfc0b3e1499c960f94270b99cceb0d20  original-embedded/04-magnit-bridge.ppm
+24e863d025b6f13ecf39b598f2c7251759001df7d37a58d5771be3ffce11d418  original-embedded/05-magnit-terrace.ppm
+247c984bd6bb6304756ec26b61199409189b8ecfe5269713f2ca1008081a184e  original-embedded/06-krasnoe-arch.ppm
+1d9fc6cd069462bd05bcd1106e867f2f75328b69e596b75bb91b590d710f1789  original-embedded/07-krasnoe-yard.ppm
+93e40d76f97c84bf09913a2f6a09f3eb09bfad55817c4ae95aee622c95052805  original-embedded/08-scaffold.ppm
+6845765b01ed0ec716b2cd7f3ebe10b1100a618fcd230b21a6b09ea8118696a7  original-embedded/09-east-roof.ppm
+0a67bd45de8ee18b5ec945336fed212722b033f132110eec4595c1ed0775cdde  original-embedded/10-svetofor.ppm
+67394c153ae515470ca8fdb2061481768c23dfa031b3f3343b8a4c90505726c8  original-embedded/11-platform-train.ppm
+b3779e96a9996897880510305f085b48b63cd7252e57f9026c873157f2962949  original-embedded/12-jet.ppm
+7ea4e164cb475965fe2c59025666d124351c87cf0eab2533dc8c1415d93c27ab  original-external/01-hall.ppm
+0c38251944bca2d44a444d029b4d2a5eeeb6c78e0b2d069bb20955b232f66ddd  original-external/02-hall-flash.ppm
+1b5ea979de6a0eef9a6a16092df6db5c8f2170e6fe9527d9710a9cf9f2cbe8f4  original-external/03-hall-stairs.ppm
+03f20150bbd0568107dbfe24d565631524f9ba936558da46c250ecc88873ef46  original-external/04-magnit-bridge.ppm
+93dbc7cb78af41f4f9ddffcbcf350f661a1838ae39c7095bbc9cea1f05bd2793  original-external/05-magnit-terrace.ppm
+35faef8c6ac5540305d447701739ff253779e89ebe62836e1a1957d62fdf40f5  original-external/06-krasnoe-arch.ppm
+439ca990d7f47dfc6c1a1e18c1cc659b610faf6a44d9d509a6626c4379b0cfea  original-external/07-krasnoe-yard.ppm
+97816e7cc52049572516aa3b62a9a1629e2eff7bfd8388aaa983dbca381396e8  original-external/08-scaffold.ppm
+b0e1bfdffa155d6947e02df46433abeaf6c59604d68457027a1309cfbd289072  original-external/09-east-roof.ppm
+756dd69bfbd7b072aab881d7879c103dc66277be531863eea3e76a017f02021b  original-external/10-svetofor.ppm
+06e01417aa868a747347d84b6fb880d5acbdbdf54c21df20c88ad722e508bb1a  original-external/11-platform-train.ppm
+c9d035b86e201b0c7f146c933564b6c9648d6c34e6099dfa0aa452847c24c3ec  original-external/12-jet.ppm

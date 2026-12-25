@@ -1,0 +1,14 @@
+[
+  "Corrupt image shows WIC error and leaves document and assets unchanged",
+  "Subdivide at 17x17 refuses overflow without modifying the document",
+  "GUI Smooth rounds current grid without changing its resolution",
+  "Undo after Smooth restores exact saved sample data",
+  "Remove sky is saved without deleting the imported file",
+  "Undo restores panorama metadata and rotation exactly",
+  "Save As refuses conflicting dependency without overwriting it or creating a map",
+  "Failed Save As keeps original authoring path and data",
+  "Open with missing dependencies is transactional and retains current scene",
+  "Malformed/unsupported map Open does not replace the document or saved bytes",
+  "F5 validates restored geometry AND referenced assets",
+  "Reopening the F6-installed map resolves all of its copied dependencies"
+]

@@ -1,0 +1,22 @@
+[  2%] Building C object CMakeFiles/panelka_core.dir/src/poly.c.obj
+[  5%] Building C object CMakeFiles/panelka_core.dir/src/texture_mapping.c.obj
+[  8%] Linking C static library libpanelka_core.a
+[ 41%] Built target panelka_core
+[ 44%] Linking C executable maptool.exe
+[ 47%] Linking C executable panelka-host.exe
+[ 50%] Built target maptool
+[ 52%] Built target panelka-host
+[ 66%] Built target panelka_editor_model
+[ 69%] Linking C executable runtime-tests.exe
+[ 72%] Building C object CMakeFiles/PanelkaEditor.dir/editor/win32_main.c.obj
+[ 75%] Built target runtime-tests
+[ 77%] Linking C executable level-tests.exe
+[ 80%] Built target level-tests
+[ 83%] Building C object CMakeFiles/solid-tests.dir/tests/solid_tests.c.obj
+[ 86%] Linking C executable solid-tests.exe
+[ 86%] Built target solid-tests
+[ 88%] Linking C executable feature-tests.exe
+[ 91%] Built target feature-tests
+[ 94%] Building C object CMakeFiles/PanelkaEditor.dir/editor/asset_browser.c.obj
+[ 97%] Linking C executable PanelkaEditor.exe
+[100%] Built target PanelkaEditor

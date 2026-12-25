@@ -1,0 +1,47 @@
+-- Configuring done (0.0s)
+-- Generating done (0.1s)
+-- Build files have been written to: /var/tmp/xbuild/panelka-051-asan
+[  2%] Building C object CMakeFiles/panelka_core.dir/src/world.c.o
+[  5%] Linking C static library libpanelka_core.a
+[ 44%] Built target panelka_core
+[ 47%] Linking C executable panelka-host
+[ 50%] Linking C executable maptool
+[ 52%] Built target panelka-host
+[ 55%] Built target maptool
+[ 70%] Built target panelka_editor_model
+[ 73%] Linking C executable runtime-tests
+[ 76%] Building C object CMakeFiles/hotfix-tests.dir/tests/hotfix_tests.c.o
+[ 79%] Built target runtime-tests
+[ 82%] Linking C executable level-tests
+[ 85%] Built target level-tests
+[ 88%] Linking C executable solid-tests
+[ 91%] Linking C executable hotfix-tests
+[ 91%] Built target hotfix-tests
+[ 94%] Built target solid-tests
+[ 97%] Linking C executable feature-tests
+[100%] Built target feature-tests
+Internal ctest changing into directory: /var/tmp/xbuild/panelka-051-asan
+Test project /var/tmp/xbuild/panelka-051-asan
+    Start 1: authored-seams-and-floor-collision
+1/9 Test #1: authored-seams-and-floor-collision ...   Passed    0.13 sec
+    Start 2: convex-uv-editor
+2/9 Test #2: convex-uv-editor .....................   Passed    0.84 sec
+    Start 3: engine-features
+3/9 Test #3: engine-features ......................   Passed    1.60 sec
+    Start 4: format-and-editor
+4/9 Test #4: format-and-editor ....................   Passed    0.25 sec
+    Start 5: external-runtime
+5/9 Test #5: external-runtime .....................   Passed    0.90 sec
+    Start 6: feature-yard-runtime
+6/9 Test #6: feature-yard-runtime .................   Passed    0.09 sec
+    Start 7: tool-yard-runtime
+7/9 Test #7: tool-yard-runtime ....................   Passed    0.25 sec
+    Start 8: original-gameplay
+8/9 Test #8: original-gameplay ....................   Passed    1.14 sec
+    Start 9: external-climb-gameplay
+9/9 Test #9: external-climb-gameplay ..............   Passed    1.22 sec
+
+100% tests passed, 0 tests failed out of 9
+
+Total Test time (real) =   6.43 sec
+HOST BUILD OK: /var/tmp/xbuild/panelka-051-asan/panelka-host

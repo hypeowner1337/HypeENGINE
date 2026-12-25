@@ -1,0 +1,35 @@
+PASS: CLI help exits without opening the GUI
+PASS: unknown CLI switch returns usage error
+PASS: missing folder is an explicit setup error
+PASS: batch returns partial-failure code, not abort
+PASS: automatic CSV report exists
+PASS: all 46 supported top-level files reported
+PASS: 44 successful files despite one corruption and one conflict
+PASS: prepared library can exceed 32 map materials
+PASS: unrelated existing output never overwritten
+PASS: bad image leaves no PTX target
+PASS: nonrecursive scan does not include nested folder
+PASS: CSV contains per-file useful errors
+PASS: all prepared PTX files have exact size/header
+PASS: PTX channels are always opaque
+PASS: transparent source RGB is not discarded or premultiplied
+PASS: source files preserved byte-for-byte
+PASS: repeat batch still reports partial failure
+PASS: repeat batch creates a new report without replacing prior one
+PASS: all 44 identical outputs are reused
+PASS: recursive batch keeps partial errors visible
+PASS: recursive relative Unicode output created
+PASS: recursive queue reports all 47 inputs
+PASS: single CLI conversion supports area mode
+PASS: single CLI conversion supports nearest mode
+PASS: area and nearest outputs differ for subpixel checker
+PASS: area mode integrates source pixels, not WIC nearest fallback
+PASS: single identical target reused successfully
+PASS: single different target refused
+PASS: sources still unchanged after recursive/rerun modes
+{
+  "passed": 29,
+  "failed": 0,
+  "work": "/var/tmp/panelka-060-qa/cli-last-binary",
+  "kind": "Windows EXE under Wine"
+}

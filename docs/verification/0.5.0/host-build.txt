@@ -1,0 +1,44 @@
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /var/tmp/xbuild/hostbuild
+[  6%] Building C object CMakeFiles/panelka_core.dir/src/texture_mapping.c.o
+[  6%] Building C object CMakeFiles/panelka_core.dir/src/poly.c.o
+[  9%] Linking C static library libpanelka_core.a
+[ 46%] Built target panelka_core
+[ 50%] Linking C executable panelka-host
+[ 53%] Linking C executable maptool
+[ 56%] Built target maptool
+[ 59%] Built target panelka-host
+[ 75%] Built target panelka_editor_model
+[ 78%] Linking C executable level-tests
+[ 81%] Linking C executable runtime-tests
+[ 84%] Built target level-tests
+[ 87%] Building C object CMakeFiles/solid-tests.dir/tests/solid_tests.c.o
+[ 90%] Built target runtime-tests
+[ 93%] Linking C executable feature-tests
+[ 96%] Built target feature-tests
+[100%] Linking C executable solid-tests
+[100%] Built target solid-tests
+Internal ctest changing into directory: /var/tmp/xbuild/hostbuild
+Test project /var/tmp/xbuild/hostbuild
+    Start 1: convex-uv-editor
+1/8 Test #1: convex-uv-editor .................   Passed    0.32 sec
+    Start 2: engine-features
+2/8 Test #2: engine-features ..................   Passed    0.73 sec
+    Start 3: format-and-editor
+3/8 Test #3: format-and-editor ................   Passed    0.13 sec
+    Start 4: external-runtime
+4/8 Test #4: external-runtime .................   Passed    0.44 sec
+    Start 5: feature-yard-runtime
+5/8 Test #5: feature-yard-runtime .............   Passed    0.03 sec
+    Start 6: tool-yard-runtime
+6/8 Test #6: tool-yard-runtime ................   Passed    0.05 sec
+    Start 7: original-gameplay
+7/8 Test #7: original-gameplay ................   Passed    0.37 sec
+    Start 8: external-climb-gameplay
+8/8 Test #8: external-climb-gameplay ..........   Passed    0.38 sec
+
+100% tests passed, 0 tests failed out of 8
+
+Total Test time (real) =   2.48 sec
+HOST BUILD OK: /var/tmp/xbuild/hostbuild/panelka-host

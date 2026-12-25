@@ -1,0 +1,22 @@
+test_bad_host_runtime_does_not_reinstall_sdk (__main__.ToolchainTests.test_bad_host_runtime_does_not_reinstall_sdk) ... ok
+test_checksum_failure_does_not_extract (__main__.ToolchainTests.test_checksum_failure_does_not_extract) ... ok
+test_digest (__main__.ToolchainTests.test_digest) ... ok
+test_missing_archive_does_not_create_cache (__main__.ToolchainTests.test_missing_archive_does_not_create_cache) ... ok
+test_parent_traversal_rejected (__main__.ToolchainTests.test_parent_traversal_rejected) ... ok
+test_partial_sdk_is_preserved (__main__.ToolchainTests.test_partial_sdk_is_preserved) ... ok
+test_readonly_check_never_restores (__main__.ToolchainTests.test_readonly_check_never_restores) ... ok
+test_ready_sdk_skips_archive (__main__.ToolchainTests.test_ready_sdk_skips_archive) ... ok
+test_restore_existing_files_not_compile (__main__.ToolchainTests.test_restore_existing_files_not_compile) ... ok
+test_symlink_escape_rejected (__main__.ToolchainTests.test_symlink_escape_rejected) ... ok
+test_unknown_archive_root_rejected (__main__.ToolchainTests.test_unknown_archive_root_rejected) ... ok
+test_build_with_spaces_and_cyrillic_path (__main__.WindowsLauncherTests.test_build_with_spaces_and_cyrillic_path) ... ok
+test_check_does_not_run_setup (__main__.WindowsLauncherTests.test_check_does_not_run_setup) ... ok
+test_linux_error_propagates (__main__.WindowsLauncherTests.test_linux_error_propagates) ... ok
+test_missing_wsl_build_does_not_install_silently (__main__.WindowsLauncherTests.test_missing_wsl_build_does_not_install_silently) ... ok
+test_missing_wsl_setup_offers_installer_then_stops (__main__.WindowsLauncherTests.test_missing_wsl_setup_offers_installer_then_stops) ... ok
+test_setup_uses_root_only_for_host_packages (__main__.WindowsLauncherTests.test_setup_uses_root_only_for_host_packages) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 7.203s
+
+OK

@@ -1,0 +1,23 @@
+# Platform build products (release/ intentionally contains the portable editor)
+/pc-build/
+/cmake-build-*/
+/CMakeFiles/
+/CMakeCache.txt
+/Testing/
+*.o
+*.obj
+*.a
+*.pdb
+*.pmap.tmp
+*.pmap.bak
+panelka.log
+__pycache__/
+
+# Personal WSL configuration and the owner-supplied binary toolchain payload
+/logs/
+/toolchain/*.tar.zst
+/toolchain/*.part
+/toolchain/*.local.txt
+
+# Lightweight source exports for the next conversation
+/exports/

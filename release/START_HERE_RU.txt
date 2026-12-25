@@ -1,0 +1,64 @@
+PANELKA 0.7.0 — Xbox360 и Windows authoring tools
+========================================
+
+UPDATE0.7.0 поверх проекта0.5.0/0.5.1/0.6.0: распаковать в КОРЕНЬ, levels/ не трогать.
+Hotfix0.5.1 включён. Инструкция в родительском корне: UPDATE-0.7.0-RU.txt.
+Закрыть оба PC tools/title перед заменой binaries; полностью перезапустить XEX.
+
+SUN / AMBIENT / STATIC LIGHTMAPS
+В проекте открыть ../examples/lighting_lab.pmap, сразу Save As своей копии.
+Lighting -> Add / select Sun -> Sun/Ambient справа -> «Направить / Point At…»
+-> клик карты -> Bake static lighting… (progress/Cancel). Тени видны в Editor.
+Ctrl+S сохраняет bake внутри PMAP4, F6 ставит карту рядом с XEX. Без отдельного
+lightmap-file. Geometry/light edits -> STALE / REBAKE REQUIRED, есть Undo.
+Sun position только arrow handle. Ambient/AO, не multi-bounce GI. Новый пример
+не staged в levels автоматически; authored карты не менялись. docs/LIGHTING.md.
+Gameplay/cart/playtest отложены, F5/F6 не запускают игру.
+
+Отдельный PanelkaTexture.exe (или START_TEXTURE_TOOL.cmd из родителя):
+Input/Queue folder либо Add files -> preview -> Output -> Convert queue.
+Area/Nearest, worker/Cancel, CSV errors. Output opaque64² PTX1. Source и другой
+existing output не заменяются. В editor Ctrl+I/Asset Browser готовый PTX
+копируется без reconversion;32 map slots неизменны. docs/TEXTURE_TOOL.md.
+
+XEX debug defaultON, L3+R3 toggle, Back quit. FPS/frame/CPU/draws/triangles/world
+quads — backend предыдущего submitted frame, CPU scopes не GPU time.
+World RGB555/ordered4x4 fixed; HUD/raw/FX untouched. Нет graphics menu/fog tuning.
+
+Первоначальная установка Xbox / Xenia: panelka.xex и ВСЯ папка levels рядом.
+Sun/bake используют PMAP4; старый XEX0.5/0.6 его не читает.
+Карты без новых lighting settings сохраняются в3, старые maps не требуют Save.
+Обновите ОБА executable один раз, полностью перезапустите title/эмулятор.
+Потом поддерживаемые правки карты/ассетов — без rebuild игры.
+
+Выбор карт при запуске или START в игре:
+  вверх/вниз выбор, A загрузить, B продолжить, Y обновить каталог,
+  X в меню к checkpoint / после победы заново.
+Имя/источник видны в HUD, путь выбранного файла — в меню.
+
+levels/:
+  start.pmap        — исходная кампания без изменений
+  workshop.pmap     — прежний небольшой пример
+  feature_yard.pmap — пандусы/Hollow/округлённый холм/текстуры/небо
+  tool_yard.pmap    — Rotate/Clip/Vertex/Cylinder/Bevel/FaceUV/Sculpt workshop
+  assets/           — относительные зависимости карт
+Свои .pmap переносить с assets/. Workshop НЕ надо переименовывать в start.pmap.
+
+Windows: PanelkaEditor.exe, или START_EDITOR.cmd из родительской папки.
+Ctrl+O -> levels/tool_yard.pmap, затем Ctrl+Shift+S — собственная копия.
+R Rotate; Shift+R Ramp; Shift+X Clip; Shift+V Vertex; Shift+A Face/UV.
+Geometry: Cylinder, Bevel (все рёбра box), Ctrl+H Hollow.
+Sculpt: Radius Brush с radius/strength/режимами Raise/Smooth/Flatten.
+H — прежний Point Edit, Shift шире; V Subdivide5x5->9x9->17x17.
+Это только Y-heightfield, НЕ стены/навесы.
+Materials -> Asset Browser: thumbnails/search, Folder images/PTX -> Open -> Import/Apply.
+Ctrl+I texture; Ctrl+Shift+I панорама2:1; F6 установить карту+assets.
+Scene Eye/Lock/VisGroups — только редактор. C Cutaway defaultOFF, WorkY+3.2m.
+W/E/B Move/Scale/Block, Ctrl+Z/Y Undo/Redo, Ctrl+S Save, F5 validation.
+F5/F6 не запускают игру/эмулятор. SDK/WSL для PC tools/готового XEX не нужны.
+
+Сохраните старую рабочую игру/карты перед обновлением. Не распаковывайте с заменой
+поверх единственной авторской версии. Build не перезаписывает existing levels/.
+Руководства в родительской папке: START_HERE_RU.txt, docs/EDITOR.md, docs/STATUS.md.
+XEX build/check PASS; реальный Xbox/native Windows10 smoke здесь не выполнен.
+Все screenshots — host renderer/Wine GUI, не Xbox captures.

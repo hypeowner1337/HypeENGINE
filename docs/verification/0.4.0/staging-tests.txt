@@ -1,0 +1,9 @@
+test_authored_maps_assets_and_second_run_are_unchanged (__main__.StagingTests.test_authored_maps_assets_and_second_run_are_unchanged) ... ok
+test_missing_source_fails_without_creating_destination (__main__.StagingTests.test_missing_source_fails_without_creating_destination) ... ok
+test_new_demo_and_nested_dependencies_are_installed (__main__.StagingTests.test_new_demo_and_nested_dependencies_are_installed) ... ok
+test_scratch_and_source_links_are_not_copied (__main__.StagingTests.test_scratch_and_source_links_are_not_copied) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.063s
+
+OK

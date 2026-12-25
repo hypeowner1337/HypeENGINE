@@ -1,0 +1,18 @@
+{
+  "release/PanelkaEditor.exe": {
+    "bytes": 1160028,
+    "sha256": "057350f04c671cfc32241ea14943ef24ea39746934a8904b6a42126586396232"
+  },
+  "release/PanelkaTexture.exe": {
+    "bytes": 925391,
+    "sha256": "35702d9de1691323c38478df92e056522757936d1dcc284225cec7ca0c5cd3fc"
+  },
+  "release/panelka.xex": {
+    "bytes": 831488,
+    "sha256": "9fe5113fcce712ab7daeec5d9b1925ede4e6599594d6de0cde9c0b0b5858bc47"
+  },
+  "examples/lighting_lab.pmap": {
+    "bytes": 85320,
+    "sha256": "cbefb4462061479987f6d2278bcdd6e7986f78419a5819782313b50eb1658261"
+  }
+}

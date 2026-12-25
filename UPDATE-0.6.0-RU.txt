@@ -1,0 +1,69 @@
+PANELKA 0.6.0 — Texture Tool / XEX Debug / PS1 colour
+===================================================
+
+Это небольшой ROOT OVERLAY поверх существующего проекта0.5.0 ИЛИ0.5.1.
+Исправления0.5.1 уже включены; отдельно накладывать старый hotfix не требуется.
+Не полный replacement-проект. В ZIP нет levels/, authored maps/PTX, SDK или
+личных settings. de_dust2_cs16.pmap не регенерировался и не пересохранялся.
+
+УСТАНОВКА
+1. Закрыть PanelkaEditor.exe, PanelkaTexture.exe и запущенный title/Xenia.
+2. Сохранить старые бинарники и свою рабочую копию исходников для rollback.
+3. Содержимое ZIP распаковать ПРЯМО В КОРЕНЬ проекта с заменой файлов.
+   В корне должны лежать CMakeLists.txt, src/, editor/, release/, а не второй
+   вложенный PANELKA-каталог. Свои карты/ассеты оставить как есть.
+4. Для отдельной игровой папки/консоли заменить реально запускаемый panelka.xex
+   файлом из release/. Полностью перезапустить title/эмулятор.
+
+Готовые файлы:
+  release/PanelkaEditor.exe   актуальный editor, принимает готовый PTX
+  release/PanelkaTexture.exe  новый отдельный batch texture converter
+  release/panelka.xex         версия0.6.0 / TitleID0x50414E4C
+
+Ради готовых EXE/XEX НЕ НУЖНО запускать SETUP, чинить WSL или пересобирать SDK.
+Форматы PMAP1/2/3 и PTX1 сохранены; карты не требуют миграции/нового Save.
+Для проверки ЭТОЙ поставки использовать UPDATE-0.6.0.sha256; HOTFIX-0.5.1.sha256
+и старые verification logs относятся к историческому0.5.1, не текущим binaries.
+
+ТЕКСТУРЫ
+START_TEXTURE_TOOL.cmd -> Input folder / Queue folder или Add files multiselect
+-> Output folder -> preview -> Convert queue. Есть Include subfolders,
+Area/Nearest, worker queue, Cancel, per-file errors, автоматический UTF-8 CSV.
+Source и другой existing output не заменяются; одинаковый PTX = Reused.
+
+Выход — opaque64x64 PTX1. Библиотека может быть больше32 файлов (queue8192),
+но на конкретной карте остаются32 custom slots. В редакторе Ctrl+I выбирает
+ready PTX, либо Asset Browser -> папка PTX -> Import/Apply. Файл копируется
+побайтно, без повторной конвертации. Save As/F6 включают зависимости как раньше.
+Подробно: docs/TEXTURE_TOOL.md.
+
+DEBUG В ИГРЕ
+Overlay включён по умолчанию. L3+R3 (оба клика стиков одновременно) скрывает/
+показывает его; Back по-прежнему выходит, START открывает выбор карт.
+
+FPS (AVG) — сглаженная частота успешно submitted frames по monotonic clock;
+FRAME — последний реальный interval, включая ожидания, не clamped physics dt.
+CPU LOGIC / BUILD / SUBMIT — отдельные wall-clock scopes на CPU, НЕ GPU timings.
+DRAWS — фактические xsdk_gpu_draw_indexed calls, включая slices и HUD;
+SUBMITTED TRIANGLES — отправленные index references/3, не unique visible faces.
+WORLD QUADS — полный static mesh /60000, не только видимая часть.
+Цифры относятся к предыдущему submitted frame. Hardware scan-out/GPU ms здесь
+не измеряются. Пока backend не получил sample, overlay честно пишет WAITING.
+
+PS1-СТИЛИЗАЦИЯ
+Fixed RGB555 + ordered4x4 dithering у opaque lit world после lighting/fog.
+HUD/меню/руки/raw panorama, observer branch, alpha FX и additive glow не менялись.
+Нет graphics menu, изменения fog density, diagnostic views или нового inspector.
+Affine UV и vertex jitter в этот первый эффект не входят. PTX остаётся8-bit RGB.
+
+ПРОВЕРКИ И ГРАНИЦЫ
+Host10/10 CTests; ASan+UBSan10/10; Windows/Wine520 portable checks;
+CLI29/29; converter GUI22/22; editor PTX/F5/F6 GUI16/16. XEX build/check PASS
+готовым SDK без его rebuild; пять прежних xenia_scan rldic warnings остаются.
+Сохранность source/deployed maps/assets, внешнего Dust2 и SDK проверена хешами.
+Подробности/логи: docs/verification/0.6.0/RESULTS.md.
+
+Это НЕ подтверждение native Windows10, Xbox360 или запуска нового XEX в Xenia.
+Реальный FPS, контроллерный chord и вид shader на target проверяет владелец.
+Все приложенные visual captures — Wine/software, подписаны, не console captures.
+Локальная проблема WSL/облегчённой Windows не исправлялась этим обновлением.

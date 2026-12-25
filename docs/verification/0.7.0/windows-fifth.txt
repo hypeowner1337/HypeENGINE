@@ -1,0 +1,21 @@
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /var/tmp/panelka-070-qa/win
+[ 31%] Built target panelka_core
+[ 35%] Built target maptool
+[ 39%] Built target panelka-host
+[ 49%] Built target panelka_editor_model
+[ 56%] Built target PanelkaTexture
+[ 60%] Built target runtime-tests
+[ 64%] Built target presentation-tests
+[ 68%] Built target hotfix-tests
+[ 76%] Built target texture-tests
+[ 78%] Building C object CMakeFiles/PanelkaEditor.dir/editor/win32_main.c.obj
+[ 82%] Built target lighting-tests
+[ 86%] Built target level-tests
+[ 90%] Built target solid-tests
+[ 94%] Built target feature-tests
+[ 96%] Linking C executable PanelkaEditor.exe
+[100%] Built target PanelkaEditor
+Maps/assets: 0 missing files added; existing deployed files kept.
+WINDOWS TOOLS: release/PanelkaEditor.exe + release/PanelkaTexture.exe (no Xbox rebuild involved)

@@ -1,0 +1,21 @@
+PANELKA 0.4.0 final verification environment (Linux host, not native Windows/Xbox)
+Linux x86_64
+gcc (Debian 14.2.0-19) 14.2.0
+cmake version 3.31.6
+Python 3.13.18
+x86_64-w64-mingw32-gcc-posix (GCC) 14-posix
+wine-10.0 (Debian 10.0~repack-6)
+GUI: Xvfb :99, screen 1600x1000x24; OpenGL 4.5 Compatibility Profile, Mesa 25.0.7-2+deb13u1.
+Final editor GUI process exited 0 after Close. No Xbox/Xenia execution performed here.
+PowerShell QA: pwsh 7.4.6/Linux, mock wsl.exe; not bundled.
+
+PanelkaEditor.exe imported DLLs:
+	DLL Name: COMCTL32.dll
+	DLL Name: comdlg32.dll
+	DLL Name: GDI32.dll
+	DLL Name: KERNEL32.dll
+	DLL Name: msvcrt.dll
+	DLL Name: ole32.dll
+	DLL Name: OPENGL32.dll
+	DLL Name: SHELL32.dll
+	DLL Name: USER32.dll

@@ -1,0 +1,124 @@
+{
+  "checks": [
+    {
+      "name": "CLI help exits without opening the GUI",
+      "pass": true
+    },
+    {
+      "name": "unknown CLI switch returns usage error",
+      "pass": true
+    },
+    {
+      "name": "missing folder is an explicit setup error",
+      "pass": true
+    },
+    {
+      "name": "batch returns partial-failure code, not abort",
+      "pass": true
+    },
+    {
+      "name": "automatic CSV report exists",
+      "pass": true
+    },
+    {
+      "name": "all 46 supported top-level files reported",
+      "pass": true
+    },
+    {
+      "name": "44 successful files despite one corruption and one conflict",
+      "pass": true
+    },
+    {
+      "name": "prepared library can exceed 32 map materials",
+      "pass": true
+    },
+    {
+      "name": "unrelated existing output never overwritten",
+      "pass": true
+    },
+    {
+      "name": "bad image leaves no PTX target",
+      "pass": true
+    },
+    {
+      "name": "nonrecursive scan does not include nested folder",
+      "pass": true
+    },
+    {
+      "name": "CSV contains per-file useful errors",
+      "pass": true
+    },
+    {
+      "name": "all prepared PTX files have exact size/header",
+      "pass": true
+    },
+    {
+      "name": "PTX channels are always opaque",
+      "pass": true
+    },
+    {
+      "name": "transparent source RGB is not discarded or premultiplied",
+      "pass": true
+    },
+    {
+      "name": "source files preserved byte-for-byte",
+      "pass": true
+    },
+    {
+      "name": "repeat batch still reports partial failure",
+      "pass": true
+    },
+    {
+      "name": "repeat batch creates a new report without replacing prior one",
+      "pass": true
+    },
+    {
+      "name": "all 44 identical outputs are reused",
+      "pass": true
+    },
+    {
+      "name": "recursive batch keeps partial errors visible",
+      "pass": true
+    },
+    {
+      "name": "recursive relative Unicode output created",
+      "pass": true
+    },
+    {
+      "name": "recursive queue reports all 47 inputs",
+      "pass": true
+    },
+    {
+      "name": "single CLI conversion supports area mode",
+      "pass": true
+    },
+    {
+      "name": "single CLI conversion supports nearest mode",
+      "pass": true
+    },
+    {
+      "name": "area and nearest outputs differ for subpixel checker",
+      "pass": true
+    },
+    {
+      "name": "area mode integrates source pixels, not WIC nearest fallback",
+      "pass": true
+    },
+    {
+      "name": "single identical target reused successfully",
+      "pass": true
+    },
+    {
+      "name": "single different target refused",
+      "pass": true
+    },
+    {
+      "name": "sources still unchanged after recursive/rerun modes",
+      "pass": true
+    }
+  ],
+  "passed": 29,
+  "failed": 0,
+  "work": "/var/tmp/panelka-060-qa/cli-last-binary",
+  "kind": "Windows EXE under Wine"
+}

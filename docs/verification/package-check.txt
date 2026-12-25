@@ -1,0 +1,20 @@
+Archive transfer check, 2026-12-24
+ZIP CRC and every SHA-256 manifest entry verified.
+Extracted archive into a separate clean directory, then rebuilt
+all native CMake targets and ran all 4 suites from that copy.
+No SDK/toolchain, Wine, generated build cache or Xbox XEX bundled.
+
+Internal ctest changing into directory: /var/tmp/panelka-package-check/hostbuild
+Test project /var/tmp/panelka-package-check/hostbuild
+    Start 1: format-and-editor
+1/4 Test #1: format-and-editor ................   Passed    0.11 sec
+    Start 2: external-runtime
+2/4 Test #2: external-runtime .................   Passed    0.29 sec
+    Start 3: original-gameplay
+3/4 Test #3: original-gameplay ................   Passed    0.24 sec
+    Start 4: external-climb-gameplay
+4/4 Test #4: external-climb-gameplay ..........   Passed    0.27 sec
+
+100% tests passed, 0 tests failed out of 4
+
+Total Test time (real) =   0.91 sec

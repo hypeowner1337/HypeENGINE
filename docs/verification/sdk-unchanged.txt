@@ -1,0 +1,6 @@
+Owner archive vs installed SDK artifacts AFTER game builds:
+
+a8bc025871cb09f778f770d357d95af8c94bb2df8a13c5fce6e7c12f43cfb265  xsdk-gcc/bin/powerpc-xsdk-elf-gcc-15.3.0  UNCHANGED
+2f3bdf4be84e578496168f461f5bf60594c9d24a5b4f25cb7ef0c6685368d3a0  xsdk-gcc/bin/glslang  UNCHANGED
+b3be2560fb47c9baf7575517f0f542046e652b1a6fa8be1f990c6166262e6756  xsdk/build/host/libxsc.so  UNCHANGED
+bd56dd14a13698df3c057ec30e412bf3faf568f60b0ae9dc629f88c86ededd3a  xsdk/build/libxsdk.a  UNCHANGED

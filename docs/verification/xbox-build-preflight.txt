@@ -1,0 +1,2 @@
+toolchain missing. Restore ../toolchain/xsdk-toolchain.tar.zst or run tools/setup_toolchain.sh explicitly (~30-40 min).
+No SDK or FFmpeg rebuild has been started automatically.

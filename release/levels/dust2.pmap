@@ -1,0 +1,45 @@
+PANELKA_MAP 3
+# Metres, Y up, yaw radians. See docs/MAP_FORMAT.md.
+name "Untitled"
+objective "EXPLORE THE LEVEL"
+environment 0.0359999985 -10 0
+brush 3 "Starter floor" 8.5 7.75 -4.5 21.5 14 7.5 0 1 0 0 1 2 32 32 32 32 32 32 1 1 1 6
+brush 4 "Starter floor" -12.75 4.75 -35.5 47 11 -4.5 0 1 0 0 1 2 32 32 32 32 32 32 1 1 1 6
+brush 5 "Starter floor" -4.5 7.75 -4.5 8.5 14 7.5 0 1 0 0 1 2 32 32 32 32 32 32 1 1 1 0
+brush 6 "Starter floor" 21.5 4.75 -4.5 34.5 11 7.5 0 1 0 0 1 2 32 32 32 32 32 32 1 1 1 0
+brush 7 "Block" 4.75 10 -23.75 24.75 21.5 -10 0 1 0 0 1 7 35 35 35 35 302 35 1 1 1 0
+brush 16 "Block" 37.75 11 -39.25 56.25 17.75 -16 0 1 0 0 1 16 34 34 34 34 34 34 1 1 1 0
+convex 3
+polypoint 3 0 21.5 7.75 7.5
+polypoint 3 1 21.5 7.75 -4.5
+polypoint 3 2 21.5 11 -4.5
+polypoint 3 3 21.5 11 7.5
+polypoint 3 4 8.5 7.75 -4.5
+polypoint 3 5 8.5 7.75 7.5
+polypoint 3 6 8.5 14 7.5
+polypoint 3 7 8.5 14 -4.5
+polyface 3 0 32 4 0 1 2 3
+polyface 3 1 32 4 1 0 5 4
+polyface 3 2 32 4 1 4 7 2
+polyface 3 3 32 4 0 3 6 5
+polyface 3 4 32 4 3 2 7 6
+polyface 3 5 32 4 4 5 6 7
+convex 4
+polypoint 4 0 47 4.75 -35.5
+polypoint 4 1 -12.75 4.75 -35.5
+polypoint 4 2 -12.75 11 -35.5
+polypoint 4 3 47 11 -35.5
+polypoint 4 4 -12.75 4.75 -4.5
+polypoint 4 5 47 4.75 -4.5
+polypoint 4 6 47 11 -4.5
+polypoint 4 7 -12.75 11 -4.5
+polyface 4 0 32 4 0 1 2 3
+polyface 4 1 32 4 4 5 6 7
+polyface 4 2 32 4 6 3 2 7
+polyface 4 3 32 4 4 1 0 5
+polyface 4 4 32 4 5 0 3 6
+polyface 4 5 32 4 1 4 7 2
+uv 7 0 1 1 0 0 0
+uv 7 4 1 1 0 0 0
+spawn 1 "Player start" 0 14.25 4 0
+end

@@ -1,0 +1,7 @@
+{
+  "kind": "software shader mirror only",
+  "map_unchanged": true,
+  "pixels_changed": 740370,
+  "max_abs_channel_difference": 11,
+  "note": "Composited translucent HUD backgrounds may inherit underlying world colour differences; raw HUD shading is tested separately. No GPU timing/hardware fidelity claim."
+}

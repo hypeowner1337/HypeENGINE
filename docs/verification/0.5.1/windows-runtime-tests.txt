@@ -1,0 +1,29 @@
+PASS: workshop loads through public game API
+PASS: external spawn is grounded
+PASS: external environment applies
+PASS: original jump physics works on authored geometry
+PASS: authored pickup uses original item system
+PASS: reset respects external spawn
+PASS: authored checkpoint advances
+PASS: generic authored exit completes the level
+PASS: generic finish does not invoke hardcoded train ride
+PASS: empty-route fixture saves
+PASS: map with no route and no goal loads
+PASS: custom kill plane replaces legacy -10 threshold
+PASS: spawn remains checkpoint zero even if written after checkpoint entity
+PASS: empty route is safe for physics, HUD and marker
+PASS: custom kill plane respawns at authored start
+PASS: missing map reports failure instead of success
+PASS: failed parse keeps previous live map and player
+PASS: over-mesh fixture passes structural validation
+PASS: engine rejects mesh overflow instead of clipping or overrunning
+PASS: budget failure rebuilds last good map
+PASS: rollback world is still renderable
+PASS: repeated external load
+PASS: repeated external load
+PASS: repeated external load
+PASS: repeated external load
+PASS: repeated external load
+PASS: repeated external load
+PASS: embedded fallback restores complete original map
+runtime checks: 28 passed, 0 failed

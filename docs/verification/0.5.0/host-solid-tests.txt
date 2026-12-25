@@ -1,0 +1,121 @@
+PASS: box/ramp converts to outward closed convex
+PASS: converted solid preserves real volume
+PASS: convex ray hits actual surface
+PASS: box/ramp converts to outward closed convex
+PASS: converted solid preserves real volume
+PASS: convex ray hits actual surface
+PASS: box/ramp converts to outward closed convex
+PASS: converted solid preserves real volume
+PASS: convex ray hits actual surface
+PASS: box/ramp converts to outward closed convex
+PASS: converted solid preserves real volume
+PASS: convex ray hits actual surface
+PASS: box/ramp converts to outward closed convex
+PASS: converted solid preserves real volume
+PASS: convex ray hits actual surface
+PASS: oblique Clip closes both resulting solids
+PASS: Clip conserves volume without an overlapping AABB
+PASS: empty clip is rejected
+PASS: zero normal is rejected
+PASS: Cylinder: 3..32 sides on all XYZ axes are real valid solids
+PASS: cylinder corner of former AABB is empty
+PASS: cylinder centre remains solid
+PASS: cylinder footprint top is exact
+PASS: no phantom top outside cylinder
+PASS: Bevel: chamfer and rounded all-edge segments produce closed geometry
+PASS: Bevel refuses a radius consuming the solid
+PASS: vertex hull rebuild supports custom convex architecture
+PASS: interior/concave vertex is rejected instead of silently disappearing
+PASS: out-of-range face index is rejected
+PASS: Cylinder model transaction
+PASS: cylinder engine mesh is not six box faces
+PASS: in-game collision leaves cylinder AABB corners empty
+PASS: Rotate begins with real Undo snapshot
+PASS: Rotate updates shared vertices on arbitrary axis
+PASS: Rotate is snapshot-relative, not cumulative
+PASS: one Rotate drag is one Undo
+PASS: Rotate Redo restores actual slanted geometry
+PASS: Clip splits one brush into two selected convex solids
+PASS: split volumes conserve cylinder volume
+PASS: Clip has one atomic Undo and Redo
+PASS: nonintersecting Clip leaves map/history unchanged
+PASS: convex duplicate deep-copies all geometry
+PASS: convex delete removes owned geometry
+PASS: Vertex Edit converts a box and moves a vertex
+PASS: Vertex Edit Undo restores original primitive and ownership
+PASS: invalid vertex move does not change live brush
+PASS: Bevel is an atomic tool with actual shape
+PASS: Bevel Undo restores box
+PASS: Face Edit assigns only the chosen face and UV mapping
+PASS: rotated UVs split safely at atlas repeat boundaries
+PASS: Fit maps one face into one tile
+PASS: Align to World restores shared metre-based planar mapping
+PASS: zero texture scale is rejected atomically
+PASS: editor Lock is undoable and deselects the object
+PASS: editor Lock never changes runtime solid/hidden flags
+PASS: editor eye hides object without game invisibility
+PASS: PMAP3 roundtrip persists convex, UV and editor state
+PASS: PMAP3 loads through shared parser
+PASS: PMAP3 brush/UV/editor data is exact
+PASS: PMAP3 polygon data roundtrips exactly
+PASS: radius brush raises several existing surface vertices
+PASS: radius stroke is relative to initial snapshot
+PASS: radius is in metres with smooth falloff and unaffected boundary
+PASS: entire brush stroke is one Undo
+PASS: brush Smooth operates on selected heightfield patch
+PASS: brush Flatten approaches a visible target height
+PASS: flattened centre has expected Y
+PASS: point editing and Subdivide still work after radius sculpt
+PASS: multi-object Rotate has a valid initial preview
+PASS: later-object Rotate rejection rolls back every preview change
+PASS: zero-angle preview restores primitive ownership, not a fake convex box
+PASS: zero-net Rotate adds no Undo or dirty revision
+PASS: Rotate cancel restores all solids and selections
+PASS: later-object Bevel failure restores earlier converted box
+PASS: later-object Clip failure restores both source solids and ID allocator
+PASS: nonfinite Rotate inputs never change live geometry
+PASS: nonfinite Clip normal is rejected before history mutation
+PASS: PMAP3 malformed-test source serialises
+PASS: PMAP3 rejects NaN coordinates transactionally
+PASS: PMAP3 rejects out-of-world vertices transactionally
+PASS: PMAP3 rejects skipped/duplicate point numbering
+PASS: PMAP3 bounds point indices before array access
+PASS: PMAP3 rejects missing vertex records
+PASS: PMAP3 bounds face indices before array access
+PASS: PMAP3 rejects oversized polygon counts
+PASS: PMAP3 rejects polygon vertex index overflow
+PASS: PMAP3 rejects inward polygon winding
+PASS: PMAP3 rejects self-crossing face outlines
+PASS: PMAP3 rejects open solids with a missing face
+PASS: PMAP3 rejects orphan convex ownership
+PASS: PMAP3 rejects duplicate convex ownership
+PASS: PMAP3 rejects zero UV scale
+PASS: PMAP3 rejects unbounded UV offsets
+PASS: PMAP3 rejects nonfinite UV angles
+PASS: PMAP3 rejects UVs on nonexistent faces
+PASS: PMAP3 rejects duplicate UV records
+PASS: PMAP3 rejects unknown editor flag bits
+PASS: PMAP3 rejects orphan editor flags
+PASS: PMAP3 rejects duplicate editor flag records
+PASS: legacy PMAP2 cannot silently accept convex records
+PASS: future PMAP versions are rejected, not guessed
+PASS: PMAP3 validator rejects stale AABB even for a valid closed polyhedron
+PASS: displaced top UVs share stable X/Z axes across all triangle normals
+PASS: Fit on a sculpted face uses the entire stable planar footprint
+PASS: all Cylinder side counts preserve requested real XYZ bounds
+PASS: convex crowbar probe returns the real oblique side normal
+PASS: convex contact probe does not invent an AABB-corner wall
+PASS: Clip rejects NaN planes without changing its source
+PASS: Clip rejects infinite distances
+PASS: PMAP3 rotated-ramp fixture loads through public game API
+PASS: 1681 point-floor probes on an oblique convex plane are stable
+PASS: real player ascends a Y-rotated convex ramp continuously
+  convex descent: progress=-5.425003 y=0.246201 grounded=1 airborne=0 pos=(-4.6982,2.7125)
+PASS: real player descends a convex incline without a ghost AABB
+PASS: player landing matches the real convex footprint top
+PASS: jump returns to the same slanted convex surface
+PASS: convex ramp high side remains solid, not a climbable AABB
+PASS: UV budget fixture is structurally valid
+PASS: runtime rejects pathological UV tessellation instead of truncating the mesh
+PASS: UV mesh-budget rollback keeps previous convex ownership and player state
+SOLID TESTS: 119 passed, 0 failed

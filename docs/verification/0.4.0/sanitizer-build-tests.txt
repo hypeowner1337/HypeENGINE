@@ -1,0 +1,56 @@
+-- Configuring done (0.0s)
+-- Generating done (0.1s)
+-- Build files have been written to: /var/tmp/xbuild/panelka-features-asan
+[  3%] Building C object CMakeFiles/panelka_core.dir/src/game.c.o
+[  7%] Building C object CMakeFiles/panelka_core.dir/src/atlas.c.o
+[ 11%] Building C object CMakeFiles/panelka_core.dir/src/world.c.o
+[ 14%] Building C object CMakeFiles/panelka_core.dir/src/map.c.o
+[ 18%] Building C object CMakeFiles/panelka_core.dir/src/level.c.o
+[ 22%] Building C object CMakeFiles/panelka_core.dir/src/level_runtime.c.o
+[ 25%] Building C object CMakeFiles/panelka_core.dir/src/geometry.c.o
+[ 29%] Building C object CMakeFiles/panelka_core.dir/src/assets.c.o
+[ 33%] Building C object CMakeFiles/panelka_core.dir/src/catalog.c.o
+[ 37%] Building C object CMakeFiles/panelka_core.dir/src/items.c.o
+[ 40%] Building C object CMakeFiles/panelka_core.dir/src/fx.c.o
+[ 44%] Building C object CMakeFiles/panelka_core.dir/src/hud.c.o
+[ 48%] Linking C static library libpanelka_core.a
+[ 48%] Built target panelka_core
+[ 55%] Building C object CMakeFiles/panelka-host.dir/src/host_main.c.o
+[ 55%] Building C object CMakeFiles/maptool.dir/tools/maptool.c.o
+[ 59%] Linking C executable maptool
+[ 59%] Built target maptool
+[ 62%] Building C object CMakeFiles/panelka_editor_model.dir/editor/model.c.o
+[ 66%] Building C object CMakeFiles/panelka_editor_model.dir/editor/view.c.o
+[ 70%] Linking C executable panelka-host
+[ 70%] Built target panelka-host
+[ 74%] Building C object CMakeFiles/runtime-tests.dir/tests/runtime_tests.c.o
+[ 77%] Linking C executable runtime-tests
+[ 81%] Building C object CMakeFiles/panelka_editor_model.dir/editor/geometry_tools.c.o
+[ 81%] Built target runtime-tests
+[ 85%] Linking C static library libpanelka_editor_model.a
+[ 85%] Built target panelka_editor_model
+[ 88%] Building C object CMakeFiles/level-tests.dir/tests/level_tests.c.o
+[ 92%] Building C object CMakeFiles/feature-tests.dir/tests/features_tests.c.o
+[ 96%] Linking C executable level-tests
+[ 96%] Built target level-tests
+[100%] Linking C executable feature-tests
+[100%] Built target feature-tests
+Internal ctest changing into directory: /var/tmp/xbuild/panelka-features-asan
+Test project /var/tmp/xbuild/panelka-features-asan
+    Start 1: engine-features
+1/6 Test #1: engine-features ..................   Passed    1.71 sec
+    Start 2: format-and-editor
+2/6 Test #2: format-and-editor ................   Passed    0.26 sec
+    Start 3: external-runtime
+3/6 Test #3: external-runtime .................   Passed    0.98 sec
+    Start 4: feature-yard-runtime
+4/6 Test #4: feature-yard-runtime .............   Passed    0.08 sec
+    Start 5: original-gameplay
+5/6 Test #5: original-gameplay ................   Passed    1.19 sec
+    Start 6: external-climb-gameplay
+6/6 Test #6: external-climb-gameplay ..........   Passed    1.20 sec
+
+100% tests passed, 0 tests failed out of 6
+
+Total Test time (real) =   5.42 sec
+HOST BUILD OK: /var/tmp/xbuild/panelka-features-asan/panelka-host

@@ -1,0 +1,3 @@
+EDITOR READY: OpenGL 4.5 (Compatibility Profile) Mesa 25.0.7-2+deb13u1; Xbox backend remains XSDK
+EDITOR SAVED: Z:\var\tmp\panelka-070-qa\gui-acceptance-5\installed\light_lab.pmap
+EDITOR SAVED: Z:\var\tmp\panelka-070-qa\gui-acceptance-5\installed\light_lab.pmap

@@ -1,0 +1,33 @@
+PASS: box top returns stored upper bound bit-exactly
+PASS: box footprint top returns the same exact upper bound
+PASS: standing on reported box top is not body penetration
+PASS: one-ULP contact at a flat floor is not treated as a wall
+PASS: actual flat-floor penetration is still solid
+PASS: ramp high endpoint preserves stored height without cancellation
+PASS: off-grid authored box builds
+PASS: PMAP box mesh has no render-only snap or growth
+PASS: mixed Box/Convex seam fixture is valid
+PASS: Box and Convex share the exact same top plane
+PASS: Box and Convex keep their shared off-grid edge
+PASS: occlusion cannot erase a panel with exposed border strips
+PASS: a brush with skipped faces cannot occlude a visible authored panel
+PASS: reduced large-floor seam loads
+PASS: floor seam -X at 30 Hz: bounded, grounded, progress, no deaths
+PASS: floor seam -X at 60 Hz: bounded, grounded, progress, no deaths
+PASS: floor seam -X at 120 Hz: bounded, grounded, progress, no deaths
+PASS: reduced large-floor seam loads
+PASS: floor seam +X at 30 Hz: bounded, grounded, progress, no deaths
+PASS: floor seam +X at 60 Hz: bounded, grounded, progress, no deaths
+PASS: floor seam +X at 120 Hz: bounded, grounded, progress, no deaths
+PASS: reduced large-floor seam loads
+PASS: floor seam -Z at 30 Hz: bounded, grounded, progress, no deaths
+PASS: floor seam -Z at 60 Hz: bounded, grounded, progress, no deaths
+PASS: floor seam -Z at 120 Hz: bounded, grounded, progress, no deaths
+PASS: reduced large-floor seam loads
+PASS: floor seam +Z at 30 Hz: bounded, grounded, progress, no deaths
+PASS: floor seam +Z at 60 Hz: bounded, grounded, progress, no deaths
+PASS: floor seam +Z at 120 Hz: bounded, grounded, progress, no deaths
+PASS: small initial penetration fixture loads
+PASS: pre-existing overlap cannot eject player to a remote box edge
+PASS: small initial floor penetration recovers to exact support height
+hotfix checks: 32 passed, 0 failed

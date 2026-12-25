@@ -1,0 +1,9 @@
+Checking original archive SHA-256...
+Restoring existing binaries, NOT compiling the toolchain...
+powerpc-xsdk-elf-gcc (GCC) 15.3.0
+PREBUILT XSDK OK: /var/tmp/panelka-import-75k7fxbq
+SDK/compiler/FFmpeg rebuild: NOT requested.
+Restored 3686 entries; compiler/SDK sources were NOT rebuilt.
+powerpc-xsdk-elf-gcc (GCC) 15.3.0
+PREBUILT XSDK OK: /var/tmp/panelka-restore-check
+SDK/compiler/FFmpeg rebuild: NOT requested.

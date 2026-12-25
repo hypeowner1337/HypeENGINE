@@ -1,0 +1,4 @@
+PASS exact upper-tunnel entry 30 Hz: max-horizontal-step=0.180000305 m; end=(-50 0.800000012 -29.1009979), grounded=1, deaths=0
+PASS exact upper-tunnel entry 60 Hz: max-horizontal-step=0.0900001526 m; end=(-50 0.800000012 -29.1009979), grounded=1, deaths=0
+PASS exact upper-tunnel entry 120 Hz: max-horizontal-step=0.0450000763 m; end=(-50 0.800000012 -29.1009979), grounded=1, deaths=0
+PASS upper-area sweep: 6984 supported trajectories, 613233 frames, 0 uncommanded horizontal steps; max-step=0.399593353 m; 485 off-edge respawns, 16 unsupported starts excluded

@@ -1,0 +1,27 @@
+PANELKA 0.4.0 shipped application and map/assets inventory.
+SHA256  bytes  relative_path
+
+d7eb3f4c54594f63b264885e4e71525c7a37faab74d5756225ceccdd9d8d6a06  974635  release/PanelkaEditor.exe
+0ae63cea6ba8e35e65d27e8dc153ba7ec711203fe7099e54cb1673cee76f197d  782336  release/panelka.xex
+1e30b1462dfa1cf9fddd77e133d9c4be250083843bdbe4c1a0502a9baaaf24c8  349  levels/assets/README.txt
+dfb4ad61a1f4c84f0f7f6bba2a28810ba96dd10f436745c182703a328ba8de3b  5590  levels/assets/yard_sand.png
+5f7a93562362ab0adf89487d3b79ad031c0117553b73d459c04270757e16afcc  16392  levels/assets/yard_sand.ptx
+c502a1ad0ec26a750b06c4b27a53d2acbbee8f9e8ffd917971e396f46e8f6e60  4641  levels/assets/yard_sandstone.png
+718c70ec04adcf4aec651dbff27255c8eb08b72c2fd3926d4aa80fcb887eff56  16392  levels/assets/yard_sandstone.ptx
+317eaa9ce7bc059b8da8af3e8e9c125cd8fa74ab1d662b770519d22d4eb5662e  2097160  levels/assets/yard_sky.ptx
+1bfd1479230579fa1f6e74526511260a02601f6e5dc7467a1febb2f9e0cf41f5  8030  levels/feature_yard.pmap
+fdadafb28cab7e90db1e9aa50534d91cf4337ff46002ce70231ab89c33ef0d57  2937439  levels/start.pmap
+c1c445262f4d95c93b0d347044f35d1cac847f5c436cb32d6d049bc74aeb92a6  4448  levels/workshop.pmap
+1e30b1462dfa1cf9fddd77e133d9c4be250083843bdbe4c1a0502a9baaaf24c8  349  release/levels/assets/README.txt
+dfb4ad61a1f4c84f0f7f6bba2a28810ba96dd10f436745c182703a328ba8de3b  5590  release/levels/assets/yard_sand.png
+5f7a93562362ab0adf89487d3b79ad031c0117553b73d459c04270757e16afcc  16392  release/levels/assets/yard_sand.ptx
+c502a1ad0ec26a750b06c4b27a53d2acbbee8f9e8ffd917971e396f46e8f6e60  4641  release/levels/assets/yard_sandstone.png
+718c70ec04adcf4aec651dbff27255c8eb08b72c2fd3926d4aa80fcb887eff56  16392  release/levels/assets/yard_sandstone.ptx
+317eaa9ce7bc059b8da8af3e8e9c125cd8fa74ab1d662b770519d22d4eb5662e  2097160  release/levels/assets/yard_sky.ptx
+1bfd1479230579fa1f6e74526511260a02601f6e5dc7467a1febb2f9e0cf41f5  8030  release/levels/feature_yard.pmap
+fdadafb28cab7e90db1e9aa50534d91cf4337ff46002ce70231ab89c33ef0d57  2937439  release/levels/start.pmap
+c1c445262f4d95c93b0d347044f35d1cac847f5c436cb32d6d049bc74aeb92a6  4448  release/levels/workshop.pmap
+
+PASS: source/deployed maps and assets are byte-identical.
+PASS: original start/workshop maps match baseline a28e312.
+PASS: supplied shader source files are unchanged from baseline.

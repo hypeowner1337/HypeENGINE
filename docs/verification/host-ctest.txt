@@ -1,0 +1,233 @@
+Internal ctest changing into directory: /var/tmp/xbuild/hostbuild
+UpdateCTestConfiguration  from :/var/tmp/xbuild/hostbuild/DartConfiguration.tcl
+Parse Config file:/var/tmp/xbuild/hostbuild/DartConfiguration.tcl
+UpdateCTestConfiguration  from :/var/tmp/xbuild/hostbuild/DartConfiguration.tcl
+Parse Config file:/var/tmp/xbuild/hostbuild/DartConfiguration.tcl
+Test project /var/tmp/xbuild/hostbuild
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 1
+    Start 1: format-and-editor
+
+1: Test command: /var/tmp/xbuild/hostbuild/level-tests "/home/user/panelka/levels/start.pmap"
+1: Working Directory: /var/tmp/xbuild/hostbuild
+1: Test timeout computed to be: 1500
+1: PASS: minimal map and optional empty route
+1: PASS: loaded IDs advance allocation
+1: PASS: version rejected
+1: PASS: failed load is transactional
+1: PASS: missing end rejected
+1: PASS: duplicate IDs rejected
+1: PASS: second spawn rejected
+1: PASS: missing spawn rejected
+1: PASS: unknown records rejected
+1: PASS: extra fields rejected
+1: PASS: trailing records rejected
+1: PASS: duplicate metadata rejected
+1: PASS: unterminated quote rejected
+1: PASS: invalid escape rejected
+1: PASS: NUL input rejected
+1: PASS: NaN rejected
+1: PASS: float overflow rejected
+1: PASS: ID overflow rejected
+1: PASS: negative IDs rejected
+1: PASS: out of world coordinates rejected
+1: PASS: invalid UTF-8 rejected
+1: PASS: UTF-8 BOM, CRLF and comment accepted
+1: PASS: escaped quoted UTF-8 text accepted
+1: PASS: CRLF and escapes roundtrip losslessly
+1: PASS: oversized lines rejected
+1: PASS: locale-independent decimal parser
+1: PASS: fraction syntax supported
+1: PASS: hex / infinity / comma rejected
+1: PASS: empty and malformed exponent rejected
+1: PASS: original map loads
+1: PASS: original map completely externalised
+1: PASS: full original geometry/entities/details bit-exact roundtrip
+1: PASS: deep clone preserves all fields
+1: PASS: zero subdivision rejected
+1: PASS: unknown material rejected
+1: PASS: degenerate brush rejected
+1: PASS: detail atlas bounds checked
+1: PASS: ID exhaustion fails without adding invalid objects
+1: PASS: huge tessellation rejected before meshing
+1: PASS: collision grid overflow rejected before allocation/fill
+1: PASS: new level has spawn and editable floor
+1: PASS: clean revision after save
+1: PASS: drag begins with undo snapshot
+1: PASS: drag updates derive from start, not previous event
+1: PASS: drag is exactly one dirty undo step
+1: PASS: undo restores saved revision
+1: PASS: redo restores transform
+1: PASS: cancel restores original geometry and revision
+1: PASS: no-op drag makes no history entry
+1: PASS: grid snaps both signs
+1: PASS: snap can be disabled
+1: PASS: scaling updates all three brush bounds
+1: PASS: duplicate has a stable unique ID
+1: PASS: duplicate can be deleted and restored
+1: PASS: unique spawn cannot be deleted or duplicated
+1: PASS: second spawn cannot be created
+1: PASS: room preset creates floor, ceiling, walls and actual doorway
+1: PASS: whole room is a single undoable operation
+1: PASS: corridor is genuinely open-ended
+1: PASS: undo/redo preserves immutable legacy detail buffer
+1: PASS: undo history is bounded
+1: PASS: new edit invalidates redo branch
+1: PASS: Ctrl-style multi-selection
+1: PASS: Ctrl toggles a selected object off
+1: PASS: checkpoint deletion remaps later waypoint legs
+1: PASS: checkpoint remap remains a valid map
+1: PASS: undo restores waypoint references
+1: PASS: checkpoint duplication preserves route references
+1: PASS: failed editor load preserves document and history
+1: PASS: orthographic projection centers origin
+1: PASS: top view north is screen up
+1: PASS: top ray points down Y
+1: PASS: orthographic screen-to-world plane
+1: PASS: ray intersects AABB
+1: PASS: parallel ray outside box misses
+1: PASS: perspective projection uses same -Z forward convention as game
+1: PASS: behind-camera points not pickable
+1: PASS: viewport picking returns stable object ID
+1: format/editor/view checks: 78 passed, 0 failed
+1/4 Test #1: format-and-editor ................   Passed    0.13 sec
+test 2
+    Start 2: external-runtime
+
+2: Test command: /var/tmp/xbuild/hostbuild/runtime-tests "/home/user/panelka/levels/workshop.pmap"
+2: Working Directory: /var/tmp/xbuild/hostbuild
+2: Test timeout computed to be: 1500
+2: PASS: workshop loads through public game API
+2: PASS: external spawn is grounded
+2: PASS: external environment applies
+2: PASS: original jump physics works on authored geometry
+2: PASS: authored pickup uses original item system
+2: PASS: reset respects external spawn
+2: PASS: authored checkpoint advances
+2: PASS: generic authored exit completes the level
+2: PASS: generic finish does not invoke hardcoded train ride
+2: PASS: empty-route fixture saves
+2: PASS: map with no route and no goal loads
+2: PASS: custom kill plane replaces legacy -10 threshold
+2: PASS: spawn remains checkpoint zero even if written after checkpoint entity
+2: PASS: empty route is safe for physics, HUD and marker
+2: PASS: custom kill plane respawns at authored start
+2: PASS: missing map reports failure instead of success
+2: PASS: failed parse keeps previous live map and player
+2: PASS: over-mesh fixture passes structural validation
+2: PASS: engine rejects mesh overflow instead of clipping or overrunning
+2: PASS: budget failure rebuilds last good map
+2: PASS: rollback world is still renderable
+2: PASS: repeated external load
+2: PASS: repeated external load
+2: PASS: repeated external load
+2: PASS: repeated external load
+2: PASS: repeated external load
+2: PASS: repeated external load
+2: PASS: embedded fallback restores complete original map
+2: runtime checks: 28 passed, 0 failed
+2/4 Test #2: external-runtime .................   Passed    0.55 sec
+test 3
+    Start 3: original-gameplay
+
+3: Test command: /var/tmp/xbuild/hostbuild/panelka-host "selftest"
+3: Working Directory: /var/tmp/xbuild/hostbuild
+3: Test timeout computed to be: 1500
+3: PASS: atlas painted (non-zero texels)
+3: PASS: spawn: grounded on hall floor
+3:   jump: 1.83 m
+3: PASS: jump clears 1.5 m
+3: PASS: all 7 checkpoints stand on solid ground
+3:   hall to Magnit: 3 of 3 waypoints, 0 jumps, checkpoint 1
+3: PASS: on foot: hall -> bridge -> Magnit, no jumps
+3:   Magnit to Krasnoe: 5 of 5 waypoints, 0 jumps, checkpoint 3
+3: PASS: on foot: Magnit -> stairs -> gallery -> arch -> Krasnoe, no jumps
+3:   Krasnoe to Svetofor: 10 of 10 waypoints, 0 jumps, checkpoint 5
+3: PASS: on foot: Krasnoe -> shop roof -> scaffold -> roof -> Svetofor, no jumps
+3: PASS: boarded gate stops a walker
+3:   cart: x=98.28 boards=1 particles=45
+3: PASS: cart at speed breaks the boards and gets through
+3: PASS: gate -> platform -> train: won
+3:   aboard: x=124.5 y=34.5 z=-116.4
+3: PASS: the train leaves with the player aboard
+3: PASS: START begins a new run
+3: PASS: marker points at a near waypoint from every checkpoint
+3: PASS: crowbar in open air gives no boost
+3: PASS: crowbar on the floor: hop, sparks and dust
+3:   crowbar wall at x=-11.00: vx=7.50 vy=6.00
+3: PASS: crowbar on a wall bounces away and up
+3:   extinguisher: y=2.81 pressure=76 particles=97
+3: PASS: extinguisher lifts >2 m in 0.75 s, with a visible jet
+3: PASS: the jet's cloud clears
+3: PASS: pickup fires once, Y swaps back while standing on it
+3: PASS: dormant observer does not catch (hunt disabled)
+3: PASS: fall below kill height respawns
+3: PASS: thick-fog events dormant: density stays normal
+3:   map: 1881 boxes, 51340 quads, 61 lamps, 5 growth steps; signs 5 up, 0 down; longest edge 6.0 m
+3: PASS: map is within its limits
+3: PASS: shop signs hang the right way up
+3: PASS: textures are not stretched along the route
+3:   worst frame: 21943 static quads in 171 ranges, 2812 vertices in a chunk
+3: PASS: frames fit their buffers
+3: PASS: train stays in the picture when standing beside it
+3:   hands reach from 0.033 to 0.296 m ahead
+3: PASS: hands stay within 0.3 m of the eye
+3: checks: 28 passed, 0 failed
+3/4 Test #3: original-gameplay ................   Passed    0.41 sec
+test 4
+    Start 4: external-climb-gameplay
+
+4: Test command: /var/tmp/xbuild/hostbuild/panelka-host "--map" "/home/user/panelka/levels/start.pmap" "selftest"
+4: Working Directory: /var/tmp/xbuild/hostbuild
+4: Test timeout computed to be: 1500
+4: MAP OK: PANELKA - The climb: 1881 brushes, 100 entities, 7430 detail quads
+4: PASS: atlas painted (non-zero texels)
+4: PASS: spawn: grounded on hall floor
+4:   jump: 1.83 m
+4: PASS: jump clears 1.5 m
+4: PASS: all 7 checkpoints stand on solid ground
+4:   hall to Magnit: 3 of 3 waypoints, 0 jumps, checkpoint 1
+4: PASS: on foot: hall -> bridge -> Magnit, no jumps
+4:   Magnit to Krasnoe: 5 of 5 waypoints, 0 jumps, checkpoint 3
+4: PASS: on foot: Magnit -> stairs -> gallery -> arch -> Krasnoe, no jumps
+4:   Krasnoe to Svetofor: 10 of 10 waypoints, 0 jumps, checkpoint 5
+4: PASS: on foot: Krasnoe -> shop roof -> scaffold -> roof -> Svetofor, no jumps
+4: PASS: boarded gate stops a walker
+4:   cart: x=98.28 boards=1 particles=45
+4: PASS: cart at speed breaks the boards and gets through
+4: PASS: gate -> platform -> train: won
+4:   aboard: x=124.5 y=34.5 z=-116.4
+4: PASS: the train leaves with the player aboard
+4: PASS: START begins a new run
+4: PASS: marker points at a near waypoint from every checkpoint
+4: PASS: crowbar in open air gives no boost
+4: PASS: crowbar on the floor: hop, sparks and dust
+4:   crowbar wall at x=-11.00: vx=7.50 vy=6.00
+4: PASS: crowbar on a wall bounces away and up
+4:   extinguisher: y=2.81 pressure=76 particles=97
+4: PASS: extinguisher lifts >2 m in 0.75 s, with a visible jet
+4: PASS: the jet's cloud clears
+4: PASS: pickup fires once, Y swaps back while standing on it
+4: PASS: dormant observer does not catch (hunt disabled)
+4: PASS: fall below kill height respawns
+4: PASS: thick-fog events dormant: density stays normal
+4:   map: 1881 boxes, 51340 quads, 61 lamps, 5 growth steps; signs 5 up, 0 down; longest edge 6.0 m
+4: PASS: map is within its limits
+4: PASS: shop signs hang the right way up
+4: PASS: textures are not stretched along the route
+4:   worst frame: 21943 static quads in 171 ranges, 2812 vertices in a chunk
+4: PASS: frames fit their buffers
+4: PASS: train stays in the picture when standing beside it
+4:   hands reach from 0.033 to 0.296 m ahead
+4: PASS: hands stay within 0.3 m of the eye
+4: checks: 28 passed, 0 failed
+4/4 Test #4: external-climb-gameplay ..........   Passed    0.49 sec
+
+100% tests passed, 0 tests failed out of 4
+
+Total Test time (real) =   1.58 sec

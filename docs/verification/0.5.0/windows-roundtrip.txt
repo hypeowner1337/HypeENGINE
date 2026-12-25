@@ -1,0 +1,2 @@
+WINDOWS MAP OK: Tool Yard - convex workshop; 15 brushes; 8 entities; 1921 engine quads; roundtrip saved
+PASS: Windows PMAP3 Tool Yard and all 3 copied PTX dependencies are byte-identical to source.

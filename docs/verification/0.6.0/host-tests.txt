@@ -1,0 +1,64 @@
+-- Configuring done (0.0s)
+-- Generating done (0.1s)
+-- Build files have been written to: /var/tmp/xbuild/hostbuild
+[  2%] Building C object CMakeFiles/panelka_core.dir/src/atlas.c.o
+[  5%] Building C object CMakeFiles/panelka_core.dir/src/game.c.o
+[  8%] Building C object CMakeFiles/panelka_core.dir/src/world.c.o
+[ 11%] Building C object CMakeFiles/panelka_core.dir/src/map.c.o
+[ 13%] Building C object CMakeFiles/panelka_core.dir/src/level_runtime.c.o
+[ 16%] Building C object CMakeFiles/panelka_core.dir/src/assets.c.o
+[ 19%] Building C object CMakeFiles/panelka_core.dir/src/items.c.o
+[ 22%] Building C object CMakeFiles/panelka_core.dir/src/fx.c.o
+[ 25%] Building C object CMakeFiles/panelka_core.dir/src/hud.c.o
+[ 27%] Linking C static library libpanelka_core.a
+[ 41%] Built target panelka_core
+[ 44%] Building C object CMakeFiles/panelka-host.dir/src/host_main.c.o
+[ 47%] Linking C executable maptool
+[ 50%] Built target maptool
+[ 63%] Built target panelka_editor_model
+[ 66%] Building C object CMakeFiles/runtime-tests.dir/tests/runtime_tests.c.o
+[ 69%] Linking C executable runtime-tests
+[ 69%] Built target runtime-tests
+[ 72%] Building C object CMakeFiles/presentation-tests.dir/tests/presentation_tests.c.o
+[ 75%] Linking C executable panelka-host
+[ 75%] Built target panelka-host
+[ 77%] Building C object CMakeFiles/hotfix-tests.dir/tests/hotfix_tests.c.o
+[ 80%] Linking C executable hotfix-tests
+[ 80%] Built target hotfix-tests
+[ 83%] Linking C executable level-tests
+[ 86%] Built target level-tests
+[ 88%] Linking C executable presentation-tests
+[ 91%] Building C object CMakeFiles/solid-tests.dir/tests/solid_tests.c.o
+[ 91%] Built target presentation-tests
+[ 94%] Building C object CMakeFiles/feature-tests.dir/tests/features_tests.c.o
+[ 97%] Linking C executable solid-tests
+[ 97%] Built target solid-tests
+[100%] Linking C executable feature-tests
+[100%] Built target feature-tests
+Internal ctest changing into directory: /var/tmp/xbuild/hostbuild
+Test project /var/tmp/xbuild/hostbuild
+      Start  1: debug-hud-and-retro-shader
+ 1/10 Test  #1: debug-hud-and-retro-shader ...........   Passed    0.27 sec
+      Start  2: authored-seams-and-floor-collision
+ 2/10 Test  #2: authored-seams-and-floor-collision ...   Passed    0.11 sec
+      Start  3: convex-uv-editor
+ 3/10 Test  #3: convex-uv-editor .....................   Passed    0.31 sec
+      Start  4: engine-features
+ 4/10 Test  #4: engine-features ......................   Passed    0.68 sec
+      Start  5: format-and-editor
+ 5/10 Test  #5: format-and-editor ....................   Passed    0.13 sec
+      Start  6: external-runtime
+ 6/10 Test  #6: external-runtime .....................   Passed    0.37 sec
+      Start  7: feature-yard-runtime
+ 7/10 Test  #7: feature-yard-runtime .................   Passed    0.06 sec
+      Start  8: tool-yard-runtime
+ 8/10 Test  #8: tool-yard-runtime ....................   Passed    0.05 sec
+      Start  9: original-gameplay
+ 9/10 Test  #9: original-gameplay ....................   Passed    0.37 sec
+      Start 10: external-climb-gameplay
+10/10 Test #10: external-climb-gameplay ..............   Passed    0.50 sec
+
+100% tests passed, 0 tests failed out of 10
+
+Total Test time (real) =   2.86 sec
+HOST BUILD OK: /var/tmp/xbuild/hostbuild/panelka-host
